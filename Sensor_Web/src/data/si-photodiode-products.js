@@ -384,6 +384,18 @@ const s5107Page =
 const s5107SheetLead =
   `手册仍是 ${s5106Sheet}。文件名是 s5106_etc_kpin1033e.pdf。目录号 KPIN1033E14。封面把 S5107 和 S5106、S7509、S7510 写在同一系列。副题逗号后面有两个空格。产品页正文写成 The S5107 is，package 是单数，并把 large photosensitive area 写成 large active area。手册结构表感光面积 S5107/-10 写 10 × 10 mm。这一行短路电流 110 µA，暗电流典型 0.9 nA、最大 10 nA，截止频率 10 MHz，终端电容 150 pF，噪声等效功率 2.4 × 10-14。µ 是 U+00B5。光谱范围、峰值和四档光灵敏度仍印在四只前面。暗电流温度系数 1.15 times/°C，反向电压 30 V、功耗 50 mW、工作温度 -40 to +100 °C、贮存温度 -40 to +125 °C、焊接温度 260 (3 times)，四只共用。注 *2 仍写 JEDEC J-STD-020 MSL 3。S5106 已经单独成页。S7509 和 S7510 是别的前缀，没有放进这一页。S5107-10 是卷带包装，索引没有单独一行。外形图题写 S5107/-10。图上写 14.5 ± 0.2，± 是 U+00B1，并写 (4 ×) R0.3、Photosensitive area、Photosensitive surface、Silicone resin、1.27 和 (10 ×) 1.2。图上写 Burrs shall protrude no more than 0.3 mm on any side of package.，写了两次。手册图号是 KPINA0013ED。产品页资源名也是 KPINA0013ED.svg。末页仍写 current as of December 2024，Cat. No. KPIN1033E14 Dec. 2024 DN，地址写 Chuo-ku。记为约 2024 年 12 月。`;
 
+const s5627Page =
+  "产品页没有写发布日期。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 都写 Features-Visible range (Filterless type)。Features 和连字符之间没有空格，连字符后面也没有空格。型号区 class 含 Type--Migration。二级标题写在 span class=\"Txt__Limit\" 里，是一行：Photodiode molded into clear plastic package，Photodiode 的 P 是大写，没有写 Si。二级标题下面是一个只含不换行空格的 p，U+00A0。没有正文段。特性一条写在同一个 p 里，Features 是粗体，后面是 br。这一条另起一行，行首是连字符，后面是一个普通空格：Visible range (Filterless type)。产品页没有写应用栏。下载标 678 KB/PDF。面包屑里的 Si photodiodes 末尾没有空格。当前面包屑的 aria-label 写 Si photodiode S5627-01。主图 alt 写 Si photodiode product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。";
+
+const s5627Measure =
+  "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。Typ. 写在 Ta 前面。测量条件没有写上升时间。";
+
+const s5627Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，技术笔记 Technical note / Si photodiodes 标 2.8 MB/PDF。";
+
+const s5627SheetLead =
+  `手册 ${s2833Sheet}。文件名是 s5627-01_etc_kspd1025e.pdf。目录号 KSPD1025E10。封面先写 S5627-01。特性写 S5627-01: Visible range (Filterless type)。结构表第一行是 S5627-01，外形 (1)，感光面积 1.3 × 1.3 mm，有效感光面积 1.6 mm2。DIP type 印在 S6931-01 和 S4797-01 中间，这一只落在这一组里。反向电压 10 V、工作温度 -25 to +85 °C、贮存温度 -40 to +100 °C 印在六只中间。产品页写成光谱范围 320 to 840 nm、峰值 540 nm、光灵敏度 0.3 A/W、暗电流 50 pA、上升时间 2 μs、终端电容 700 pF。手册光谱范围分成 320 to 840、320 to 1000、320 to 1100 三组，峰值栏里有 540、720 和 960。外形图题写 (1) S5627-01。图上写 4.1 ± 0.2，旁边写 (Including burr)，并写 5.2 ± 0.2、10°、0.25、5° 和 7.5 ± 5°。± 是 U+00B1。图上写 Photosensitive area 和 Photosensitive surface。手册图号是 KSPDA0119EC，出现两次。产品页资源名也是 KSPDA0119EC.svg。末页写 current as of January 2023，Cat. No. KSPD1025E10 Jan. 2023 DN，地址写 Higashi-ku。记为约 2023 年 1 月。`;
+
 const s4797SheetLead =
   `手册 ${s2833Sheet}。文件名是 s5627-01_etc_kspd1025e.pdf。目录号 KSPD1025E10。pdf 信息里的 Title 是 Si photodiodes S5627-01, S4797-01, S2388-01, etc.。封面可见文本先写 Si photodiodes，再写 S5627-01、S4797-01、S2833-01 etc.，没有写 S2388-01，也没有写 S4011-06DS。副题是一行：Photodiodes molded into clear plastic packages。产品页二级标题没有写 Si，把 Photodiodes 写成 Photodiode，把 packages 写成 package，Photodiode 的 P 是大写。正文写 These are Si photodiodes molded into clear plastic packages. Two types are available with sensitivity in the visible range and in the visible to near IR range. Two photosensitive areas of 1.3 × 1.3 mm and 2.4 × 2.8 mm are also available. The S5627-01 provides a spectral response characteristic similar to the visible range sensitivity without using visual-compensated filters.。visual-compensated 在行末拆开，写成 visual-compen- 再接 sated。特性行首是 U+0007：S5627-01: Visible range (Filterless type)、S4797-01, S6931-01: Visible to near IR range，下一行写 (Suppressed IR sensitivity type)、S2833-01, S4011-06DS: Visible to near IR range。没有写 S2833-04。应用写 Exposure meters、Illuminometers、Stroboscope light control、Copier、Display light control、Optical switches, etc.。Illuminometers 这一行行首是 U+0007。产品页没有应用栏。结构表按 S5627-01、S6931-01、S4797-01、S2833-04、S2833-01、S4011-06DS 排。外形号依次是 (1)、(2)、(3)、(2)、(4)、(5)。感光面积依次是 1.3 × 1.3、2.4 × 2.8、1.3 × 1.3、2.4 × 2.8、2.4 × 2.8、1.3 × 1.3 mm。有效感光面积依次是 1.6、6.6、1.6、6.6、6.6、1.6 mm2。S4797-01 是第三行，外形 (3)，感光面积 1.3 × 1.3 mm，有效感光面积 1.6 mm2。DIP type 印在 S6931-01 和 S4797-01 中间。Surface mount type 印在 S2833-01 和 S4011-06DS 中间。反向电压 10 V、工作温度 -25 to +85 °C、贮存温度 -40 to +100 °C 印在六只中间，° 是 U+00B0。S5627-01、S6931-01、S2833-01、S2833-04 和 S4011-06DS 是别的前缀。S2833 和 S4011-06DS 已经单独成页。注 *1 写成 *1: N，下一行 o 前面是 U+0007，接 dew condensation。Note 的 Exceeding 前面是 U+0007。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。光谱范围分成三组：320 to 840、320 to 1000、320 to 1100。峰值栏里有 540、720 和 960。产品页把这一只写成 320 to 1000 nm、峰值 720 nm、光灵敏度 0.4 A/W。手册没有把这三格单独印成一行标题。外形图题写 (3) S4797-01。图上写 4.1 ± 0.2，旁边写 (Including burr)，并写 5.2 ± 0.2、10°、0.25、5° 和 7.5 ± 5°。± 是 U+00B1。图上写 Photosensitive area 和 Photosensitive surface。产品页外形图文件名是 KSPDA0121EC.svg。手册文本层写出 KSPDA0121EC，出现两次。末页写 Information described in this material is current as of January 2023。最后一行写 Cat. No. KSPD1025E10 Jan. 2023 DN。末页没有写 Created in Japan，改印销售地址，地址写 Higashi-ku。记为约 2023 年 1 月。`;
 
@@ -1825,6 +1837,32 @@ export const siPhotodiodeProducts = [
         s5107SheetLead +
           "产品页感光面积写成 10 × 10 mm，对得上手册 10 × 10 mm。产品页暗电流只写最大 10000 pA，对得上这一行最大 10 nA，没有写典型 0.9 nA。产品页截止频率 10 MHz、终端电容 150 pF、噪声等效功率 2.4×10<sup>-14</sup> 对得上这一行。产品页光灵敏度写成 0.72 A/W，测量条件写 λ=λp。" +
           placePin,
+      ]),
+    ],
+  },
+
+  {
+    id: "s5627-01",
+    date: "2023-01",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S5627-01：滨松可见光透明塑料封装光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s5627-01_etc_kspd1025e.pdf。pdf 信息里的 Title 是 Si photodiodes S5627-01, S4797-01, S2388-01, etc.。末页写 Information described in this material is current as of January 2023。最后一行写 Cat. No. KSPD1025E10 Jan. 2023 DN，记为约 2023 年 1 月。索引 newState 是 false，是第 83 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S5627-01", "2023-01", part("S5627-01"), [
+        s5627Page +
+          "一级标题写 S5627-01。二级标题写在 span class=\"Txt__Limit\" 里，是一行：Photodiode molded into clear plastic package。主图 src 写成 k_s5627-01_pp_xx.jpg.thumb.252.252.jpg。",
+        "规格表感光面积 1.3 × 1.3 mm，× 是 U+00D7，两边有空格。封装 Plastic。封装类别 --。冷却 Non-cooled。反向电压最大 10 V。光谱范围 320 to 840 nm。峰值 540 nm。光灵敏度典型 0.3 A/W。暗电流最大 50 pA。上升时间典型 2 μs，μ 是 U+03BC。终端电容典型 700 pF。" +
+          s5627Measure +
+          "光谱图是 svg，data-asset 写成 KSPDB0129EE.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kspdb0129ee.svg，时间戳 1635494709849。外形图标题写 Dimensional outline (unit: mm)，outline 是单数。data-asset 写成 KSPDA0119EC.svg。目录名是 03_14_new_Product_Dimensional outline_svg，Dimensional 和 outline 之间有一个空格。coreimg 文件名写成小写 kspda0119ec.svg，时间戳 1739490493068。" +
+          s5627Docs,
+        `${indexIntro}这一行是第 83 行，newState 是 false。productName 写 Si photodiode。productExp 写 Photodiode for visible range (Filterless type)。产品页二级标题写成 Photodiode molded into clear plastic package，没有 for visible range。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s5627-01_pp_xx.jpg。typeNameSort 写成 S05627-0001。类型的值和显示都写成 --。感光面积的值写成 1.3 × 1.3，显示写成 1.3 × 1.3 mm，× 是 U+00D7。光谱范围的值写成 320 to 840，显示才补上 nm。光灵敏度 0.3 A/W。暗电流 50 pA。上升时间的值写成 2，显示写成 2 μs，μ 是 U+03BC。截止频率的值和显示都写成 --。终端电容 700 pF。噪声等效功率的值和显示都写成 --。封装 Plastic，封装类别 --。冷却 Non-cooled。手册标 678 KB。索引地址 ${index}。下一行是第 84 行，S5821。它用 s5821_series_kpin1010e.pdf，是别的前缀。`,
+        s5627SheetLead +
+          "产品页感光面积写成 1.3 × 1.3 mm，对得上结构表第一行。产品页峰值 540 nm、光灵敏度 0.3 A/W、光谱范围 320 to 840 nm，对得上无滤光片的可见光这一档。S4797-01、S2833 和 S4011-06DS 已经单独成页。S6931-01 是别的前缀，没有放进这一页。" +
+          placeS2833,
       ]),
     ],
   },
