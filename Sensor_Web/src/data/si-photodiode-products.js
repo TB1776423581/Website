@@ -438,6 +438,12 @@ const s5972Page =
 const s5972SheetLead =
   `手册仍是 ${s5971Sheet}。特性写 S5972 : 500 MHz (VR=10 V)。结构表第二行是 S5972。感光面积文本层写成 f0.8，产品页写成 φ0.8 mm。有效感光面积 0.5 mm2。窗材料三行写成 ①/K、②/L、③/K，没有把 L 单独标在 S5972 这一行。电特性这一行短路电流 0.42 µA，暗电流典型 0.01 nA、最大 0.5 nA，条件标 *3，注 *3 写 VR=10 V。截止频率 0.5 GHz，终端电容 3 pF，也标 *3。噪声等效功率 3.1 × 10-15。S5971 已经单独成页。S5973、S5973-01 和 S5973-02 是别的前缀，没有放进这一页。末页仍是 November, 2019，Cat. No. KPIN1025E10 Nov. 2019 DN。记为约 2019 年 11 月。`;
 
+const s5973Page =
+  "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 都把 photometry. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格，R 没有下标。型号区 class 含 Type--Migration。二级标题下面是正文段。特性写在同一个 p 里，Features 是粗体，后面是 br。每条另起一行，行首是连字符，后面是一个普通空格。产品页没有写应用栏。下载标 864 KB/PDF。面包屑里的 Si photodiodes 末尾没有空格。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。";
+
+const s5973SheetLead =
+  `手册仍是 ${s5971Sheet}。引言写 The S5973 series includes a mini-lens type (S5973-01) that can be efficiently coupled to an optical fiber and a violet sensitivity enhanced type (S5973-02) ideal for violet laser detection.。特性写 S5973 series: 1 GHz (VR=3.3 V)，并写 S5973-02: 0.3 A/W, QE=91 % (λ=410 nm)，百分号前面有空格。结构表感光面积文本层写成 f0.4，有效感光面积 0.12 mm2。注 *4 写 VR=3.3 V。截止频率 1 GHz、终端电容 1.6 pF 标 *4。暗电流典型 0.001 nA、最大 0.1 nA 也标 *4。噪声等效功率 1.1 × 10-15 标 *4，1.9 × 10-15 标 *2 和 *4。注 *2 写 λ=410 nm。S5971 和 S5972 已经单独成页。末页仍是 November, 2019。记为约 2019 年 11 月。`;
+
 const s4797SheetLead =
   `手册 ${s2833Sheet}。文件名是 s5627-01_etc_kspd1025e.pdf。目录号 KSPD1025E10。pdf 信息里的 Title 是 Si photodiodes S5627-01, S4797-01, S2388-01, etc.。封面可见文本先写 Si photodiodes，再写 S5627-01、S4797-01、S2833-01 etc.，没有写 S2388-01，也没有写 S4011-06DS。副题是一行：Photodiodes molded into clear plastic packages。产品页二级标题没有写 Si，把 Photodiodes 写成 Photodiode，把 packages 写成 package，Photodiode 的 P 是大写。正文写 These are Si photodiodes molded into clear plastic packages. Two types are available with sensitivity in the visible range and in the visible to near IR range. Two photosensitive areas of 1.3 × 1.3 mm and 2.4 × 2.8 mm are also available. The S5627-01 provides a spectral response characteristic similar to the visible range sensitivity without using visual-compensated filters.。visual-compensated 在行末拆开，写成 visual-compen- 再接 sated。特性行首是 U+0007：S5627-01: Visible range (Filterless type)、S4797-01, S6931-01: Visible to near IR range，下一行写 (Suppressed IR sensitivity type)、S2833-01, S4011-06DS: Visible to near IR range。没有写 S2833-04。应用写 Exposure meters、Illuminometers、Stroboscope light control、Copier、Display light control、Optical switches, etc.。Illuminometers 这一行行首是 U+0007。产品页没有应用栏。结构表按 S5627-01、S6931-01、S4797-01、S2833-04、S2833-01、S4011-06DS 排。外形号依次是 (1)、(2)、(3)、(2)、(4)、(5)。感光面积依次是 1.3 × 1.3、2.4 × 2.8、1.3 × 1.3、2.4 × 2.8、2.4 × 2.8、1.3 × 1.3 mm。有效感光面积依次是 1.6、6.6、1.6、6.6、6.6、1.6 mm2。S4797-01 是第三行，外形 (3)，感光面积 1.3 × 1.3 mm，有效感光面积 1.6 mm2。DIP type 印在 S6931-01 和 S4797-01 中间。Surface mount type 印在 S2833-01 和 S4011-06DS 中间。反向电压 10 V、工作温度 -25 to +85 °C、贮存温度 -40 to +100 °C 印在六只中间，° 是 U+00B0。S5627-01、S6931-01、S2833-01、S2833-04 和 S4011-06DS 是别的前缀。S2833 和 S4011-06DS 已经单独成页。注 *1 写成 *1: N，下一行 o 前面是 U+0007，接 dew condensation。Note 的 Exceeding 前面是 U+0007。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。光谱范围分成三组：320 to 840、320 to 1000、320 to 1100。峰值栏里有 540、720 和 960。产品页把这一只写成 320 to 1000 nm、峰值 720 nm、光灵敏度 0.4 A/W。手册没有把这三格单独印成一行标题。外形图题写 (3) S4797-01。图上写 4.1 ± 0.2，旁边写 (Including burr)，并写 5.2 ± 0.2、10°、0.25、5° 和 7.5 ± 5°。± 是 U+00B1。图上写 Photosensitive area 和 Photosensitive surface。产品页外形图文件名是 KSPDA0121EC.svg。手册文本层写出 KSPDA0121EC，出现两次。末页写 Information described in this material is current as of January 2023。最后一行写 Cat. No. KSPD1025E10 Jan. 2023 DN。末页没有写 Created in Japan，改印销售地址，地址写 Higashi-ku。记为约 2023 年 1 月。`;
 
@@ -2009,6 +2015,50 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 89 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 High-speed responseb (500 MHz)，response 和 b 连在一起。产品页二级标题没有这个 b。thumbAlt 写 S5972 product photo。缩略图文件名是 k_s5972_pp_xx.jpg。typeNameSort 写成 S05972。类型的值和显示都写成 --。感光面积的值写成 φ0.8，显示写成 φ0.8 mm。光谱范围的值写成 320 to 1000，显示才补上 nm。光灵敏度 0.55 A/W。暗电流 500 pA。上升时间是 --。截止频率的值写成 500，显示写成 500 MHz。终端电容 3 pF。噪声等效功率的值写成 3.1×10<sup>-15</sup>，显示补上 W/Hz<sup>1/2</sup>。封装 Metal，封装类别 TO-18。冷却 Non-cooled。手册标 864 KB。索引地址 ${index}。下一行是第 90 行，S5973。它共用这份手册，是别的前缀。`,
         s5972SheetLead +
           "产品页光灵敏度写成 0.55 A/W，测量条件写 λ=780 nm。产品页峰值写成 800 nm。产品页暗电流只写最大 500 pA，对得上这一行最大 0.5 nA，没有写典型 0.01 nA。产品页截止频率 500 MHz、终端电容 3 pF、噪声等效功率 3.1×10<sup>-15</sup> 对得上标 *3 的这一行。产品页光谱图和外形图的文件名都和 S5971 相同。" +
+          placeS5971,
+      ]),
+    ],
+  },
+
+  {
+    id: "s5973",
+    date: "2019-11",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S5973：滨松 1 GHz Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。三只共用这一页，手册与 S5971 相同，是 s5971_etc_kpin1025e.pdf。末页写 Information described in this material is current as of November, 2019。最后一行写 Cat. No. KPIN1025E10 Nov. 2019 DN，记为约 2019 年 11 月。索引 newState 都是 false，是第 90 行到第 92 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S5973", "2019-11", part("S5973"), [
+        s5973Page +
+          "一级标题写 S5973。二级标题写在 span class=\"Txt__Limit\" 里，是一行：High-speed response (1 GHz)。当前面包屑的 aria-label 写 Si PIN photodiode S5973。正文写 The S5973 is，仍写 making them。主图 src 写成 k_s5973_pp_xx.jpg.thumb.252.252.jpg。alt 写 S5973 product photo。特性第一条写 High-speed response: 1 GHz (V<sub>R</sub>=3.3 V)。",
+        "规格表感光面积 φ0.4 mm，φ 是 U+03C6。封装 Metal。封装类别 TO-18。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1000 nm。峰值 760 nm。光灵敏度典型 0.51 A/W。暗电流最大 100 pA。截止频率典型 1000 MHz。终端电容典型 1.6 pF。噪声等效功率典型 1.1×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，× 是 U+00D7。" +
+          s5971Measure +
+          "测量条件把截止频率写成 V<sub>R</sub>=10 V。特性第一条写成 V<sub>R</sub>=3.3 V。光谱图是 jpg，data-asset 写成 k_s5971_sr_xx,0.jpg，文件名写的是 S5971。coreimg 时间戳 1635494124214。外形图 data-asset 写成 KPINA0022EB.svg。coreimg 时间戳 1635494525773。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 90 行，newState 是 false。productExp 写 High-speed response (1 GHz)。产品页二级标题也是这一句。thumbAlt 写 S5973 product photo。typeNameSort 写成 S05973。感光面积的值写成 φ0.4。截止频率的值写成 1000，显示写成 1000 MHz。噪声等效功率的值写成 1.1×10<sup>-15</sup>。封装类别 TO-18。另外两只放在同一页。`,
+        s5973SheetLead +
+          "产品页峰值写成 760 nm，光灵敏度 0.51 A/W，条件 λ=780 nm。暗电流最大 100 pA，对得上最大 0.1 nA。手册短路电流这一行是 0.09 µA。产品页外形图文件名和 S5971 相同，是 KPINA0022EB.svg。" +
+          placeS5971,
+      ]),
+      page("S5973-01", "2019-11", part("S5973-01"), [
+        s5973Page +
+          "一级标题写 S5973-01。二级标题写在 span class=\"Txt__Limit\" 里，是一行：Photodiode with mini-lens, high-speed response (1 GHz)。aria-label 写 Si PIN photodiode S5973-01。正文在 The S5973-01 is 之后多一句：The mini-lens type photodiode can be efficiently coupled to an optical fiber.。主图 src 写成 k_s5973-01_pp_xx.jpg.thumb.252.252.jpg。alt 写 S5973-01 product photo。",
+        "规格表数字与 S5973 相同。封装类别写成 TO-18，后面是 br，再接 with lens，18 和 with 之间没有空格。外形图 data-asset 写成 KPINA0023EA.svg。coreimg 时间戳 1635494526302。光谱图仍是 k_s5971_sr_xx,0.jpg。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 91 行，newState 是 false。productExp 写 Photodiode with mini-lens, high-speed response (1 GHz)。产品页二级标题也是这一句。typeNameSort 写成 S05973-0001。thumbAlt 写 S5973-01 product photo。封装类别的值写成 TO-18<br>with lens。`,
+        "手册把这一只写成 mini-lens type (S5973-01)。短路电流 0.42 µA。手册外形图号 KPINA0023EA，产品页资源名相同。噪声等效功率与 S5973 同为 1.1 × 10-15。" +
+          placeS5971,
+      ]),
+      page("S5973-02", "2019-11", part("S5973-02"), [
+        s5973Page +
+          "一级标题写 S5973-02。二级标题与 S5973 相同，写 High-speed response (1 GHz)。aria-label 写 Si PIN photodiode S5973-02。正文写 This photodiode provides violet enhanced sensitivity, making it suitable for violet laser detection.。name=\"description\" 在 High reliability 前面多一条 High sensitivity: 0.3 A/W, QE=91% (λ=410 nm)，百分号前面没有空格。可见特性也有这一条，R 仍是下标只出现在 3.3 V 那一条。主图 src 写成 k_s5973_pp_xx.jpg.thumb.252.252.jpg，文件名是 S5973。alt 写 S5973 product photo。",
+        "规格表光灵敏度典型 0.42 A/W。噪声等效功率典型 1.9×10<sup>-15</sup> W/Hz<sup>1/2</sup>。其余与 S5973 相同，封装类别是 TO-18，没有 with lens。外形图 data-asset 写成 KPINA0061EB.svg。coreimg 时间戳 1635494526591。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 92 行，newState 是 false。productExp 写 High-speed response (1 GHz)，没有写紫光增强。typeNameSort 写成 S05973-0002。thumbAlt 写 S5973 product photo。光灵敏度 0.42 A/W。噪声等效功率的值写成 1.9×10<sup>-15</sup>。下一行是第 93 行，S6036。它用 s6036_series_kpin1078e.pdf，是别的前缀。`,
+        "手册把这一只写成 violet sensitivity enhanced type (S5973-02)，并写 0.3 A/W, QE=91 % (λ=410 nm)，百分号前面有空格。短路电流 0.07 µA。噪声等效功率 1.9 × 10-15，标 *2 和 *4。手册外形图号 KPINA0061EB，产品页资源名相同。" +
           placeS5971,
       ]),
     ],
