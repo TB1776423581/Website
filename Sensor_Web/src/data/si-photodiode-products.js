@@ -483,6 +483,12 @@ const placeS6801 =
 const s6801SheetLead =
   `手册 ${s6801Sheet}。文件名是 s6801_etc_kpin1046e.pdf。目录号 KPIN1046E05。正文写 The S6801/S6968 series is a Si PIN photodiode molded into a plastic package with a ϕ14 mm lens. Four types are provided, S6801, S6968 with a clear plastic package and S6801-01, S6968-01 with a visible-cut package.。特性写 High sensitivity (S6801, S6968): 0.63 A/W (λ=850 nm)，Directivity: 35 °，度和数字之间有空格。产品页写成 35°，没有空格，° 是 U+00B0。感光面积 ϕ14 mm，有效感光面积 150 mm2。封装 Plastic。反向电压 20 V，工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，四只共用。光谱范围按 S6801、S6801-01、S6968、S6968-01 写成 320 to 1100、700 to 1100、320 to 1060、700 to 1060。典型光灵敏度按这个顺序是 0.63、0.55、0.63、0.55 A/W。S6968 是别的前缀，没有放进这一页。末页写 Information described in this material is current as of May 2022。最后一行写 Cat. No. KPIN1046E05 May 2022 DN。地址写 Higashi-ku。记为约 2022 年 5 月。`;
 
+const s6931Measure =
+  "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
+
+const s6931SheetLead =
+  `手册仍是 ${s2833Sheet}。特性把 S6931-01 和 S4797-01 写成 Visible to near IR range (Suppressed IR sensitivity type)。结构表第二行是 S6931-01，外形 (2)，感光面积 2.4 × 2.8 mm，有效感光面积 6.6 mm2。外形图题写 (2) S6931-01, S2833-04。图号 KSPDA0184EB。DIP type 印在 S6931-01 和 S4797-01 中间。S5627-01、S4797-01、S2833 和 S4011-06DS 已经单独成页。末页仍是 January 2023，Cat. No. KSPD1025E10 Jan. 2023 DN。记为约 2023 年 1 月。`;
+
 const s4797SheetLead =
   `手册 ${s2833Sheet}。文件名是 s5627-01_etc_kspd1025e.pdf。目录号 KSPD1025E10。pdf 信息里的 Title 是 Si photodiodes S5627-01, S4797-01, S2388-01, etc.。封面可见文本先写 Si photodiodes，再写 S5627-01、S4797-01、S2833-01 etc.，没有写 S2388-01，也没有写 S4011-06DS。副题是一行：Photodiodes molded into clear plastic packages。产品页二级标题没有写 Si，把 Photodiodes 写成 Photodiode，把 packages 写成 package，Photodiode 的 P 是大写。正文写 These are Si photodiodes molded into clear plastic packages. Two types are available with sensitivity in the visible range and in the visible to near IR range. Two photosensitive areas of 1.3 × 1.3 mm and 2.4 × 2.8 mm are also available. The S5627-01 provides a spectral response characteristic similar to the visible range sensitivity without using visual-compensated filters.。visual-compensated 在行末拆开，写成 visual-compen- 再接 sated。特性行首是 U+0007：S5627-01: Visible range (Filterless type)、S4797-01, S6931-01: Visible to near IR range，下一行写 (Suppressed IR sensitivity type)、S2833-01, S4011-06DS: Visible to near IR range。没有写 S2833-04。应用写 Exposure meters、Illuminometers、Stroboscope light control、Copier、Display light control、Optical switches, etc.。Illuminometers 这一行行首是 U+0007。产品页没有应用栏。结构表按 S5627-01、S6931-01、S4797-01、S2833-04、S2833-01、S4011-06DS 排。外形号依次是 (1)、(2)、(3)、(2)、(4)、(5)。感光面积依次是 1.3 × 1.3、2.4 × 2.8、1.3 × 1.3、2.4 × 2.8、2.4 × 2.8、1.3 × 1.3 mm。有效感光面积依次是 1.6、6.6、1.6、6.6、6.6、1.6 mm2。S4797-01 是第三行，外形 (3)，感光面积 1.3 × 1.3 mm，有效感光面积 1.6 mm2。DIP type 印在 S6931-01 和 S4797-01 中间。Surface mount type 印在 S2833-01 和 S4011-06DS 中间。反向电压 10 V、工作温度 -25 to +85 °C、贮存温度 -40 to +100 °C 印在六只中间，° 是 U+00B0。S5627-01、S6931-01、S2833-01、S2833-04 和 S4011-06DS 是别的前缀。S2833 和 S4011-06DS 已经单独成页。注 *1 写成 *1: N，下一行 o 前面是 U+0007，接 dew condensation。Note 的 Exceeding 前面是 U+0007。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。光谱范围分成三组：320 to 840、320 to 1000、320 to 1100。峰值栏里有 540、720 和 960。产品页把这一只写成 320 to 1000 nm、峰值 720 nm、光灵敏度 0.4 A/W。手册没有把这三格单独印成一行标题。外形图题写 (3) S4797-01。图上写 4.1 ± 0.2，旁边写 (Including burr)，并写 5.2 ± 0.2、10°、0.25、5° 和 7.5 ± 5°。± 是 U+00B1。图上写 Photosensitive area 和 Photosensitive surface。产品页外形图文件名是 KSPDA0121EC.svg。手册文本层写出 KSPDA0121EC，出现两次。末页写 Information described in this material is current as of January 2023。最后一行写 Cat. No. KSPD1025E10 Jan. 2023 DN。末页没有写 Created in Japan，改印销售地址，地址写 Higashi-ku。记为约 2023 年 1 月。`;
 
@@ -2210,6 +2216,32 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 98 行，newState 是 false。productExp 与 S6801 相同。typeNameSort 写成 S06801-0001。光谱范围的值写成 700 to 1100。光灵敏度 0.55 A/W。下一行是第 99 行，S6931-01。它用 s5627-01_etc_kspd1025e.pdf，是别的前缀。`,
         "手册把这一只写成 visible-cut package。光谱范围 700 to 1100 nm，典型光灵敏度 0.55 A/W，对得上产品页。S6968-01 是别的前缀，没有放进这一页。" +
           placeS6801,
+      ]),
+    ],
+  },
+
+  {
+    id: "s6931-01",
+    date: "2023-01",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S6931-01：滨松抑制红外的透明塑料封装光电二极管",
+    summary:
+      "产品页没有写发布日期。手册与 S5627-01 相同，是 s5627-01_etc_kspd1025e.pdf。末页写 Information described in this material is current as of January 2023。最后一行写 Cat. No. KSPD1025E10 Jan. 2023 DN，记为约 2023 年 1 月。索引 newState 是 false，是第 99 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S6931-01", "2023-01", part("S6931-01"), [
+        "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 都写 Features-Visible to near IR range (Suppressed IR sensitivity type)。Features 和连字符之间没有空格，连字符后面也没有空格。型号区 class 含 Type--Migration。二级标题写在 span class=\"Txt__Limit\" 里，是一行：Si photodiode molded into clear plastic package。没有正文段。特性一条：Visible to near IR range (Suppressed IR sensitivity type)。产品页没有写应用栏。下载标 678 KB/PDF。aria-label 写 Si photodiode S6931-01。主图 src 写成 k_s2833-04_pp_xx.jpg.thumb.252.252.jpg，文件名是 S2833-04。alt 写 Si photodiode product photo。相关产品这一块是空的。" +
+          "一级标题写 S6931-01。",
+        "规格表感光面积 2.4 × 2.8 mm，× 是 U+00D7，两边有空格。封装 Plastic。封装类别 --。冷却 Non-cooled。反向电压最大 10 V。光谱范围 320 to 1000 nm。峰值 720 nm。光灵敏度典型 0.48 A/W。暗电流最大 20 pA。上升时间典型 0.5 μs，μ 是 U+03BC。终端电容典型 200 pF。" +
+          s6931Measure +
+          "光谱图是 svg，data-asset 写成 KSPDB0129EE.svg。coreimg 时间戳 1635494709849。外形图 data-asset 写成 KSPDA0184EB.svg。coreimg 时间戳 1739421743516。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 99 行，newState 是 false。productExp 写 Si photodiode molded into clear plastic package, for visible to NIR range, ，range 后面是逗号和一个空格。产品页二级标题没有 for visible to NIR range。typeNameSort 写成 S06931-0001。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s2833-04_pp_xx.jpg。感光面积 2.4 × 2.8。光谱范围 320 to 1000。上升时间 0.5 μs。截止频率是 --。下一行是第 100 行，S6967。它用 s2506-02_etc_kpin1048e.pdf，是别的前缀。`,
+        s6931SheetLead +
+          "产品页峰值 720 nm、光灵敏度 0.48 A/W，对得上抑制红外这一组。产品页暗电流最大 20 pA，上升时间 0.5 μs，终端电容 200 pF。外形图文件名是 KSPDA0184EB.svg，和手册图号相同。S2833-04 已经单独成页，主图却用了它的照片。" +
+          placeS2833,
       ]),
     ],
   },
