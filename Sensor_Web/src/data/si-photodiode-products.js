@@ -459,6 +459,18 @@ const placeS6036 =
 const s6036SheetLead =
   `手册 ${s6036Sheet}。文件名是 s6036_series_kpin1078e.pdf。目录号写成 KSPD1078E03，和文件名里的 kpin 不一样。封面写 Si PIN photodiode，photodiode 是单数，再写 S6036 series。副题是 ϕ7 mm lens plastic package。正文写 The S6036 series is Si PIN photodiode molded into a plastic package with a ϕ7 mm lens. Two types are available: S6036 of clear plastic package and S6036-01 of visible-cut package.。特性写 High-speed response: 25 MHz Typ.，Typ 的 T 是大写。产品页写成 typ.，t 是小写。应用写 FSO (free space optics)、Optical communications、Optical data link、High-speed optical measurement、Optical switches 和 Laser radars。绝对最大额定值反向电压 20 V，工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，两只共用。S6036 典型光谱范围 320 to 1100 nm，峰值 960 nm，光灵敏度 0.56 A/W，短路电流 30 μA，暗电流典型 0.1 nA、最大 10 nA，截止频率 25 MHz，终端电容 15 pF，半角 ±25°。S6036-01 典型光谱范围 760 to 1100 nm，峰值仍是 960 nm，光灵敏度 0.56 A/W，短路电流 17 μA，暗电流和截止频率、终端电容、半角与 S6036 相同。末页写 Information described in this material is current as of April 2020。最后一行写 Cat. No. KSPD1078E03 Apr. 2020 DN。记为约 2020 年 4 月。`;
 
+const s6775Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s2506-02_etc_kpin1048e.pdf";
+
+const s6775Measure =
+  "规格表没有类型，没有窗材料，也没有上升时间。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity: λ=780 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 V，Cutoff frequency: V<sub>R</sub>=10 V，Terminal capacitance: V<sub>R</sub>=10 V, f=1 MHz，Noise equivalent power: V<sub>R</sub>=10 V, λ=λp，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS6775 =
+  "手册应用写 FSO (free space optics)、Optical switches 和 Laser radar, etc.。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s6775SheetLead =
+  `手册 ${s6775Sheet}。文件名是 s2506-02_etc_kpin1048e.pdf。目录号 KPIN1048E12。正文写 S2506/S6775 series and S6967 are Si PIN photodiodes with large active areas, molded into a clear or visible-cut plastic SIP。特性写 S6775, S6967: visible to near infrared range，S6775-01, S6967-01: visible-cut。感光面积 S6775/S6967 series 写 5.5 × 4.8 mm，有效感光面积 26.4 mm2。封装 Plastic。反向电压 20 V，六只共用。短路电流按 S2506-02、S2506-04、S6775、S6775-01、S6967、S6967-01 排，S6775 是 30 µA，S6775-01 是 21 µA。注 *2 写 VR=10 V。截止频率 15 MHz、终端电容 40 pF、暗电流最大 10 nA 标 *2。噪声等效功率 1.8 × 10-14 和 1.9 × 10-14 也标 *2。S2506 已经单独成页。S6967 是别的前缀，没有放进这一页。末页写 Information described in this material is current as of May 2024。最后一行写 Cat. No. KPIN1048E12 May 2024 DN。地址写 Chuo-ku。记为约 2024 年 5 月。`;
+
 const s4797SheetLead =
   `手册 ${s2833Sheet}。文件名是 s5627-01_etc_kspd1025e.pdf。目录号 KSPD1025E10。pdf 信息里的 Title 是 Si photodiodes S5627-01, S4797-01, S2388-01, etc.。封面可见文本先写 Si photodiodes，再写 S5627-01、S4797-01、S2833-01 etc.，没有写 S2388-01，也没有写 S4011-06DS。副题是一行：Photodiodes molded into clear plastic packages。产品页二级标题没有写 Si，把 Photodiodes 写成 Photodiode，把 packages 写成 package，Photodiode 的 P 是大写。正文写 These are Si photodiodes molded into clear plastic packages. Two types are available with sensitivity in the visible range and in the visible to near IR range. Two photosensitive areas of 1.3 × 1.3 mm and 2.4 × 2.8 mm are also available. The S5627-01 provides a spectral response characteristic similar to the visible range sensitivity without using visual-compensated filters.。visual-compensated 在行末拆开，写成 visual-compen- 再接 sated。特性行首是 U+0007：S5627-01: Visible range (Filterless type)、S4797-01, S6931-01: Visible to near IR range，下一行写 (Suppressed IR sensitivity type)、S2833-01, S4011-06DS: Visible to near IR range。没有写 S2833-04。应用写 Exposure meters、Illuminometers、Stroboscope light control、Copier、Display light control、Optical switches, etc.。Illuminometers 这一行行首是 U+0007。产品页没有应用栏。结构表按 S5627-01、S6931-01、S4797-01、S2833-04、S2833-01、S4011-06DS 排。外形号依次是 (1)、(2)、(3)、(2)、(4)、(5)。感光面积依次是 1.3 × 1.3、2.4 × 2.8、1.3 × 1.3、2.4 × 2.8、2.4 × 2.8、1.3 × 1.3 mm。有效感光面积依次是 1.6、6.6、1.6、6.6、6.6、1.6 mm2。S4797-01 是第三行，外形 (3)，感光面积 1.3 × 1.3 mm，有效感光面积 1.6 mm2。DIP type 印在 S6931-01 和 S4797-01 中间。Surface mount type 印在 S2833-01 和 S4011-06DS 中间。反向电压 10 V、工作温度 -25 to +85 °C、贮存温度 -40 to +100 °C 印在六只中间，° 是 U+00B0。S5627-01、S6931-01、S2833-01、S2833-04 和 S4011-06DS 是别的前缀。S2833 和 S4011-06DS 已经单独成页。注 *1 写成 *1: N，下一行 o 前面是 U+0007，接 dew condensation。Note 的 Exceeding 前面是 U+0007。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。光谱范围分成三组：320 to 840、320 to 1000、320 to 1100。峰值栏里有 540、720 和 960。产品页把这一只写成 320 to 1000 nm、峰值 720 nm、光灵敏度 0.4 A/W。手册没有把这三格单独印成一行标题。外形图题写 (3) S4797-01。图上写 4.1 ± 0.2，旁边写 (Including burr)，并写 5.2 ± 0.2、10°、0.25、5° 和 7.5 ± 5°。± 是 U+00B1。图上写 Photosensitive area 和 Photosensitive surface。产品页外形图文件名是 KSPDA0121EC.svg。手册文本层写出 KSPDA0121EC，出现两次。末页写 Information described in this material is current as of January 2023。最后一行写 Cat. No. KSPD1025E10 Jan. 2023 DN。末页没有写 Created in Japan，改印销售地址，地址写 Higashi-ku。记为约 2023 年 1 月。`;
 
@@ -2112,6 +2124,43 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 94 行，newState 是 false。productExp 与 S6036 相同，写 7 mm diameter lens plastic package。typeNameSort 写成 S06036-0001。thumbAlt 写 S6036-01 product photo。光谱范围的值写成 760 to 1100。下一行是第 95 行，S6775。它用 s2506-02_etc_kpin1048e.pdf，是别的前缀。`,
         "手册把这一只写成 visible-cut package。典型光谱范围 760 to 1100 nm，对得上产品页。短路电流典型 17 μA。暗电流最大仍是 10 nA。手册另有光谱图号 KPINB0351EB，产品页没有改用这个文件名。" +
           placeS6036,
+      ]),
+    ],
+  },
+
+  {
+    id: "s6775",
+    date: "2024-05",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S6775：滨松塑料单列直插 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s2506-02_etc_kpin1048e.pdf。末页写 Information described in this material is current as of May 2024。最后一行写 Cat. No. KPIN1048E12 May 2024 DN，记为约 2024 年 5 月。索引 newState 都是 false，是第 95 行和第 96 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S6775", "2024-05", part("S6775"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 写 The S6775 is a Si PIN photodiode with large photosensitive area, molded into a clear plastic SIP for detecting near infrared range.。Features 和连字符之间没有空格，连字符后面有一个空格。型号区 class 含 Type--Migration。二级标题写在 span class=\"Txt__Limit\" 里，是一行：Plastic SIP (single in-line package)。特性六条：Visible to near infrared range、High sensitivity、High-speed response、Large photosensitive area、Plastic package: 7 × 7.8 mm、Photosensitive area size: 5.5 × 4.8 mm。× 是 U+00D7，两边有空格。产品页没有写应用栏。下载标 659 KB/PDF。aria-label 写 Si PIN photodiode S6775。主图 src 写成 k_s6775_pp_xx.jpg.thumb.252.252.jpg。alt 写 Si photodiode product photo。相关产品轮播列 S6775-01。" +
+          "一级标题写 S6775。",
+        "规格表感光面积 5.5 × 4.8 mm。封装 Plastic。封装类别 --。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.55 A/W。暗电流最大 10000 pA。截止频率典型 15 MHz。终端电容典型 40 pF。噪声等效功率典型 1.8×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s6775Measure +
+          "光谱图是 svg，data-asset 写成 KPINB0349ED.svg。coreimg 时间戳 1635494125496。外形图 data-asset 写成 KPINA0084EF.svg。coreimg 时间戳 1635494648798。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 95 行，newState 是 false。productExp 写 Plastic SIP (single in-line package)。产品页二级标题也是这一句。typeNameSort 写成 S06775。thumbAlt 写 Si photodiode product photo。感光面积 5.5 × 4.8。光谱范围 320 to 1100。噪声等效功率 1.8×10<sup>-14</sup>。另一只放在同一页。`,
+        s6775SheetLead +
+          "产品页光灵敏度写成 0.55 A/W，测量条件写 λ=780 nm。产品页暗电流只写最大 10000 pA，对得上标 *2 的最大 10 nA。产品页外形图文件名是 KPINA0084EF.svg。手册图号也是 KPINA0084EF。光谱图号是 KPINB0349ED。" +
+          placeS6775,
+      ]),
+      page("S6775-01", "2024-05", part("S6775-01"), [
+        "产品页没有写发布日期。name=\"description\" 写 molded into a visible-cut plastic SIP for detecting near infrared range only.。特性第一条写成 Visible-cut，第四条写成 Large active area，不是 Large photosensitive area。其余封装尺寸和感光面积与 S6775 相同。二级标题相同。aria-label 写 Si PIN photodiode S6775-01。主图 src 写成 k_s2506-04_pp_xx.jpg.thumb.252.252.jpg，文件名是 S2506-04。alt 写 Si photodiode product photo。相关产品轮播列 S6775。" +
+          "一级标题写 S6775-01。",
+        "规格表感光面积 5.5 × 4.8 mm。封装 Plastic。封装类别 --。光谱范围 700 to 1100 nm。峰值 960 nm。光灵敏度典型 0.68 A/W。暗电流最大 10000 pA。截止频率典型 15 MHz。终端电容典型 40 pF。噪声等效功率典型 1.9×10<sup>-14</sup> W/Hz<sup>1/2</sup>。反向电压最大 20 V。" +
+          s6775Measure +
+          "光谱图和外形图的 data-asset、时间戳与 S6775 相同。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 96 行，newState 是 false。productExp 与 S6775 相同。typeNameSort 写成 S06775-0001。光谱范围的值写成 700 to 1100。光灵敏度 0.68 A/W。噪声等效功率 1.9×10<sup>-14</sup>。下一行是第 97 行，S6801。它用 s6801_etc_kpin1046e.pdf，是别的前缀。`,
+        "手册把这一只和 S6967-01 写成 visible-cut。产品页光谱范围 700 to 1100 nm。噪声等效功率 1.9 × 10-14 标 *2。短路电流 21 µA。" +
+          placeS6775,
       ]),
     ],
   },
