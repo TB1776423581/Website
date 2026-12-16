@@ -504,6 +504,9 @@ const placeS7478 =
 const s7478SheetLead =
   `手册 ${s7478Sheet}。文件名是 s7478_kpin1034e.pdf。目录号 KPIN1034E07。正文写 The S7478 series are PIN photodiodes having a large photosensitive area and surface mount flat package with leads. There are two same products in different packing types; the S7478 is reel packing and the S7478-02DS is stick packing.。特性写 Surface mount plastic package: 9 × 9.6 × 1.5t mm，t 不是上标。产品页可见特性写成 Small plastic package，并把 t 写成上标。感光面积 5 × 5 mm，窗材料 Silicone resin。包装 S7478 是 Reel，S7478-02DS 是 Stick。反向电压 20 V，工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，焊接温度 240 (two times) °C，两只共用。注 *1 写 No dew condensation。注 *2 写 Reflow soldering, IPC/JEDEC J-STD-020 MSL 5a, see P.4。电特性表没有按型号分成两列。光谱范围典型 320 to 1100 nm，峰值 960 nm，光灵敏度最小 0.6、典型 0.72 A/W，条件 λ=λp。短路电流典型 26 µA，µ 是 U+00B5，条件 100 lx, 2856 K。暗电流典型 0.4 nA、最大 5 nA，条件 VR=10 V。温度系数 1.14 times/°C。截止频率最小 10 MHz、典型 20 MHz，条件 VR=10 V, RL=50 Ω，Ω 是 U+2126，下一行写 -3 dB, λ=780 nm。终端电容典型 40 pF、最大 60 pF。光谱图号 KPINB0190EB，暗电流图号 KPINB0191EA，终端电容图号 KPINB0192EA。外形图号 KPINA0062EB。卷带只写在 S7478 下面，标题写成 Enbossed tape，少了一个 m。卷盘直径 ɸ254 mm，ɸ 是 U+0278，轴径 ɸ100 mm，带宽 24 mm，材料 PS，静电特性 Conductive，数量 1000 pcs/reel。没有写 S7478-02DS 的管装数量。末页写 Information described in this material is current as of November 2025。最后一行写 Cat. No. KPIN1034E07 Nov. 2025 DN，并写 Created in Japan。记为约 2025 年 11 月。`;
 
+const s7509SheetLead =
+  `手册仍是 ${s5106Sheet}。结构表 S7509/-10 这一行感光面积写 2 × 10 mm，× 是 U+00D7。窗材料 Silicone resin，封装 Ceramic，四只共用。这一行短路电流 22 µA，暗电流典型 0.5 nA、最大 5 nA，截止频率 20 MHz，终端电容 40 pF，噪声等效功率 1.7 × 10-14。µ 是 U+00B5。光谱范围 320 to 1100 nm、峰值 960 nm、λp 光灵敏度 0.72 A/W、660 nm 0.45 A/W、780 nm 0.57 A/W、830 nm 0.62 A/W，仍印在四只前面。暗电流温度系数 1.15 times/°C，反向电压 30 V、功耗 50 mW、工作温度 -40 to +100 °C、贮存温度 -40 to +125 °C、焊接温度 260 (3 times)，四只共用。托盘数量写 S5106, S7509: 100 pcs max./tray。卷带 S7509-10 的卷盘外径 ϕ254 mm，ϕ 是 U+03D5，轴径 ϕ100 mm，带宽 24 mm。S7509-10 是卷带包装，索引没有单独一行。外形图题写 S7509/-10。图上写 (4 ×) R0.25、Photosensitive area、Photosensitive surface、Silicone resin 和 (18 ×) 0.6。图上写 Burrs shall protrude no more than 0.3 mm on any side of package.。手册图号是 KPINA0055EB。产品页资源名是 KPINA0055EC.svg，最后一个字母是 C，不是 B。S5106 和 S5107 已经单独成页。S7510 是别的前缀，没有放进这一页。末页仍写 current as of December 2024，Cat. No. KPIN1033E14 Dec. 2024 DN，地址写 Chuo-ku。记为约 2024 年 12 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2372,6 +2375,32 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 105 行，newState 是 false。productExp 与 S7478 相同，没有写 stick packing。typeNameSort 写成 S07478-0002DS。thumbAlt 仍写 S7478 product photo。规格值和 S7478 相同。下一行是第 106 行，S7509。它用 s5106_etc_kpin1033e.pdf，是别的前缀。`,
         "手册把这一只写成 stick packing。电特性和 S7478 共用一列，没有单独的短路电流或暗电流。卷带数量只写在 S7478 下面。" +
           placeS7478,
+      ]),
+    ],
+  },
+
+  {
+    id: "s7509",
+    date: "2024-12",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S7509：滨松表面贴装芯片载体 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册与 S5106 相同，是 s5106_etc_kpin1033e.pdf。末页写 Information described in this material is current as of December 2024。最后一行写 Cat. No. KPIN1033E14 Dec. 2024 DN，记为约 2024 年 12 月。索引 newState 是 false，是第 106 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S7509", "2024-12", part("S7509"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句，句首是两个 U+0009，再加一个普通空格。Features 前面有两个普通空格，连字符后面没有空格。型号区 class 含 Type--Migration。产品页没有二级标题。h1 class=\"Title\" 只写 S7509。二级标题那个位置是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S7509 is a Si PIN photodiode sealed in chip carrier packages suitable for surface mount using automated solder reflow techniques. This photodiode has a large photosensitive area, making it suitable for spatial light transmission where a wide field-of-view angle is required. Other applications include POS scanners, power meters and analytical instruments.。packages 是复数。可见特性写在同一个 p 里，这个 p 以 br 开头。Features 是粗体，后面是 br。五条另起一行，行首是连字符，后面是一个普通空格：Photosensitive area: 2 × 10 mm、Ceramic chip carrier package for surface mount、Suitable for solder reflow、High sensitivity、Packing。Packing 下一行是 Tray: S7509，再下一行是 Reel: S7509-10。Tray 和 Reel 前面是 U+3000。× 是 U+00D7。产品页没有写应用栏。下载标 870 KB/PDF。aria-label 写 Si PIN photodiode S7509。主图 src 写成 k_s7509_pp_xx.jpg.thumb.252.252.jpg。alt 写 Si photodiode product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S7509。",
+        "规格表感光面积 10 × 2 mm，× 是 U+00D7，两边有空格。和可见特性里的 2 × 10 mm 顺序相反。封装 Ceramic。封装类别 Surface mount type。冷却 Non-cooled。反向电压最大 30 V。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.72 A/W。暗电流最大 5000 pA。截止频率典型 20 MHz。终端电容典型 40 pF。噪声等效功率典型 1.7×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s5106Measure +
+          "光谱图是 svg，data-asset 写成 kpinb0165eb.svg，字母是小写，文件名是 S5106 那张图。目录名是 03_15_new_Product_graph_svg。coreimg 时间戳 1635494707754。外形图标题写 Dimensional outline (unit: mm)，outline 是单数。data-asset 写成 KPINA0055EC.svg。目录名是 03_14_new_Product_Dimensional outline_svg，Dimensional 和 outline 之间有一个空格。coreimg 文件名写成小写 kpina0055ec.svg，时间戳 1635494579497。" +
+          s5106Docs,
+        `${indexIntro}这一行是第 106 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Chip carrier package for surface mount。产品页没有这句二级标题。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s7509_pp_xx.jpg。typeNameSort 写成 S07509。类型的值和显示都写成 --。感光面积的值写成 10 × 2，显示写成 10 × 2 mm，× 是 U+00D7。光谱范围的值写成 320 to 1100，显示才补上 nm。光灵敏度 0.72 A/W。暗电流 5000 pA。上升时间的值和显示都写成 --。截止频率的值写成 20，显示写成 20 MHz。终端电容 40 pF。噪声等效功率的值写成 1.7×10<sup>-14</sup>，× 是 U+00D7，显示补上 W/Hz<sup>1/2</sup>。封装 Ceramic，封装类别 Surface mount type。冷却 Non-cooled。手册标 870 KB。索引地址 ${index}。下一行是第 107 行，S7510。它共用这份手册，是别的前缀。`,
+        s7509SheetLead +
+          "产品页规格表写成 10 × 2 mm，索引也写成 10 × 2。手册结构表和产品页特性都写成 2 × 10 mm。产品页暗电流只写最大 5000 pA，对得上这一行最大 5 nA，没有写典型 0.5 nA。产品页截止频率 20 MHz、终端电容 40 pF、噪声等效功率 1.7×10<sup>-14</sup> 对得上这一行。产品页光灵敏度写成 0.72 A/W，测量条件写 λ=λp。" +
+          placePin,
       ]),
     ],
   },
