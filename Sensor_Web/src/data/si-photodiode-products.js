@@ -510,6 +510,15 @@ const s7509SheetLead =
 const s7510SheetLead =
   `手册仍是 ${s5106Sheet}。结构表 S7510/-10 这一行感光面积写 6 × 11 mm，× 是 U+00D7。窗材料 Silicone resin，封装 Ceramic，四只共用。这一行短路电流 72 µA，暗电流典型 1.0 nA、最大 10 nA，截止频率 15 MHz，终端电容 80 pF，噪声等效功率 2.5 × 10-14。µ 是 U+00B5。光谱范围、峰值和四档光灵敏度仍印在四只前面。暗电流温度系数 1.15 times/°C，反向电压 30 V、功耗 50 mW、工作温度 -40 to +100 °C、贮存温度 -40 to +125 °C、焊接温度 260 (3 times)，四只共用。托盘数量写 S5107, S7510: 50 pcs max./tray。卷带 S7510-10 的卷盘外径 ϕ254 mm，ϕ 是 U+03D5，轴径 ϕ100 mm，带宽 24 mm。S7510-10 是卷带包装，索引没有单独一行。外形图题写 S7510/-10。图上写 14.8 ± 0.2，± 是 U+00B1，并写 (4 ×) R0.3、Photosensitive area、Photosensitive surface、Silicone resin 和 (16 ×) 0.6。图上写 Burrs shall protrude no more than 0.3 mm on any side of package.。手册图号是 KPINA0056EB。产品页资源名是 KPINA0056EC.svg，最后一个字母是 C，不是 B。S5106、S5107 和 S7509 已经单独成页。末页仍写 current as of December 2024，Cat. No. KPIN1033E14 Dec. 2024 DN，地址写 Chuo-ku。记为约 2024 年 12 月。`;
 
+const s8193Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s8193_kspd1042e.pdf";
+
+const placeS8193 =
+  "手册应用写 X-ray analysis、X-ray detection。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。电特性里的光谱范围是没有闪烁体时的一条灵敏度范围，不是按波段成像，所以不放在技术下面。";
+
+const s8193SheetLead =
+  `手册 ${s8193Sheet}。文件名是 s8193_kspd1042e.pdf。目录号 KSPD1042E03。封面写 Si photodiode，再写 S8193。副题是 Detector for X-ray monitors。特性没有连字符：High sensitivity, high reliability photodiode with ceramic scintillator、High X-ray sensitivity: 1.8 times that of CWO、Less afterglow than CsI: <0.1%/3 ms, <0.01%/30 ms、Unlike CsI, has no deliquescence。% 前面没有空格。应用写 X-ray analysis、X-ray detection。绝对最大额定值表头写 (Ta=25 °C)，° 前面有空格。反向电压 5 V，工作温度 -10 to +60 °C，贮存温度 -20 to +70 °C。电特性表头写 Electrical and optical characteristics (without scintillator, Ta=25°C)，° 前面没有空格。光谱范围典型 190 to 1000 nm，峰值 720 nm。光灵敏度 λ=500 nm 典型 0.26 A/W，λ=λp 典型 0.5 A/W。暗电流典型 2 pA、最大 50 pA，条件 VR=10 mV。终端电容典型 950 pF，条件 VR=0 V, f=10 kHz。X 射线灵敏度标题写 X-ray sensitivity (reference value, tube current: 1.0 mA, aluminum filter: t=6 mm, distance=830 mm)。120 keV 典型 30 nA。注写 Depends on equipment and measurement conditions。暗电流图号 KSPDB0362EA，终端电容图号 KSPDB0153EA。外形图题写 Dimensional outline (unit: mm)。图上写 10.1 ± 0.1、9.2 ± 0.3、7.4 ± 0.2、Ceramic scintillator 8.9、t=1.3、Photosensitive surface、Anode terminal mark 和 Lead。± 是 U+00B1。手册图号是 KSPDB0129EB。产品页资源名是 KSPDA0129EB.svg，A 和 B 对调了一位。末页写 Information described in this material is current as of September 2016。最后一行写 Cat. No. KSPD1042E03 Sep. 2016 DN。地址写 Higashi-ku。记为约 2016 年 9 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2430,6 +2439,30 @@ export const siPhotodiodeProducts = [
         s7510SheetLead +
           "产品页规格表写成 11 × 6 mm，索引也写成 11 × 6。手册结构表和产品页特性都写成 6 × 11 mm。产品页暗电流只写最大 10000 pA，对得上这一行最大 10 nA，没有写典型 1.0 nA。产品页截止频率 15 MHz、终端电容 80 pF、噪声等效功率 2.5×10<sup>-14</sup> 对得上这一行。产品页光灵敏度写成 0.72 A/W，测量条件写 λ=λp。" +
           placePin,
+      ]),
+    ],
+  },
+
+  {
+    id: "s8193",
+    date: "2016-09",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S8193：滨松带陶瓷闪烁体的 X 射线监测光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s8193_kspd1042e.pdf。末页写 Information described in this material is current as of September 2016。最后一行写 Cat. No. KSPD1042E03 Sep. 2016 DN，记为约 2016 年 9 月。索引 newState 是 false，是第 108 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S8193", "2016-09", part("S8193"), [
+        "产品页没有写发布日期。导语写 Si photodiode，没有写 PIN。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes,Si photodiodes，逗号后面没有空格，同一句写了两遍，末尾没有空格。name=\"description\" 和 og:description 是同一句，句首就是 Features-，连字符后面没有空格。余辉那一句在说明里被截成 Less afterglow than CsI: -Unlike CsI, has no deliquescence，百分数没有留下。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Detector for X-ray monitors。二级标题下面是一个只含不换行空格的 p，U+00A0。没有正文段。可见特性四条写在同一个 p 里，Features 是粗体，后面是 br。每条另起一行，行首是连字符，后面是一个普通空格：High sensitivity, high reliability photodiode with ceramic scintillator、High X-ray sensitivity: 1.8 times that of CWO、Less afterglow than CsI: <0.1 %/3 ms, <0.01 %/30 ms、Unlike CsI, has no deliquescence。% 前面有一个普通空格。< 是页面写成 &lt;。产品页没有写应用栏。下载标 492 KB/PDF。aria-label 写 Si photodiode S8193。主图 src 写成 k_s8193_pp_xx.jpg.thumb.252.252.jpg。alt 写 Si photodiode product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S8193。",
+        "规格表感光面积 5.8 × 5.8 mm，× 是 U+00D7，两边有空格。封装 Ceramic。封装类别 With scintillator。冷却 Non-cooled。反向电压最大 5 V。暗电流最大 50 pA。终端电容典型 950 pF。没有光谱范围、峰值、光灵敏度、上升时间、截止频率、噪声等效功率，也没有测量条件这一行。表头 Package category 的 c 是小写。" +
+          "外形图是 svg，data-asset 写成 KSPDA0129EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg，Dimensional 和 outline 之间有一个空格。coreimg 文件名写成小写 kspda0129eb.svg，时间戳 1635494545142。产品页没有光谱图。相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF。技术笔记写成 Technical note / X-ray detectors，标 2.4 MB/PDF。",
+        `${indexIntro}这一行是第 108 行，newState 是 false。productName 写 Si photodiode。productExp 写 Detector for X-ray monitors。产品页二级标题也是这一句。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s8193_pp_xx.jpg。typeNameSort 写成 S08193。类型的值写成 For X-ray detection。感光面积的值写成 5.8 × 5.8，显示写成 5.8 × 5.8 mm，× 是 U+00D7。光谱范围、光灵敏度、上升时间、截止频率和噪声等效功率的值和显示都写成 --。暗电流 50 pA。终端电容 950 pF。封装 Ceramic，封装类别 With scintillator。冷却 Non-cooled。手册标 492 KB。索引地址 ${index}。下一行是第 109 行，S8385。它用 s8385_etc_kpin1064e.pdf，是别的前缀。`,
+        s8193SheetLead +
+          "产品页暗电流只写最大 50 pA，对得上最大 50 pA，没有写典型 2 pA，也没有写 VR=10 mV。产品页终端电容 950 pF，对得上典型值。产品页没有写光谱范围 190 to 1000 nm、峰值 720 nm，也没有写两档光灵敏度。余辉在产品页可见特性里 % 前面有空格，手册没有空格。产品页外形图文件名是 KSPDA0129EB.svg，手册图号是 KSPDB0129EB。" +
+          placeS8193,
       ]),
     ],
   },
