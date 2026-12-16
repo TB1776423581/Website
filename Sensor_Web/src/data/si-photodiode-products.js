@@ -492,6 +492,18 @@ const s6967SheetLead =
 const s6968SheetLead =
   `手册仍是 ${s6801Sheet}。特性写 High-speed response (S6968 series): 50 MHz typ. (VR=10 V, λ=850 nm)，λ 是 U+03BB。电特性表 S6968 这一行写光谱范围 320 to 1060 nm，光灵敏度最小 0.57、典型 0.63 A/W，条件是 λ=850 nm，短路电流最小 83、典型 104 µA。S6968-01 这一行写光谱范围 700 to 1060 nm，光灵敏度最小 0.5、典型 0.55 A/W，短路电流最小 57、典型 72 µA。峰值 920 nm、暗电流典型 0.5 nA、最大 5 nA、截止频率最小 30 MHz、典型 50 MHz、终端电容典型 50 pF、最大 100 pF，都印在这两行中间。温度系数 1.15 times/°C 和半角 ±35 印在四只中间。° 是 U+00B0，± 是 U+00B1。单位写 (degree)。光谱图号是 KPINB0214EB。S6801 已经单独成页。末页仍是 May 2022，Cat. No. KPIN1046E05。记为约 2022 年 5 月。`;
 
+const s7478Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s7478_kpin1034e.pdf";
+
+const s7478Measure =
+  "规格表没有类型，没有窗材料，没有上升时间，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，Typ.，℃ 是 U+2103，顺序是先温度再 Typ.，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 V，Cutoff frequency: V<sub>R</sub>=10 V，Terminal capacitance: V<sub>R</sub>=10 V, f=1 MHz，unless otherwise noted。1 和 M 之间有空格。测量条件没有写截止频率的负载和波长。";
+
+const placeS7478 =
+  "手册应用写 Automobile sensor，括号写成 ( Vehicle，V 前面有一个空格，后面是 Vehicle and traffic information system、laser radar、front window frost sensor、rain sensor，另外写 FSO (free space optics)。索引 productExp 写 bar code scanners、optical switches 和 spaial light transmission，spaial 少了一个 t。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s7478SheetLead =
+  `手册 ${s7478Sheet}。文件名是 s7478_kpin1034e.pdf。目录号 KPIN1034E07。正文写 The S7478 series are PIN photodiodes having a large photosensitive area and surface mount flat package with leads. There are two same products in different packing types; the S7478 is reel packing and the S7478-02DS is stick packing.。特性写 Surface mount plastic package: 9 × 9.6 × 1.5t mm，t 不是上标。产品页可见特性写成 Small plastic package，并把 t 写成上标。感光面积 5 × 5 mm，窗材料 Silicone resin。包装 S7478 是 Reel，S7478-02DS 是 Stick。反向电压 20 V，工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，焊接温度 240 (two times) °C，两只共用。注 *1 写 No dew condensation。注 *2 写 Reflow soldering, IPC/JEDEC J-STD-020 MSL 5a, see P.4。电特性表没有按型号分成两列。光谱范围典型 320 to 1100 nm，峰值 960 nm，光灵敏度最小 0.6、典型 0.72 A/W，条件 λ=λp。短路电流典型 26 µA，µ 是 U+00B5，条件 100 lx, 2856 K。暗电流典型 0.4 nA、最大 5 nA，条件 VR=10 V。温度系数 1.14 times/°C。截止频率最小 10 MHz、典型 20 MHz，条件 VR=10 V, RL=50 Ω，Ω 是 U+2126，下一行写 -3 dB, λ=780 nm。终端电容典型 40 pF、最大 60 pF。光谱图号 KPINB0190EB，暗电流图号 KPINB0191EA，终端电容图号 KPINB0192EA。外形图号 KPINA0062EB。卷带只写在 S7478 下面，标题写成 Enbossed tape，少了一个 m。卷盘直径 ɸ254 mm，ɸ 是 U+0278，轴径 ɸ100 mm，带宽 24 mm，材料 PS，静电特性 Conductive，数量 1000 pcs/reel。没有写 S7478-02DS 的管装数量。末页写 Information described in this material is current as of November 2025。最后一行写 Cat. No. KPIN1034E07 Nov. 2025 DN，并写 Created in Japan。记为约 2025 年 11 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2325,6 +2337,41 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 103 行，newState 是 false。productExp 与 S6968 相同，没有写 visible-cut。typeNameSort 写成 S06968-0001。光谱范围的值写成 700 to 1060。光灵敏度 0.55 A/W。下一行是第 104 行，S7478。它用 s7478_kpin1034e.pdf，是别的前缀。`,
         "手册把这一只写成 visible-cut package。光谱范围 700 to 1060 nm，典型光灵敏度 0.55 A/W，对得上产品页。短路电流典型 72 µA。峰值仍是印在两行中间的 920 nm。" +
           placeS6801,
+      ]),
+    ],
+  },
+
+  {
+    id: "s7478",
+    date: "2025-11",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S7478：滨松表面贴装塑料封装 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s7478_kpin1034e.pdf。末页写 Information described in this material is current as of November 2025。最后一行写 Cat. No. KPIN1034E07 Nov. 2025 DN，记为约 2025 年 11 月。索引 newState 都是 false，是第 104 行和第 105 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S7478", "2025-11", part("S7478"), [
+        "产品页没有写发布日期。导语写 PIN photodiode，没有写 Si。页面标题和 og:title 在型号和竖线之间有一个空格，标题写 Si PIN photodiode。name=\"description\" 和 og:description 是同一句。Features 和连字符之间没有空格，连字符后面也没有空格。说明里的封装写成 9 × 9.6 × 1.5t mm，t 不是上标。°C 和 Storage 之间是三个普通空格。keywords 写 Si photodiodes，末尾没有空格。型号区 class 含 Type--Migration。二级标题写在 span class=\"Txt__Limit\" 里，是一行：High reliability, Large photosensitive area (5 × 5 mm), Reel packing。× 是 U+00D7。可见特性四条：Small plastic package: 9 × 9.6 × 1.5<sup>t</sup> mm、Large photosensitive area: 5 × 5 mm、Operating temperature range: -25 to +85 °C、High sensitivity: 0.72 A/W (λ=960 nm)。贮存温度那一行前面是 U+00A0，没有连字符。° 是 U+00B0。产品页没有写应用栏。下载标 399 KB/PDF。aria-label 写 Si PIN photodiode S7478。主图 src 写成 k_s7478_pp_xx.jpg.thumb.252.252.jpg。alt 写 S7478 product photo。相关产品轮播列 S7478-02DS。" +
+          "一级标题写 S7478。",
+        "规格表感光面积 5.0 × 5.0 mm。封装 Plastic。封装类别 Surface mount type。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.72 A/W。暗电流最大 5000 pA。截止频率典型 20 MHz。终端电容典型 40 pF。没有噪声等效功率这一行。" +
+          s7478Measure +
+          "光谱图是 jpeg，data-asset 写成 k_s7478_sr_xx,0.jpg，逗号在文件名里。coreimg 文件名写成 k-s7478-sr-xx%2C0.jpeg，时间戳 1635494140611。外形图 data-asset 写成 KPINA0062EA.svg。coreimg 时间戳 1635494544366。相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，表面贴装注意事项 Precautions / Surface mount type products 标 407 KB/PDF。这一页没有金属、陶瓷和塑料产品注意事项。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，技术笔记 Technical note / Si photodiodes 标 2.8 MB/PDF。",
+        `${indexIntro}这一行是第 104 行，newState 是 false。productExp 写 Small package, high speed, high sensitivity. For bar code scanners, optical switches, spaial light transmission.。spaial 少了一个 t。产品页二级标题没有这句，改写成 High reliability 和 Reel packing。typeNameSort 写成 S07478。thumbAlt 写 S7478 product photo。缩略图文件名是 k_s7478_pp_xx.jpg。感光面积 5.0 × 5.0。光谱范围 320 to 1100。光灵敏度 0.72 A/W。暗电流 5000 pA。截止频率 20 MHz。终端电容 40 pF。上升时间和噪声等效功率都是 --。封装类别 Surface mount type。另一只放在同一页。`,
+        s7478SheetLead +
+          "产品页光灵敏度 0.72 A/W，测量条件写 λ=λp，对得上。产品页暗电流只写最大 5000 pA，对得上最大 5 nA。产品页截止频率 20 MHz、终端电容 40 pF，对得上典型值。产品页没有写最小截止频率 10 MHz，也没有写最大终端电容 60 pF。产品页外形图文件名是 KPINA0062EA.svg，手册图号是 KPINA0062EB。光谱图产品页是 jpeg，手册图号是 KPINB0190EB。" +
+          placeS7478,
+      ]),
+      page("S7478-02DS", "2025-11", part("S7478-02DS"), [
+        "产品页没有写发布日期。name=\"description\" 把型号写成 S7478-02DS，其余和 S7478 同一句。二级标题末尾改成 Stick packing，不是 Reel packing。可见特性与 S7478 相同。aria-label 写 Si PIN photodiode S7478-02DS。主图 src 仍是 k_s7478_pp_xx.jpg.thumb.252.252.jpg，文件名是 S7478。alt 写 S7478 product photo。相关产品轮播列 S7478。" +
+          "一级标题写 S7478-02DS。",
+        "规格表与 S7478 相同：感光面积 5.0 × 5.0 mm，封装 Plastic，封装类别 Surface mount type，光谱范围 320 to 1100 nm，峰值 960 nm，光灵敏度典型 0.72 A/W，暗电流最大 5000 pA，截止频率典型 20 MHz，终端电容典型 40 pF。" +
+          s7478Measure +
+          "光谱图和外形图的 data-asset、时间戳与 S7478 相同。相关文档多了金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products，标 290 KB/PDF。免责声明仍是 37 KB/PDF，表面贴装注意事项仍是 407 KB/PDF。选型指南 6.1 MB/PDF，技术笔记 2.8 MB/PDF。",
+        `${indexIntro}这一行是第 105 行，newState 是 false。productExp 与 S7478 相同，没有写 stick packing。typeNameSort 写成 S07478-0002DS。thumbAlt 仍写 S7478 product photo。规格值和 S7478 相同。下一行是第 106 行，S7509。它用 s5106_etc_kpin1033e.pdf，是别的前缀。`,
+        "手册把这一只写成 stick packing。电特性和 S7478 共用一列，没有单独的短路电流或暗电流。卷带数量只写在 S7478 下面。" +
+          placeS7478,
       ]),
     ],
   },
