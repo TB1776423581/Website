@@ -489,6 +489,9 @@ const s6967Measure =
 const s6967SheetLead =
   `手册仍是 ${s6775Sheet}。特性把 S6967 和 S6775 写成 visible to near infrared range，把 S6967-01 和 S6775-01 写成 visible-cut。感光面积仍是 5.5 × 4.8 mm，有效感光面积 26.4 mm2。短路电流按型号顺序，S6967 是 26 µA，S6967-01 是 18 µA。产品页截止频率 50 MHz、终端电容 50 pF、暗电流最大 5000 pA、噪声等效功率 2.0×10<sup>-14</sup>。手册噪声等效功率里有 2.0 × 10-14，标 *2。S6775 已经单独成页。末页仍是 May 2024，Cat. No. KPIN1048E12。记为约 2024 年 5 月。`;
 
+const s6968SheetLead =
+  `手册仍是 ${s6801Sheet}。特性写 High-speed response (S6968 series): 50 MHz typ. (VR=10 V, λ=850 nm)，λ 是 U+03BB。电特性表 S6968 这一行写光谱范围 320 to 1060 nm，光灵敏度最小 0.57、典型 0.63 A/W，条件是 λ=850 nm，短路电流最小 83、典型 104 µA。S6968-01 这一行写光谱范围 700 to 1060 nm，光灵敏度最小 0.5、典型 0.55 A/W，短路电流最小 57、典型 72 µA。峰值 920 nm、暗电流典型 0.5 nA、最大 5 nA、截止频率最小 30 MHz、典型 50 MHz、终端电容典型 50 pF、最大 100 pF，都印在这两行中间。温度系数 1.15 times/°C 和半角 ±35 印在四只中间。° 是 U+00B0，± 是 U+00B1。单位写 (degree)。光谱图号是 KPINB0214EB。S6801 已经单独成页。末页仍是 May 2022，Cat. No. KPIN1046E05。记为约 2022 年 5 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2285,6 +2288,43 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 101 行，newState 是 false。productExp 与 S6967 相同，没有写 visible-cut。typeNameSort 写成 S06967-0001。光谱范围的值仍写成 320 to 1060。光灵敏度 0.63 A/W。下一行是第 102 行，S6968。它用 s6801_etc_kpin1046e.pdf，是别的前缀。`,
         "手册把这一只写成 visible-cut，和产品页说明一致。产品页规格表却仍写 320 to 1060 nm，没有改成截止可见光后的起点。短路电流 18 µA。" +
           placeS6775,
+      ]),
+    ],
+  },
+
+  {
+    id: "s6968",
+    date: "2022-05",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S6968：滨松 φ14 mm 透镜塑料封装 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册与 S6801 相同，是 s6801_etc_kpin1046e.pdf。末页写 Information described in this material is current as of May 2022。最后一行写 Cat. No. KPIN1046E05 May 2022 DN，记为约 2022 年 5 月。索引 newState 都是 false，是第 102 行和第 103 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S6968", "2022-05", part("S6968"), [
+        "产品页没有写发布日期。没有 name=\"description\"，也没有 og:description。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。型号区 class 含 Type--Migration。二级标题写在 span class=\"Txt__Limit\" 里，是一行：φ14 mm lens plastic package，φ 是 U+03C6。特性六条：High-speed response、Clear type、Plastic packages with φ14 mm lens、Directivity: 35° (half angle)、Photosensitive area size: φ14 mm (lens diameter)、Effective photosensitive area: 150 mm<sup>2</sup>。° 是 U+00B0，35 和度之间没有空格。产品页没有写 High sensitivity，也没有写应用栏。下载标 468 KB/PDF。aria-label 写 Si PIN photodiode S6968。主图 src 写成 k_s6968_pp_xx.jpg.thumb.252.252.jpg，文件名和这一只相同。alt 写 Si photodiode product photo。S6801 的产品页用的是这张图。相关产品轮播按 S6801、S6801-01、S6968-01 排。" +
+          "一级标题写 S6968。",
+        "规格表感光面积 φ14 mm。封装 Plastic。封装类别 With lens。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1060 nm。峰值 920 nm。光灵敏度典型 0.63 A/W。暗电流最大 5000 pA。截止频率典型 50 MHz。终端电容典型 50 pF。没有噪声等效功率这一行。" +
+          s6801Measure +
+          "光谱图是 svg，data-asset 写成 KPINB0214.svg，没有 EB。coreimg 时间戳 1739421821843。外形图 data-asset 写成 KPINA0044EC,0.svg，逗号在文件名里。coreimg 文件名写成 kpina0044ec%2C0.svg，时间戳 1635494543858。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 102 行，newState 是 false。productExp 写 φ14 mm lens plastic package，φ 是 U+03C6。产品页二级标题也是这一句。typeNameSort 写成 S06968。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s6968_pp_xx.jpg。感光面积的值写成 φ14。光谱范围 320 to 1060。光灵敏度 0.63 A/W。截止频率 50 MHz。噪声等效功率是 --。封装类别 With lens。另一只放在同一页。`,
+        s6968SheetLead +
+          "产品页光灵敏度写成 0.63 A/W，测量条件写 λ=960 nm。手册这一列的条件是 λ=850 nm，特性也把 0.63 A/W 写成 λ=850 nm。产品页暗电流最大 5000 pA，对得上印在两行中间的最大 5 nA。产品页截止频率 50 MHz、终端电容 50 pF，对得上典型值。产品页没有写最小截止频率 30 MHz，也没有写最大终端电容 100 pF。产品页光谱图文件名是 KPINB0214.svg，手册图号是 KPINB0214EB。外形图号是 KPINA0044EC。" +
+          placeS6801,
+      ]),
+      page("S6968-01", "2022-05", part("S6968-01"), [
+        "产品页没有写发布日期。同样没有 name=\"description\"。特性第二条写成 Visible-cut type，不是 Clear type。其余四条封装、指向性和感光面积与 S6968 相同。二级标题相同。aria-label 写 Si PIN photodiode S6968-01。主图 src 写成 k_s6968-01_pp_xx.jpg.thumb.252.252.jpg，文件名和这一只相同。alt 写 Si photodiode product photo。S6801-01 的产品页用的是这张图。相关产品轮播按 S6801、S6801-01、S6968 排。" +
+          "一级标题写 S6968-01。",
+        "规格表感光面积 φ14 mm。封装 Plastic。封装类别 With lens。反向电压最大 20 V。光谱范围 700 to 1060 nm。峰值 920 nm。光灵敏度典型 0.55 A/W。暗电流最大 5000 pA。截止频率典型 50 MHz。终端电容典型 50 pF。没有噪声等效功率这一行。" +
+          s6801Measure +
+          "光谱图 data-asset 仍是 KPINB0214.svg，coreimg 时间戳改成 1739421847009。外形图时间戳与 S6968 相同，1635494543858。" +
+          s5971Docs,
+        `${indexIntro}这一行是第 103 行，newState 是 false。productExp 与 S6968 相同，没有写 visible-cut。typeNameSort 写成 S06968-0001。光谱范围的值写成 700 to 1060。光灵敏度 0.55 A/W。下一行是第 104 行，S7478。它用 s7478_kpin1034e.pdf，是别的前缀。`,
+        "手册把这一只写成 visible-cut package。光谱范围 700 to 1060 nm，典型光灵敏度 0.55 A/W，对得上产品页。短路电流典型 72 µA。峰值仍是印在两行中间的 920 nm。" +
+          placeS6801,
       ]),
     ],
   },
