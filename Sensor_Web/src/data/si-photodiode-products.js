@@ -555,6 +555,18 @@ const placeS8559 =
 const s8559SheetLead =
   `手册 ${s8559Sheet}。文件名是 s8559_kspd1051e.pdf。目录号 KSPD1051E06。页眉写 Si photodiode，再写 S8559。特性写 Si photodiode coupled to low cost CsI scintillator、Ideal for detection of X-ray energy below 100 keV。应用写 X-ray detection、X-ray monitors。绝对最大额定值表头写 (Ta=25 °C)，° 前面有空格。反向电压符号写成 VR Max.，Max 的 M 是大写，后面有句点，数值 5 V。工作温度 -10 to +60 °C，贮存温度 -20 to +70 °C。电特性表头写 Electrical and optical characteristics (without scintillator, Ta=25 °C)，° 前面有空格。光谱范围典型 190 to 1000 nm，峰值 720 nm。光灵敏度栏写成 Photo sensitivity，两个词。条件 λ=500 nm，典型 0.26 A/W。暗电流条件 VR=10 mV，典型 2 pA、最大 50 pA。终端电容条件 VR=0 V, f=10 kHz，典型 950 pF。X 射线灵敏度标题写 X-ray sensitivity (reference value, tube current: 1.0 mA, aluminum filter: t=6 mm, distance=830 mm)。120 kV 典型 52 nA。注写成 Note) Depends on equipment and measurement conditions.，括号不是冒号。注意事项写 Avoid storing or using S8559 at high humidity because CsI scintillator has deliquescence.。暗电流图号 KSPDB0362EA，终端电容图号 KSPDB0153EB。外形图题写 Dimensional outline (unit: mm)。图上写 10.1 ± 0.1、CsI (Tl) 8.9、t=3.0、Photosensitive surface、9.2 ± 0.3、7.4 ± 0.2、Anode terminal mark 和 Lead。± 是 U+00B1。手册图号是 KSPDA0145EC。末页写 Information described in this material is current as of October 2026。最后一行写 Cat. No.  KSPD1051E06，No. 和目录号之间有两个空格，下一行写 Oct. 2026 DN，并写 Created in Japan。记为约 2026 年 10 月。`;
 
+const s8650Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s8650_kpin1061e.pdf";
+
+const s8650Measure =
+  "规格表没有类型，没有窗材料，也没有上升时间。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=70 V，Cutoff frequency: V<sub>R</sub>=70 V，Terminal capacitance: V<sub>R</sub>=70 V, f=1 MHz，Noise equivalent power: V<sub>R</sub>=70 V, λ=λp，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS8650 =
+  "手册应用写 Scintillation X-ray detectors、Calorimeters, etc.。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s8650SheetLead =
+  `手册 ${s8650Sheet}。文件名是 s8650_kpin1061e.pdf。目录号 KPIN1061E04。封面写 Si PIN photodiode，再写 S8650。副题是 Flat surface ideal for bonding to scintillator。正文里的 flat 被拆开，ﬂ 是 U+FB02，后面有一个空格再接 at。平坦度 ±5 μm，± 是 U+00B1，μ 是 U+03BC。特性写 Flat epoxy coating surface ideal for bonding to scintillator、Flatness: ±5 μm、Photosensitive area: 10 × 10 mm。应用写 Scintillation X-ray detectors、Calorimeters, etc.。绝对最大额定值表头写 (Ta=25 °C)，° 前面有空格。反向电压符号写成 VR Max.，Max 的 M 是大写，后面有句点，数值 100 V。工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C。电特性表头写 (Ta=25 °C)。光谱范围典型 340 to 1100 nm，峰值 960 nm。光灵敏度 λ=λp 典型 0.66 A/W，BGO: λ=480 nm 典型 0.30 A/W，CsI (Tl): λ=540 nm 典型 0.37 A/W。暗电流条件 VR=70 V，典型 2 nA、最大 6 nA。截止频率典型 40 MHz，条件 λ=780 nm, VR=70 V，RL=50 Ω，Ω 是 U+03A9，-3 dB。终端电容典型 40 pF，条件 VR=70 V, f=1 MHz。噪声等效功率典型 3.8 × 10-14，条件 VR=70 V, λ=λp。光谱图号 KPINB0231EC，暗电流图号 KPINB0255EB，终端电容图号 KPINB0256EB。外形图题写 Dimensional outline (unit: mm, tolerance unless otherwise noted: ±0.2)。图上写 Photosensitive area 10 × 10、Resin、White ceramic、Lead、0.45、1.25，并写 Epoxy resin flatness: ±5 µm，µ 是 U+00B5。手册图号是 KPINA0088EB。产品页资源名也是 KPINA0088EB.svg。末页写 Information described in this material is current as of April, 2012。April 后面有逗号。最后一行写 Cat. No. KPIN1061E04  Apr. 2012 DN，E04 和 Apr 之间有两个空格。地址写 Higashi-ku。记为约 2012 年 4 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2599,6 +2611,31 @@ export const siPhotodiodeProducts = [
         s8559SheetLead +
           "产品页暗电流只写最大 50 pA，对得上最大 50 pA，没有写典型 2 pA，也没有写 VR=10 mV。产品页终端电容 950 pF，对得上典型值。产品页没有写光谱范围 190 to 1000 nm、峰值 720 nm，也没有写 λ=500 nm 的 0.26 A/W。手册相关信息写 Technical note / Si photodiodes。产品页技术笔记写成 X-ray detectors。外形图产品页是 jpeg，手册图号是 KSPDA0145EC。" +
           placeS8559,
+      ]),
+    ],
+  },
+
+  {
+    id: "s8650",
+    date: "2012-04",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S8650：滨松可粘接闪烁体的平坦窗口 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s8650_kpin1061e.pdf。末页写 Information described in this material is current as of April, 2012。最后一行写 Cat. No. KPIN1061E04 Apr. 2012 DN，记为约 2012 年 4 月。索引 newState 是 false，是第 113 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S8650", "2012-04", part("S8650"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes,Si photodiodes，逗号后面没有空格，同一句写了两遍，末尾没有空格。name=\"description\" 和 og:description 是同一句。between. 和 We 接上，中间没有空格。order 和 with 接上，写成 orderwith。us. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。scintillator 和 Flatness 接上，中间没有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Flat surface ideal for bonding to scintillator。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S8650 Si PIN photodiode has an epoxy coating window processed to have a flat surface (flatness: ±5 μm). When bonded to a scintillator, the flat surface allows highly tight coupling to the scintillator so bubbles are unlikely to penetrate in between. We also accept special orders for machining flat surfaces on other ceramic package products. Feel free to place an order with us.。± 是 U+00B1，μ 是 U+03BC。正文里 between. 和 We 之间有空格，order 和 with 之间也有空格。可见特性写在下一个 p 里，这个 p 以 br 开头。Features 是粗体，后面是 br。第一条另起一行，行首是连字符，后面是一个普通空格：Flat epoxy coating surface ideal for bonding to scintillator。下一行写 Flatness: ±5 μm，行首没有连字符。再下一行是 Photosensitive area: 10 × 10 mm，行首是连字符。× 是 U+00D7。产品页没有写应用栏。下载标 351 KB/PDF。aria-label 写 Si PIN photodiode S8650。主图 src 写成 k_s8650_pp_xx.jpg.thumb.252.252.jpg。alt 写 S8650 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S8650。",
+        "规格表感光面积 10 × 10 mm，× 是 U+00D7，两边有空格。封装 Ceramic。封装类别 For X-ray detection。冷却 Non-cooled。反向电压最大 100 V。光谱范围 340 to 1100 nm。峰值 960 nm。光灵敏度典型 0.66 A/W。暗电流最大 6000 pA。截止频率典型 40 MHz。终端电容典型 40 pF。噪声等效功率典型 3.8×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s8650Measure +
+          "光谱图是 jpeg，data-asset 写成 k_s8650_sr_xx,0.jpg，逗号在文件名里。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 文件名写成 k-s8650-sr-xx%2C0.jpeg，下划线换成连字符，时间戳 1635494128927。外形图标题写 Dimensional outline (unit: mm)，outline 是单数。data-asset 写成 KPINA0088EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg，Dimensional 和 outline 之间有一个空格。coreimg 文件名写成小写 kpina0088eb.svg，时间戳 1635494580103。相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF。技术笔记写成 Technical note / X-ray detectors，标 2.4 MB/PDF。",
+        `${indexIntro}这一行是第 113 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Flat surface ideal for bonding to scintillator。产品页二级标题也是这一句。thumbAlt 写 S8650 product photo。缩略图文件名是 k_s8650_pp_xx.jpg。typeNameSort 写成 S08650。类型的值写成 For X-ray detection。感光面积的值写成 10 × 10，显示写成 10 × 10 mm，× 是 U+00D7。光谱范围的值写成 340 to 1100，显示才补上 nm。光灵敏度 0.66 A/W。暗电流 6000 pA。上升时间的值和显示都写成 --。截止频率的值写成 40，显示写成 40 MHz。终端电容 40 pF。噪声等效功率的值写成 3.8×10<sup>-14</sup>，× 是 U+00D7，显示补上 W/Hz<sup>1/2</sup>。封装 Ceramic。封装类别的值和显示都写成 --。产品页规格表却写成 For X-ray detection。冷却 Non-cooled。手册标 351 KB。索引地址 ${index}。下一行是第 114 行，S8729。它用 s8385_etc_kpin1064e.pdf，是别的前缀。同一前缀还有第 115 行 S8729-04 和第 116 行 S8729-10。`,
+        s8650SheetLead +
+          "产品页光灵敏度写成 0.66 A/W，测量条件写 λ=λp，对得上。产品页没有写 BGO 的 0.30 A/W，也没有写 CsI (Tl) 的 0.37 A/W。产品页暗电流只写最大 6000 pA，对得上最大 6 nA，没有写典型 2 nA。产品页截止频率 40 MHz、终端电容 40 pF、噪声等效功率 3.8×10<sup>-14</sup> 对得上。产品页反向电压最大 100 V，对得上 VR Max. 100 V。外形图产品页文件名是 KPINA0088EB.svg，和手册图号相同。" +
+          placeS8650,
       ]),
     ],
   },
