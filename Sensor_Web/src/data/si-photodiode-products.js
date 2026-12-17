@@ -531,6 +531,18 @@ const placeS8385 =
 const s8385SheetLead =
   `手册 ${s8385Sheet}。文件名是 s8385_etc_kpin1064e.pdf。目录号 KPIN1064E07。正文写 The S8385/S8729 series is a family of large area Si PIN photodiodes molded into a miniature plastic SIP package (75% smaller in cubic volume than conventional types). Also available are lead forming types that save space when mounted on a PC board.。特性写 Small plastic package: 4 × 4.8 × 1.8 t mm，t 两边有空格，不是上标。High sensitivity, high-speed response，speed 前面有连字符。产品页写成 high speed，没有连字符。光谱分成 S8385, S8729, S8729-10: for visible to infrared range (λ=320 to 1100 nm) 和 S8729-04: for infrared (λ=760 to 1100 nm)。感光面积 S8385: 2 × 2 mm，S8729 series: 2 × 3.3 mm。结构表 S8385 这一行有效感光面积 4 mm2，封装 Plastic。外形栏是私用区字符 U+F0C0。反向电压 20 V、功耗 50 mW、工作温度 -25 to +85 °C、贮存温度 -40 to +100 °C，四只共用。注写成 Note)，括号不是冒号。电特性表 S8385 这一行：光谱范围 320 to 1100 nm，λp 光灵敏度 0.56 A/W，660 nm 0.4 A/W，780 nm 0.48 A/W，830 nm 0.5 A/W，短路电流 4.2 µA，µ 是 U+00B5，暗电流典型 0.1 nA、最大 1.0 nA，终端电容 12 pF，噪声等效功率 1.0 × 10-14。峰值 960 nm、温度系数 1.15 times/°C、截止频率 25 MHz 各印了一格，四只共用。截止频率条件 VR=5 V，λ=780 nm，RL=50 Ω，Ω 是 U+03A9，-3 dB。S8729 是别的前缀，没有放进这一页。光谱图号 KPINB0271EC。产品页资源名是 KPINB0271EB.svg，最后一个字母是 B，不是 C。暗电流图号 KPINB0273EB，终端电容图号 KPINB0272EB。指向性图 S8385 的图号是 KPINB0404EA。外形图题写 S8385, S8729, S8729-04。图注写 Standard packing: stick (50 pcs/stick)，并写 Tolerance unless otherwise noted: ±0.1, ±2°，X, Y≤±0.2, θ≤±2°。手册图号是 KPINA0090EC。产品页资源名是 KPINA0090EB.svg，最后一个字母是 B，不是 C。末页写 Information described in this material is current as of April 2019。最后一行写 Cat. No. KPIN1064E07 Apr. 2019 DN。地址写 Higashi-ku。记为约 2019 年 4 月。`;
 
+const s8552Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s8552_s8553_kspd1050e.pdf";
+
+const s8552Measure =
+  "规格表没有峰值，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Typ. 写在 Ta 前面，Photosensitivity: λ=193 nm，λ 是 U+03BB，冒号后面有一个空格，unless otherwise noted。测量条件没有写暗电流、上升时间和终端电容。";
+
+const placeS8552 =
+  "手册应用写 Vacuum UV monitor 和 Excimer laser monitor。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s8552SheetLead =
+  `手册 ${s8552Sheet}。文件名是 s8552_s8553_kspd1050e.pdf。目录号 KSPD1050E04。正文写 The S8552 and S8553 photodiodes have sensitivity in the vacuum UV region. They are specially suitable for excimer laser (ArF: 193 nm, KrF: 248 nm) monitoring. Their design optimized for use in the VUV region provides improved stability in sensitivity for VUV light irradiation compared to previous products.。特性写 Improved reliability for excimer lasers (ArF: 193 nm, KrF: 248 nm)。感光面积 S8552: 10 × 10 mm，S8553: 18 × 18 mm。无窗封装 S8552: 16.5 × 15.0 mm ceramic package，S8553: 25.5 × 25.5 mm ceramic package。应用写 Vacuum UV monitor、Excimer laser monitor。绝对最大额定值表头写 (Ta=25 °C, unless otherwise noted)，° 前面有空格。反向电压 5 V，工作温度 -20 to +60 °C，贮存温度 -55 to +80 °C，两只共用。注 * 写 No dew condensation。电特性表头写 (Ta=25 °C)。S8552 这一列：光谱范围典型 190 to 1000 nm，光灵敏度条件 λ=193 nm，最小 45、典型 60 mA/W，暗电流条件 VR=10 mV，典型 0.05 nA、最大 1.0 nA，终端电容条件 VR=0 V, f=10 kHz，典型 4.0 nF，上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+03A9，10 to 90%，典型 9 µs，µ 是 U+00B5。S8553 是别的前缀，没有放进这一页。光谱响应图号 KSPDB0357EA。短波放大图号 KSPDB0358EA，图注 (Typ. Ta=25 ˚C)，˚ 是 U+02DA。真空紫外照射图号 KSPDB0359EA，条件写成 [Typ. Ta=25 °C, ArF excimer laser, 0.1 mJ/cm2/pulse, f=100 Hz, λ=193 nm, pulse width=15 ns (FWHM)]。外形图题写 S8552。图上写 16.5 ± 0.2、Photosensitive area 10 × 10、15.1 ± 0.3、12.5 ± 0.2、Anode terminal mark 和 ɸ0.5 lead，ɸ 是 U+0278，± 是 U+00B1。手册图号是 KSPDA0144EA。产品页资源名是 KSPDA0144.svg，没有 EA。末页写 Information described in this material is current as of June, 2023。June 后面有逗号。最后一行写 Cat. No. KSPD1050E04 Jun. 2023 DN。地址写 Higashi-ku。记为约 2023 年 6 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2501,6 +2513,31 @@ export const siPhotodiodeProducts = [
         s8385SheetLead +
           "产品页光灵敏度写成 0.48 A/W，测量条件写 λ=780 nm，对得上 780 nm 这一列。手册 λp 那一列是 0.56 A/W，产品页没有写。产品页暗电流只写最大 1000 pA，对得上最大 1.0 nA，没有写典型 0.1 nA。产品页截止频率 25 MHz、终端电容 12 pF、噪声等效功率 1.0×10<sup>-14</sup> 对得上。产品页感光面积写成 2.0 × 2.0 mm，特性写成 2 × 2 mm，手册也写成 2 × 2 mm。" +
           placeS8385,
+      ]),
+    ],
+  },
+
+  {
+    id: "s8552",
+    date: "2023-06",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S8552：滨松真空紫外监测光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s8552_s8553_kspd1050e.pdf。末页写 Information described in this material is current as of June, 2023。最后一行写 Cat. No. KSPD1050E04 Jun. 2023 DN，记为约 2023 年 6 月。索引 newState 是 false，是第 110 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S8552", "2023-06", part("S8552"), [
+        "产品页没有写发布日期。导语写 Si photodiode，没有写 PIN。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。没有 name=\"description\"。og:description 是空标签，没有 content。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Vacuum UV (VUV) monitoring photodiodes。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 S8552 have sensitivity in the vacuum UV region. It is specially suitable for excimer laser (ArF: 193 nm, KrF: 248 nm) monitoring.。have 用了复数动词。specially 不是 especially。下一句用 br 接上：Its design optimized for use in the VUV region provides improved stability in sensitivity for VUV light irradiation compared to previous products.。可见特性三条写在下一个 p 里。Features 是粗体，后面是 br。每条另起一行，行首是连字符，后面是一个普通空格：Improved reliability for excimer lasers (ArF: 193 nm, KrF: 248 nm)、Large photosensitive area: 10 × 10 mm、Windowless package: 16.5 × 15.0 mm ceramic package。× 是 U+00D7。产品页没有写应用栏。下载标 405 KB/PDF。aria-label 写 Si photodiode S8552。主图 src 写成 k_s8552_pp_xx.jpg.thumb.252.252.jpg。alt 写 S8552 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S8552。",
+        "规格表感光面积 10 × 10 mm，× 是 U+00D7，两边有空格。封装 Ceramic。封装类别 Unsealed。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。光灵敏度典型 0.06 A/W。暗电流最大 1000 pA。上升时间典型 9 μs，μ 是 U+03BC。终端电容典型 4000 pF。没有峰值，没有截止频率，也没有噪声等效功率。" +
+          s8552Measure +
+          "曲线标题写 Variation in sensitivity due to VUV exposure。图是 svg，data-asset 写成 KSPDB0359EA.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kspdb0359ea.svg，时间戳 1635494719562。外形图标题写 Dimensional outline (unit: mm)，outline 是单数。data-asset 写成 KSPDA0144.svg，没有字母后缀。目录名是 03_14_new_Product_Dimensional outline_svg，Dimensional 和 outline 之间有一个空格。coreimg 文件名写成小写 kspda0144.svg，时间戳 1739422158378。未封装提示写 The chip of this product is not sealed and is exposed.。引号写成 “Precautions / Unsealed products”，“ 是 U+201C。提示段末尾多写了一个 </p>。这份注意事项标 373 KB/PDF，相关文档里又出现一次。免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，技术笔记 Technical note / Si photodiodes 标 2.8 MB/PDF。",
+        `${indexIntro}这一行是第 110 行，newState 是 false。productName 写 Si photodiode。productExp 写 Vacuum UV (VUV) monitoring photodiodes。产品页二级标题也是这一句。thumbAlt 写 S8552 product photo。缩略图文件名是 k_s8552_pp_xx.jpg。typeNameSort 写成 S08552。类型的值写成 For VUV detection。感光面积的值写成 10 × 10，显示写成 10 × 10 mm，× 是 U+00D7。光谱范围的值写成 190 to 1000，显示才补上 nm。光灵敏度 0.06 A/W。暗电流 1000 pA。上升时间的值写成 9，显示写成 9 μs，μ 是 U+03BC。截止频率的值和显示都写成 --。终端电容 4000 pF。噪声等效功率的值和显示都写成 --。封装 Ceramic，封装类别 Unsealed。冷却 Non-cooled。手册标 405 KB。索引地址 ${index}。下一行是第 111 行，S8553。它共用这份手册，是别的前缀。`,
+        s8552SheetLead +
+          "产品页光灵敏度写成 0.06 A/W，对得上典型 60 mA/W。产品页没有写最小 45 mA/W。产品页暗电流只写最大 1000 pA，对得上最大 1.0 nA，没有写典型 0.05 nA，也没有写 VR=10 mV。产品页上升时间 9 μs，μ 是 U+03BC。手册单位是 µs，µ 是 U+00B5。产品页终端电容 4000 pF，对得上典型 4.0 nF。产品页曲线文件名是 KSPDB0359EA.svg，和真空紫外照射图号相同。手册光谱响应图号是 KSPDB0357EA，产品页没有放这张。外形图产品页文件名没有 EA。" +
+          placeS8552,
       ]),
     ],
   },
