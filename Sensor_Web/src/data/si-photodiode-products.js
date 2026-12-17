@@ -567,6 +567,9 @@ const placeS8650 =
 const s8650SheetLead =
   `手册 ${s8650Sheet}。文件名是 s8650_kpin1061e.pdf。目录号 KPIN1061E04。封面写 Si PIN photodiode，再写 S8650。副题是 Flat surface ideal for bonding to scintillator。正文里的 flat 被拆开，ﬂ 是 U+FB02，后面有一个空格再接 at。平坦度 ±5 μm，± 是 U+00B1，μ 是 U+03BC。特性写 Flat epoxy coating surface ideal for bonding to scintillator、Flatness: ±5 μm、Photosensitive area: 10 × 10 mm。应用写 Scintillation X-ray detectors、Calorimeters, etc.。绝对最大额定值表头写 (Ta=25 °C)，° 前面有空格。反向电压符号写成 VR Max.，Max 的 M 是大写，后面有句点，数值 100 V。工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C。电特性表头写 (Ta=25 °C)。光谱范围典型 340 to 1100 nm，峰值 960 nm。光灵敏度 λ=λp 典型 0.66 A/W，BGO: λ=480 nm 典型 0.30 A/W，CsI (Tl): λ=540 nm 典型 0.37 A/W。暗电流条件 VR=70 V，典型 2 nA、最大 6 nA。截止频率典型 40 MHz，条件 λ=780 nm, VR=70 V，RL=50 Ω，Ω 是 U+03A9，-3 dB。终端电容典型 40 pF，条件 VR=70 V, f=1 MHz。噪声等效功率典型 3.8 × 10-14，条件 VR=70 V, λ=λp。光谱图号 KPINB0231EC，暗电流图号 KPINB0255EB，终端电容图号 KPINB0256EB。外形图题写 Dimensional outline (unit: mm, tolerance unless otherwise noted: ±0.2)。图上写 Photosensitive area 10 × 10、Resin、White ceramic、Lead、0.45、1.25，并写 Epoxy resin flatness: ±5 µm，µ 是 U+00B5。手册图号是 KPINA0088EB。产品页资源名也是 KPINA0088EB.svg。末页写 Information described in this material is current as of April, 2012。April 后面有逗号。最后一行写 Cat. No. KPIN1061E04  Apr. 2012 DN，E04 和 Apr 之间有两个空格。地址写 Higashi-ku。记为约 2012 年 4 月。`;
 
+const s8729SheetLead =
+  `手册仍是 ${s8385Sheet}。特性写 S8729 series: 2 × 3.3 mm，并写 Lead forming type also available (S8729-10)。光谱分成 S8385, S8729, S8729-10: for visible to infrared range (λ=320 to 1100 nm) 和 S8729-04: for infrared (λ=760 to 1100 nm)。结构表把 2 × 3.3 mm 和有效感光面积 6.6 mm2 印在 S8729-04 这一行。电特性表 S8729 和 S8729-10 这两行相同：光谱范围 320 to 1100 nm，λp 光灵敏度 0.7 A/W，660 nm 0.45 A/W，780 nm 0.55 A/W，830 nm 0.6 A/W，短路电流 7.5 µA，噪声等效功率 1.1 × 10-14。S8729-04 这一行：光谱范围 760 to 1100 nm，λp 光灵敏度 0.68 A/W，660 nm 和 780 nm 是短横，830 nm 0.52 A/W，短路电流 5 µA，暗电流典型 0.2 nA、最大 2.0 nA，终端电容 16 pF，噪声等效功率 1.2 × 10-14。暗电流和终端电容没有再印在另外两行。峰值 960 nm、温度系数 1.15 times/°C、截止频率 25 MHz 印在一行，四只共用。S8385 已经单独成页。外形图题写 S8385, S8729, S8729-04，手册图号是 KPINA0090EC。S8729-10 另有外形图，图号 KPINA0091EC。末页仍是 April 2019，Cat. No. KPIN1064E07。记为约 2019 年 4 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2636,6 +2639,54 @@ export const siPhotodiodeProducts = [
         s8650SheetLead +
           "产品页光灵敏度写成 0.66 A/W，测量条件写 λ=λp，对得上。产品页没有写 BGO 的 0.30 A/W，也没有写 CsI (Tl) 的 0.37 A/W。产品页暗电流只写最大 6000 pA，对得上最大 6 nA，没有写典型 2 nA。产品页截止频率 40 MHz、终端电容 40 pF、噪声等效功率 3.8×10<sup>-14</sup> 对得上。产品页反向电压最大 100 V，对得上 VR Max. 100 V。外形图产品页文件名是 KPINA0088EB.svg，和手册图号相同。" +
           placeS8650,
+      ]),
+    ],
+  },
+
+  {
+    id: "s8729",
+    date: "2019-04",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S8729：滨松微型塑料单列直插 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。三只共用这一页。手册与 S8385 相同，是 s8385_etc_kpin1064e.pdf。末页写 Information described in this material is current as of April 2019。最后一行写 Cat. No. KPIN1064E07 Apr. 2019 DN，记为约 2019 年 4 月。索引 newState 都是 false，是第 114 行到第 116 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S8729", "2019-04", part("S8729"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。types). 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。说明里的封装写成 1.8t mm，t 不是上标。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：SIP plastic package。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S8729 is a large area Si PIN photodiode molded into a miniature plastic SIP package (75% smaller in cubic volume than conventional types).。可见特性五条，行首是连字符，后面是一个普通空格：Small plastic package: 4 × 4.8 × 1.8<sup>t</sup> mm、2-pin SIP lead type (lead length: 4.9 mm)、High sensitivity, high speed response、For visible to infrared range (λ=320 to 1100 nm)、Photosensitive area: 2 × 3.3 mm。speed 前面没有连字符。t 是上标。× 是 U+00D7。产品页没有写应用栏。下载标 514 KB/PDF。aria-label 写 Si PIN photodiode S8729。主图 src 写成 k_s8729_pp_xx.jpg.thumb.252.252.jpg，没有 alt。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S8729。",
+        "规格表感光面积 2.0 × 3.3 mm。封装 Plastic。封装类别 --。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.55 A/W。暗电流最大 2000 pA。截止频率典型 25 MHz。终端电容典型 16 pF。噪声等效功率典型 1.1×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s8385Measure +
+          "光谱图是 jpeg，data-asset 写成 k_s8385_sr_xx,0.jpg，文件名是 S8385，逗号在文件名里。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 时间戳 1635494127665。外形图 data-asset 写成 KPINA0090EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 时间戳 1635494545405。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 114 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 SIP plastic package。产品页二级标题也是这一句。thumbAlt 是空的。缩略图文件名是 k_s8729_pp_xx.jpg。typeNameSort 写成 S08729。类型的值和显示都写成 --。感光面积的值写成 2.0 × 3.3。光谱范围 320 to 1100。光灵敏度 0.55 A/W。暗电流 2000 pA。上升时间是 --。截止频率 25 MHz。终端电容 16 pF。噪声等效功率 1.1×10<sup>-14</sup>。封装 Plastic，封装类别 --。冷却 Non-cooled。手册标 514 KB。另外两只放在同一页。`,
+        s8729SheetLead +
+          "产品页光灵敏度写成 0.55 A/W，测量条件写 λ=780 nm，对得上 780 nm 这一列。手册 λp 那一列是 0.7 A/W，产品页没有写。产品页暗电流最大 2000 pA、终端电容 16 pF，手册这两格只印在 S8729-04 那一行。" +
+          placeS8385,
+      ]),
+      page("S8729-04", "2019-04", part("S8729-04"), [
+        "产品页没有写发布日期。说明和可见特性把光谱写成 For infrared (λ=760 to 1100 nm)。其余封装尺寸、引脚和体积句子与 S8729 相同。aria-label 写 Si PIN photodiode S8729-04。主图 src 写成 k_s8729-04_pp_xx.jpg.thumb.252.252.jpg。alt 写 S8729-04 product photo。" +
+          "一级标题写 S8729-04。",
+        "规格表感光面积 2.0 × 3.3 mm。光谱范围 760 to 1100 nm。峰值 960 nm。光灵敏度典型 0.68 A/W。暗电流最大 2000 pA。截止频率典型 25 MHz。终端电容典型 16 pF。噪声等效功率典型 1.2×10<sup>-14</sup> W/Hz<sup>1/2</sup>。封装 Plastic。封装类别 --。反向电压最大 20 V。" +
+          s8385Measure +
+          "光谱图和外形图的 data-asset、时间戳与 S8729 相同，仍是 S8385 的光谱 jpeg 和 KPINA0090EB.svg。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 115 行，newState 是 false。productExp 与 S8729 相同。thumbAlt 写 S8729-04 product photo。typeNameSort 写成 S08729-0004。光谱范围的值写成 760 to 1100。光灵敏度 0.68 A/W。暗电流 2000 pA。噪声等效功率 1.2×10<sup>-14</sup>。`,
+        "手册这一行 660 nm 和 780 nm 是短横，λp 是 0.68 A/W。产品页光灵敏度写成 0.68 A/W，测量条件仍写 λ=780 nm。产品页暗电流最大 2000 pA，对得上这一行最大 2.0 nA。终端电容 16 pF 对得上这一行。" +
+          placeS8385,
+      ]),
+      page("S8729-10", "2019-04", part("S8729-10"), [
+        "产品页没有写发布日期。正文多一句：It is a lead forming type that saves space when mounted on a PC board.。可见特性六条，第五条写成 Lead forming type，第六条写成 Active area: 2 × 3.3 mm，不是 Photosensitive area。aria-label 写 Si PIN photodiode S8729-10。主图 src 写成 k_s8729-10_pp_xx.jpg.thumb.252.252.jpg。alt 写 S8729-10 product photo。" +
+          "一级标题写 S8729-10。",
+        "规格表与 S8729 相同：感光面积 2.0 × 3.3 mm，光谱范围 320 to 1100 nm，峰值 960 nm，光灵敏度典型 0.55 A/W，暗电流最大 2000 pA，截止频率典型 25 MHz，终端电容典型 16 pF，噪声等效功率典型 1.1×10<sup>-14</sup> W/Hz<sup>1/2</sup>。" +
+          s8385Measure +
+          "光谱图是 svg，data-asset 写成 KPINB0271EB.svg。目录名是 03_15_new_Product_graph_svg。coreimg 时间戳 1635494722482。外形图 data-asset 写成 KPINA0091EC.svg。coreimg 时间戳 1635494546165。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 116 行，newState 是 false。productExp 与 S8729 相同，没有写 lead forming。thumbAlt 写 S8729-10 product photo。typeNameSort 写成 S08729-0010。规格值和 S8729 相同。下一行是第 117 行，S8745-01。它用 s8745-01_etc_kspd1065e.pdf，是别的前缀。`,
+        "手册把这一只写成 lead forming type。电特性和 S8729 同一行数字。外形图号是 KPINA0091EC，产品页文件名也是 KPINA0091EC.svg。" +
+          placeS8385,
       ]),
     ],
   },
