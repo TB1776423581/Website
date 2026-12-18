@@ -585,6 +585,18 @@ const s8745SheetLead =
 const s8746SheetLead =
   `手册仍是 ${s8745Sheet}。结构表 S8746-01 这一列感光面积 5.8 × 5.8 mm，封装 TO-8，窗材料 Quartz glass。光谱范围 190 to 1100 nm。光灵敏度 λ=200 nm 是 0.12 V/nW，λ=λp 是 0.52 V/nW。噪声等效功率 λ=λp, f=10 Hz 是 15 fW/Hz<sup>1/2</sup>。输出失调电压 ±4 mV。峰值 960 nm、反馈电阻 1 GΩ、反馈电容 5 pF、截止频率 32 Hz 仍是三只共用的格子。外形图在右图，题写 S8746-01。图上写 ɸ15.2 ± 0.3、ɸ14.0 ± 0.2、Window、ɸ10.0 ± 0.2、10.16 ± 0.2 和 5.08 ± 0.2，ɸ 是 U+0278。手册图号是 KSPDA0159EA。产品页资源名也是 KSPDA0159EA.svg。S8745 已经单独成页。末页仍是 May 2022，Cat. No. KSPD1065E05。记为约 2022 年 5 月。`;
 
+const s9055Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s9055_series_kpin1065e.pdf";
+
+const s9055Measure =
+  "规格表没有类型，没有噪声等效功率，也没有上升时间。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=850 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=2 V，Cutoff frequency: V<sub>R</sub>=2 V，Terminal capacitance: V<sub>R</sub>=2 V, f=1 MHz，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS9055 =
+  "手册应用写 Optical fiber communications、High-speed measurement system、Optical inter-connection。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s9055SheetLead =
+  `手册 ${s9055Sheet}。文件名是 s9055_series_kpin1065e.pdf。目录号 KPIN1065E05。封面写 Si PIN photodiodes，是复数，再写 S9055 series。副题分成两行：Flat response characteristics up to high frequency，下一行只有 bands。正文写 The S9055 series Si PIN photodiodes deliver a high-speed response exceeding 1 GHz at low bias voltage (VR=2 V)。amplifiers 被拆开，ﬁ 是 U+FB01，后面有一个空格再接 ers。产品页写成 trans-impedance，中间有连字符。特性写 S9055: 1.5 GHz (VR=2 V, -3 dB)，S9055-01: 2 GHz (VR=2 V, -3 dB)。电容 S9055: 0.8 pF (VR=2 V)，S9055-01: 0.5 pF (VR=2 V)。平坦度写成 Frequency flatness: -0.5 dB max. (VR=2 V, λ=830 nm, f=100 MHz)。电特性表的平坦度条件写成 VR=2 V, λ=850 nm，再写 f=100 MHz，两只最大都是 -0.5 dB。感光面积 S9055 是 ϕ0.2 mm，S9055-01 是 ϕ0.1 mm，ϕ 是 U+03D5。产品页写成 φ，φ 是 U+03C6。反向电压 20 V、工作温度 -40 to +100 °C、贮存温度 -55 to +125 °C，两只共用。光谱范围都是 320 to 1000 nm，峰值都是 700 nm。光灵敏度条件 λ=850 nm，最小 0.2 A/W、典型 0.25 A/W。暗电流条件 VR=2 V，典型 1 pA、最大 100 pA。终端电容 S9055 典型 0.8 pF、最大 1.2 pF，S9055-01 典型 0.5 pF、最大 0.75 pF。截止频率 S9055 最小 1.0 GHz、典型 1.5 GHz，S9055-01 最小 1.5 GHz、典型 2 GHz。条件 VR=2 V, RL=25 Ω，Ω 是 U+03A9，-3 dB。外形图号 KPINA0071EB。产品页资源名也是 KPINA0071EB.svg。末页写 Information described in this material is current as of September 2017。最后一行写 Cat. No. KPIN1065E05  Sep. 2017 DN，E05 和 Sep 之间有两个空格。地址写 Higashi-ku。记为约 2017 年 9 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2765,6 +2777,43 @@ export const siPhotodiodeProducts = [
         s8746SheetLead +
           "产品页噪声等效功率写成 15.0×10<sup>-15</sup>，对得上 15 fW/Hz<sup>1/2</sup>。产品页没有写光灵敏度 0.52 V/nW。产品页反向电压最大 20 V，手册写的是运放电源 ±20 V。窗材料是石英玻璃，产品页规格表没有这一行。外形图产品页文件名是 KSPDA0159EA.svg，和手册图号相同。" +
           placeS8745,
+      ]),
+    ],
+  },
+
+  {
+    id: "s9055",
+    date: "2017-09",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S9055：滨松高频平坦响应 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s9055_series_kpin1065e.pdf。末页写 Information described in this material is current as of September 2017。最后一行写 Cat. No. KPIN1065E05 Sep. 2017 DN，记为约 2017 年 9 月。索引 newState 都是 false，是第 120 行和第 121 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S9055", "2017-09", part("S9055"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。amplifiers. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。说明写 The S9055 Si PIN photodiode delivers，photodiode 是单数。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Flat response characteristics up to high frequency bands。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S9055 Si PIN photodiode delivers a high-speed response exceeding 1 GHz at low bias voltage (V<sub>R</sub>=2 V). The low capacitance (less than 1 pF) makes the S9055 ideal for combination with high-speed trans-impedance amplifiers.。trans 和 impedance 之间有连字符。可见特性四条，行首是连字符，后面是一个普通空格：Flat response characteristics up to high frequency bands、High-speed response: 1.5 GHz (V<sub>R</sub>=2 V, -3 dB)、Low capacitance: 0.8 pF (V<sub>R</sub>=2 V)、Highly reliable package: 3-pin TO-18 package。产品页没有写应用栏。下载标 530 KB/PDF。aria-label 写 Si PIN photodiode S9055。主图 src 写成 k_s7912_s9055_pp_xx.jpg.thumb.252.252.jpg，文件名里还有 S7912。alt 写 S9055 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S9055。",
+        "规格表感光面积 φ0.2 mm，φ 是 U+03C6。封装 Metal。封装类别 TO-18。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1000 nm。峰值 700 nm。光灵敏度典型 0.25 A/W。暗电流最大 100 pA。截止频率典型 1500 MHz。终端电容典型 0.8 pF。没有噪声等效功率这一行，也没有上升时间。" +
+          s9055Measure +
+          "光谱图是 jpeg，data-asset 写成 k_s9055_sr_xx,0.jpg，逗号在文件名里。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 文件名写成 k-s9055-sr-xx%2C0.jpeg，时间戳 1635494130510。外形图 data-asset 写成 KPINA0071EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 时间戳 1635494580885。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 120 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Flat response characteristics up to high frequency，没有 bands。产品页二级标题多了 bands。thumbAlt 写 S9055 product photo。缩略图文件名是 k_s7912_s9055_pp_xx.jpg。typeNameSort 写成 S09055。类型的值和显示都写成 --。感光面积的值写成 φ0.2，φ 是 U+03C6。光谱范围 320 to 1000。光灵敏度 0.25 A/W。暗电流 100 pA。上升时间是 --。截止频率 1500 MHz。终端电容 0.8 pF。噪声等效功率是 --。封装 Metal，封装类别 TO-18。冷却 Non-cooled。手册标 530 KB。另一只放在同一页。`,
+        s9055SheetLead +
+          "产品页截止频率写成 1500 MHz，对得上典型 1.5 GHz。产品页暗电流只写最大 100 pA，没有写典型 1 pA。产品页终端电容只写典型 0.8 pF，没有写最大 1.2 pF。产品页峰值 700 nm，对得上。" +
+          placeS9055,
+      ]),
+      page("S9055-01", "2017-09", part("S9055-01"), [
+        "产品页没有写发布日期。说明和正文把 photodiode 写成 photodiodes，deliver 是复数。特性第二条写成 High-speed response: 2 GHz (V<sub>R</sub>=2 V, -3 dB)，第三条写成 Low capacitance: 0.5 pF (V<sub>R</sub>=2 V)。二级标题与 S9055 相同，都有 bands。aria-label 写 Si PIN photodiode S9055-01。主图仍是 k_s7912_s9055_pp_xx.jpg.thumb.252.252.jpg。alt 仍写 S9055 product photo。" +
+          "一级标题写 S9055-01。",
+        "规格表感光面积 φ0.1 mm。封装 Metal。封装类别 TO-18。反向电压最大 20 V。光谱范围 320 to 1000 nm。峰值 700 nm。光灵敏度典型 0.25 A/W。暗电流最大 100 pA。截止频率典型 2000 MHz。终端电容典型 0.5 pF。没有噪声等效功率这一行。" +
+          s9055Measure +
+          "光谱图和外形图的 data-asset、时间戳与 S9055 相同。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 121 行，newState 是 false。productExp 写 Flat response characteristics up to high frequency bands，有 bands。typeNameSort 写成 S09055-0001。感光面积的值写成 φ0.1。截止频率 2000 MHz。终端电容 0.5 pF。下一行是第 122 行，S9119-01。它用 s9119-01_kpin1094e.pdf，是别的前缀。`,
+        "手册截止频率典型 2 GHz，产品页写成 2000 MHz。终端电容典型 0.5 pF、最大 0.75 pF，产品页只写典型 0.5 pF。暗电流最大仍是 100 pA。" +
+          placeS9055,
       ]),
     ],
   },
