@@ -609,6 +609,18 @@ const placeS9119 =
 const s9119SheetLead =
   `手册 ${s9119Sheet}。文件名是 s9119-01_kpin1094e.pdf。目录号 KPIN1094E02。正文和产品页第一句相同。特性四条与产品页相同。应用写成 Optical switchs，少了一个 e，另一条是 Optical measurement equipment。结构表感光面积 0.88 × 0.88 mm，封装 TO-18，窗材料 Epoxy resin。反向电压 30 V。工作温度 -30 to +85 °C，贮存温度 -30 to +100 °C，条件都写 No dew condensation。光谱范围典型 320 to 1060 nm，峰值 920 nm。光灵敏度条件 λ=870 nm，典型 0.63 A/W。短路电流条件 2856 K, 100 lx，最小 1.2 µA、典型 1.8 µA，µ 是 U+00B5。暗电流条件 VR=10 V，典型 0.01 nA、最大 1 nA。温度系数符号写成 ∆TID，∆ 是 U+2206，典型 1.15 times/°C。截止频率典型 80 MHz，条件 VR=10 V, RL=50 Ω，Ω 是 U+2126，λ=830 nm, -3 dB。终端电容典型 5 pF，条件 VR=10 V, f=1 MHz。光谱图号 KPINB0446EA。产品页资源名是 kpinb0446ea.svg，字母是小写。外形图题写 Dimensional outline (unit: mm)。图上写 ϕ5.4 ± 0.1、ϕ4.2 ± 0.1、Photosensitive area 0.88 × 0.88、Epoxy resin、Photosensitive surface 和 ϕ0.45 Lead，ϕ 是 U+03D5。图注写 Distance from photosensitivity area center to base center，photosensitivity 不是 photosensitive，并写 -0.12≤X≤+0.12、-0.12≤Y≤+0.12，≤ 是 U+2264。手册图号是 KPINA0126EB。产品页资源名是 KPINA0126.svg，没有 EB。包装写 Bagged (polyethylene bag) 1000 pcs max./bag。焊接温度写成 260 ℃ max. (10 s or less, once)，℃ 是 U+2103。末页写 Information described in this material is current as of December 2025。最后一行写 Cat. No. KPIN1094E02，下一行写 Dec. 2025 DN，并写 Created in Japan。记为约 2025 年 12 月。`;
 
+const s9195Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s9195_kpin1068e.pdf";
+
+const s9195Measure =
+  "规格表没有类型，也没有上升时间。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=405 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 V，Cutoff frequency: V<sub>R</sub>=10 V, λ=405 nm，Terminal capacitance: V<sub>R</sub>=10 V, f=1 MHz，Noise equivalent power: V<sub>R</sub>=10 V, λ=λp，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS9195 =
+  "手册应用写 Violet-laser detection and monitor。这句话对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s9195SheetLead =
+  `手册 ${s9195Sheet}。文件名是 s9195_kpin1068e.pdf。目录号 KPIN1068E02。封面写 Si PIN photodiode，是单数，再写 S9195。副题是一行：Si PIN photodiode for violet-laser detection。正文两句和产品页相同。特性四条与产品页相同。应用写 Violet-laser detection and monitor。没有结构表。绝对最大额定值的标题没有写温度。反向电压 20 V，符号写成 VR max。工作温度 -40 to +100 °C，贮存温度 -55 to +125 °C，° 是 U+00B0。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 320 to 1000 nm，峰值 840 nm。光灵敏度条件 λ=405 nm，最小 0.25 A/W、典型 0.28 A/W。暗电流条件 VR=10 V，典型 0.5 nA、最大 5 nA。终端电容条件 VR=10 V, f=1 MHz，典型 60 pF、最大 80 pF。截止频率最小 30 MHz、典型 50 MHz，条件 VR=10 V, RL=50 Ω，Ω 是 U+03A9，λ=405 nm, -3 dB。噪声等效功率条件 VR=10 V, λ=λp，典型值写成 2.5 × 10-14，× 两边有空格，指数没有写成上标。单位写成 W/Hz1/2，1/2 没有写成上标。光谱图号 KPINB0289EB。光灵敏度温度特性图号 KPINB0290EB。暗电流图号 KPINB0291EB。终端电容图号 KPINB0292EB。外形图题写 Dimensional outline (unit: mm)。横排文字写 13.9 ± 0.2、12.35 ± 0.1、10.5 ± 0.1、Photosensitive surface、0.45 lead、7.5 ± 0.2、Anode terminal mark、1.4 和 Common to case。lead 的 l 是小写。图注写 The borosilicate glass window may extend a maximum of 0.1 mm beyond the upper surface of the cap.，borosilicate 的 b 是小写。手册图号是 KPINA0094EB。产品页资源名也是 KPINA0094EB.svg。注意事项的项目符号是 ∙，∙ 是 U+2219。末页写 Information described in this material is current as of September 2017.，句号后面有一个空格。最后一行写 Cat. No. KPIN1068E02  Sep. 2017 DN，E02 和 Sep 之间有两个空格。地址写 Higashi-ku。记为约 2017 年 9 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2852,6 +2864,32 @@ export const siPhotodiodeProducts = [
         s9119SheetLead +
           "产品页光灵敏度 0.63 A/W，测量条件写 λ=870 nm，对得上。产品页暗电流只写最大 1000 pA，对得上最大 1 nA，没有写典型 0.01 nA。产品页截止频率 80 MHz、终端电容 5 pF、峰值 920 nm，对得上。产品页没有写短路电流。窗材料环氧树脂，产品页规格表没有这一行。" +
           placeS9119,
+      ]),
+    ],
+  },
+
+  {
+    id: "s9195",
+    date: "2017-09",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S9195：滨松紫光激光探测用 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s9195_kpin1068e.pdf。末页写 Information described in this material is current as of September 2017。最后一行写 Cat. No. KPIN1068E02 Sep. 2017 DN，记为约 2017 年 9 月。索引 newState 是 false，是第 123 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S9195", "2017-09", part("S9195"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。area. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。各条特性之间也是连字符，连字符前面没有空格，后面有一个空格。violet-lasers 和 high-speed 中间是连字符。λ 是 U+03BB。感光面积的 × 是 U+00D7，两边有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Si PIN photodiode for violet-laser detection。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S9195 is a Si PIN photodiode designed to have enhanced sensitivity in the emission wavelength range of violet-lasers. A high-speed response is achieved despite the large photosensitive area.。可见特性四条，行首是连字符，后面是一个普通空格：High sensitivity: 0.28 A/W typ. (λ=405 nm)、High-speed response: 50 MHz typ. (V<sub>R</sub>=10 V)、Photosensitive area: 5.0 × 5.0 mm、TO-8 metal package。产品页没有写应用栏。下载标 514 KB/PDF。aria-label 写 Si PIN photodiode S9195。主图 src 写成 k_s9195_pp_xx.jpg.thumb.252.252.jpg。alt 写 S9195 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S9195。",
+        "规格表感光面积 5.0 × 5.0 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-8。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1000 nm。峰值 840 nm。光灵敏度典型 0.28 A/W。暗电流最大 5000 pA。截止频率典型 50 MHz。终端电容典型 60 pF。噪声等效功率典型 2.5×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。没有上升时间。" +
+          s9195Measure +
+          "光谱图是 jpg，data-asset 写成 k_s9195_sr_xx,0.jpg，文件名里有逗号。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 文件名写成 k-s9195-sr-xx%2C0.jpeg，下划线换成连字符，逗号写成 %2C，时间戳 1635494131030。外形图 data-asset 写成 KPINA0094EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0094eb.svg，时间戳 1635494647015。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 123 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Si PIN photodiode for violet-laser detection。产品页二级标题也是这一句。thumbAlt 写 S9195 product photo。缩略图文件名是 k_s9195_pp_xx.jpg。typeNameSort 写成 S09195。类型的值和显示都写成 --。感光面积 5.0 × 5.0。光谱范围 320 to 1000。光灵敏度 0.28 A/W。暗电流 5000 pA。上升时间是 --。截止频率 50 MHz。终端电容 60 pF。噪声等效功率的值写成 2.5×10<sup>-14</sup>，显示写成 W/Hz<sup>1/2</sup>。封装 Metal，封装类别 TO-8。冷却 Non-cooled。手册标 514 KB。索引地址 ${index}。下一行是第 124 行，S9219。第 125 行 S9219-01 同一前缀，手册都是 s9219_series_kspd1063e.pdf。`,
+        s9195SheetLead +
+          "产品页光灵敏度 0.28 A/W，测量条件写 λ=405 nm，对得上典型值，没有写最小 0.25 A/W。产品页暗电流只写最大 5000 pA，对得上最大 5 nA，没有写典型 0.5 nA。产品页截止频率只写典型 50 MHz，没有写最小 30 MHz。产品页测量条件没有写 RL=50 Ω，也没有写 -3 dB。产品页终端电容只写典型 60 pF，没有写最大 80 pF。产品页噪声等效功率写成 2.5×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册文本层 × 两边有空格，指数和 1/2 都没有写成上标。产品页峰值 840 nm，对得上。窗材料写在外形图注里，产品页规格表没有这一行。" +
+          placeS9195,
       ]),
     ],
   },
