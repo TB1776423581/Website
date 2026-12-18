@@ -597,6 +597,18 @@ const placeS9055 =
 const s9055SheetLead =
   `手册 ${s9055Sheet}。文件名是 s9055_series_kpin1065e.pdf。目录号 KPIN1065E05。封面写 Si PIN photodiodes，是复数，再写 S9055 series。副题分成两行：Flat response characteristics up to high frequency，下一行只有 bands。正文写 The S9055 series Si PIN photodiodes deliver a high-speed response exceeding 1 GHz at low bias voltage (VR=2 V)。amplifiers 被拆开，ﬁ 是 U+FB01，后面有一个空格再接 ers。产品页写成 trans-impedance，中间有连字符。特性写 S9055: 1.5 GHz (VR=2 V, -3 dB)，S9055-01: 2 GHz (VR=2 V, -3 dB)。电容 S9055: 0.8 pF (VR=2 V)，S9055-01: 0.5 pF (VR=2 V)。平坦度写成 Frequency flatness: -0.5 dB max. (VR=2 V, λ=830 nm, f=100 MHz)。电特性表的平坦度条件写成 VR=2 V, λ=850 nm，再写 f=100 MHz，两只最大都是 -0.5 dB。感光面积 S9055 是 ϕ0.2 mm，S9055-01 是 ϕ0.1 mm，ϕ 是 U+03D5。产品页写成 φ，φ 是 U+03C6。反向电压 20 V、工作温度 -40 to +100 °C、贮存温度 -55 to +125 °C，两只共用。光谱范围都是 320 to 1000 nm，峰值都是 700 nm。光灵敏度条件 λ=850 nm，最小 0.2 A/W、典型 0.25 A/W。暗电流条件 VR=2 V，典型 1 pA、最大 100 pA。终端电容 S9055 典型 0.8 pF、最大 1.2 pF，S9055-01 典型 0.5 pF、最大 0.75 pF。截止频率 S9055 最小 1.0 GHz、典型 1.5 GHz，S9055-01 最小 1.5 GHz、典型 2 GHz。条件 VR=2 V, RL=25 Ω，Ω 是 U+03A9，-3 dB。外形图号 KPINA0071EB。产品页资源名也是 KPINA0071EB.svg。末页写 Information described in this material is current as of September 2017。最后一行写 Cat. No. KPIN1065E05  Sep. 2017 DN，E05 和 Sep 之间有两个空格。地址写 Higashi-ku。记为约 2017 年 9 月。`;
 
+const s9119Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s9119-01_kpin1094e.pdf";
+
+const s9119Measure =
+  "规格表没有类型，没有噪声等效功率，也没有上升时间。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=870 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 V，Cutoff frequency: V<sub>R</sub>=10 V, R<sub>L</sub>=50 Ω，Ω 是 U+03A9，λ=830 nm, -3 dB，Terminal capacitance: V<sub>R</sub>=10 V, f=1 MHz，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS9119 =
+  "手册应用写 Optical switchs、Optical measurement equipment。switchs 少了一个 e。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s9119SheetLead =
+  `手册 ${s9119Sheet}。文件名是 s9119-01_kpin1094e.pdf。目录号 KPIN1094E02。正文和产品页第一句相同。特性四条与产品页相同。应用写成 Optical switchs，少了一个 e，另一条是 Optical measurement equipment。结构表感光面积 0.88 × 0.88 mm，封装 TO-18，窗材料 Epoxy resin。反向电压 30 V。工作温度 -30 to +85 °C，贮存温度 -30 to +100 °C，条件都写 No dew condensation。光谱范围典型 320 to 1060 nm，峰值 920 nm。光灵敏度条件 λ=870 nm，典型 0.63 A/W。短路电流条件 2856 K, 100 lx，最小 1.2 µA、典型 1.8 µA，µ 是 U+00B5。暗电流条件 VR=10 V，典型 0.01 nA、最大 1 nA。温度系数符号写成 ∆TID，∆ 是 U+2206，典型 1.15 times/°C。截止频率典型 80 MHz，条件 VR=10 V, RL=50 Ω，Ω 是 U+2126，λ=830 nm, -3 dB。终端电容典型 5 pF，条件 VR=10 V, f=1 MHz。光谱图号 KPINB0446EA。产品页资源名是 kpinb0446ea.svg，字母是小写。外形图题写 Dimensional outline (unit: mm)。图上写 ϕ5.4 ± 0.1、ϕ4.2 ± 0.1、Photosensitive area 0.88 × 0.88、Epoxy resin、Photosensitive surface 和 ϕ0.45 Lead，ϕ 是 U+03D5。图注写 Distance from photosensitivity area center to base center，photosensitivity 不是 photosensitive，并写 -0.12≤X≤+0.12、-0.12≤Y≤+0.12，≤ 是 U+2264。手册图号是 KPINA0126EB。产品页资源名是 KPINA0126.svg，没有 EB。包装写 Bagged (polyethylene bag) 1000 pcs max./bag。焊接温度写成 260 ℃ max. (10 s or less, once)，℃ 是 U+2103。末页写 Information described in this material is current as of December 2025。最后一行写 Cat. No. KPIN1094E02，下一行写 Dec. 2025 DN，并写 Created in Japan。记为约 2025 年 12 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2814,6 +2826,32 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 121 行，newState 是 false。productExp 写 Flat response characteristics up to high frequency bands，有 bands。typeNameSort 写成 S09055-0001。感光面积的值写成 φ0.1。截止频率 2000 MHz。终端电容 0.5 pF。下一行是第 122 行，S9119-01。它用 s9119-01_kpin1094e.pdf，是别的前缀。`,
         "手册截止频率典型 2 GHz，产品页写成 2000 MHz。终端电容典型 0.5 pF、最大 0.75 pF，产品页只写典型 0.5 pF。暗电流最大仍是 100 pA。" +
           placeS9055,
+      ]),
+    ],
+  },
+
+  {
+    id: "s9119-01",
+    date: "2025-12",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S9119-01：滨松可见到近红外的宽指向 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s9119-01_kpin1094e.pdf。末页写 Information described in this material is current as of December 2025。最后一行写 Cat. No. KPIN1094E02 Dec. 2025 DN，记为约 2025 年 12 月。索引 newState 是 false，是第 122 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S9119-01", "2025-12", part("S9119-01"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。resin. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Si PIN photodiode for visible to near infrared。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S9119-01 is a wide directional Si PIN photodiode in a TO-18 package with a potted transparent epoxy resin.。可见特性四条，行首是连字符，后面是一个普通空格：Resin potting type、Low dark current、Low capacitance, high-speed response、Wide directivity。产品页没有写应用栏。下载标 590 KB/PDF。aria-label 写 Si PIN photodiode S9119-01。主图 src 写成 k_s9119-01_pp_xx.jpg.thumb.252.252.jpg。alt 写 S9119-01 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S9119-01。",
+        "规格表感光面积 0.88 × 0.88 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-18。冷却 Non-cooled。反向电压最大 30 V。光谱范围 320 to 1060 nm。峰值 920 nm。光灵敏度典型 0.63 A/W。暗电流最大 1000 pA。截止频率典型 80 MHz。终端电容典型 5 pF。没有噪声等效功率这一行，也没有上升时间。" +
+          s9119Measure +
+          "光谱图是 svg，data-asset 写成 kpinb0446ea.svg，字母是小写。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 时间戳 1635494174548。外形图 data-asset 写成 KPINA0126.svg，没有字母后缀。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0126.svg，时间戳 1767580208640。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 122 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Si PIN photodiode for visible to near infrared。产品页二级标题也是这一句。thumbAlt 写 S9119-01 product photo。缩略图文件名是 k_s9119-01_pp_xx.jpg。typeNameSort 写成 S09119-0001。类型的值和显示都写成 --。感光面积 0.88 × 0.88。光谱范围 320 to 1060。光灵敏度 0.63 A/W。暗电流 1000 pA。上升时间是 --。截止频率 80 MHz。终端电容 5 pF。噪声等效功率是 --。封装 Metal，封装类别 TO-18。冷却 Non-cooled。手册标 590 KB。索引地址 ${index}。下一行是第 123 行，S9195。它用 s9195_kpin1068e.pdf，是别的前缀。`,
+        s9119SheetLead +
+          "产品页光灵敏度 0.63 A/W，测量条件写 λ=870 nm，对得上。产品页暗电流只写最大 1000 pA，对得上最大 1 nA，没有写典型 0.01 nA。产品页截止频率 80 MHz、终端电容 5 pF、峰值 920 nm，对得上。产品页没有写短路电流。窗材料环氧树脂，产品页规格表没有这一行。" +
+          placeS9119,
       ]),
     ],
   },
