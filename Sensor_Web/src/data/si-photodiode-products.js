@@ -570,6 +570,18 @@ const s8650SheetLead =
 const s8729SheetLead =
   `手册仍是 ${s8385Sheet}。特性写 S8729 series: 2 × 3.3 mm，并写 Lead forming type also available (S8729-10)。光谱分成 S8385, S8729, S8729-10: for visible to infrared range (λ=320 to 1100 nm) 和 S8729-04: for infrared (λ=760 to 1100 nm)。结构表把 2 × 3.3 mm 和有效感光面积 6.6 mm2 印在 S8729-04 这一行。电特性表 S8729 和 S8729-10 这两行相同：光谱范围 320 to 1100 nm，λp 光灵敏度 0.7 A/W，660 nm 0.45 A/W，780 nm 0.55 A/W，830 nm 0.6 A/W，短路电流 7.5 µA，噪声等效功率 1.1 × 10-14。S8729-04 这一行：光谱范围 760 to 1100 nm，λp 光灵敏度 0.68 A/W，660 nm 和 780 nm 是短横，830 nm 0.52 A/W，短路电流 5 µA，暗电流典型 0.2 nA、最大 2.0 nA，终端电容 16 pF，噪声等效功率 1.2 × 10-14。暗电流和终端电容没有再印在另外两行。峰值 960 nm、温度系数 1.15 times/°C、截止频率 25 MHz 印在一行，四只共用。S8385 已经单独成页。外形图题写 S8385, S8729, S8729-04，手册图号是 KPINA0090EC。S8729-10 另有外形图，图号 KPINA0091EC。末页仍是 April 2019，Cat. No. KPIN1064E07。记为约 2019 年 4 月。`;
 
+const s8745Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s8745-01_etc_kspd1065e.pdf";
+
+const s8745Measure =
+  "规格表没有类型，没有光灵敏度，没有暗电流，没有上升时间，也没有截止频率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Typ. 写在 Ta 前面，V<sub>CC</sub>=±15 V，± 是 U+00B1，R<sub>L</sub>=1 MΩ，Ω 是 U+03A9，Photosensitivity:  λ=λp，冒号后面有两个空格，λ 是 U+03BB，Noise equivalent power: λ=λp, f=10 Hz，unless otherwise noted。";
+
+const placeS8745 =
+  "手册应用写 Spectrophotometry、Optical measurement equipment。产品页正文写 analytical equipment 和 measurement equipment。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s8745SheetLead =
+  `手册 ${s8745Sheet}。文件名是 s8745-01_etc_kspd1065e.pdf。目录号 KSPD1065E05。正文写 The S8745-01 and S8746-01 are low-noise sensors consisting of Si photodiode, op amp, feedback resistance and capacitance, all integrated into a small package。S8745-01 和 S8746-01 写成 ultraviolet to near infrared，S8745-06 写成 visible to near infrared。特性把 operational 写成 operatonal，少了一个 i。产品页写成 operational。特性写 Built-in Rf=1 GΩ and Cf=5 pF，并写 Highly resistance to EMC noise。结构表感光面积 2.4 × 2.4 mm、封装 TO-5 印在 S8745-01 和 S8745-06 中间。窗材料 S8745-01 是 Quartz glass，S8745-06 是 Borosilicate glass。绝对最大额定值没有反向电压，写的是运放电源电压 Vcc ±20 V。功耗 500 mW，工作温度 -20 to +60 °C，贮存温度 -30 to +80 °C，三只共用。电特性表头写 (Typ. Ta=25 °C, Vcc=±15 V, RL=1 MΩ, unless otherwise noted)，Ω 是 U+2126。S8745-01 光谱范围 190 to 1100 nm，S8745-06 是 340 to 1100 nm。峰值 960 nm 印在三只中间。反馈电阻 1 GΩ、反馈电容 5 pF 各印了一格。光灵敏度单位是 V/nW。λ=λp 这一行 S8745-01 是 0.52，S8745-06 是 0.6。λ=200 nm 这一行 S8745-01 是 0.12，S8745-06 是短横。噪声等效功率单位是 fW/Hz<sup>1/2</sup>。λ=λp, f=10 Hz 这一行 S8745-01 是 11，S8745-06 是 8。输出失调电压 S8745-01 是 ±4 mV，S8745-06 是 ±2 mV。截止频率 -3 dB 印成 32 Hz。S8746-01 是别的前缀，没有放进这一页。光谱图号 KSPDB0232EB。外形图题写 S8745-01/-06，图号 KSPDA0158EB。A 栏 S8745-01 写 0，S8745-06 写 0.3 max.。末页写 Information described in this material is current as of May 2022。最后一行写 Cat. No. KSPD1065E05  May 2022 DN，E05 和 May 之间有两个空格。地址写 Higashi-ku。记为约 2022 年 5 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2687,6 +2699,43 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 116 行，newState 是 false。productExp 与 S8729 相同，没有写 lead forming。thumbAlt 写 S8729-10 product photo。typeNameSort 写成 S08729-0010。规格值和 S8729 相同。下一行是第 117 行，S8745-01。它用 s8745-01_etc_kspd1065e.pdf，是别的前缀。`,
         "手册把这一只写成 lead forming type。电特性和 S8729 同一行数字。外形图号是 KPINA0091EC，产品页文件名也是 KPINA0091EC.svg。" +
           placeS8385,
+      ]),
+    ],
+  },
+
+  {
+    id: "s8745",
+    date: "2022-05",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S8745：滨松带前置放大器的硅光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s8745-01_etc_kspd1065e.pdf。末页写 Information described in this material is current as of May 2022。最后一行写 Cat. No. KSPD1065E05 May 2022 DN，记为约 2022 年 5 月。索引 newState 都是 false，是第 117 行和第 118 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S8745-01", "2022-05", part("S8745-01"), [
+        "产品页没有写发布日期。导语写 Si photodiode with preamp。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。noise. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。正文写 highly resistant。说明和可见特性都写成 Highly resistance。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Photodiode and preamp integrated with feedback resistance and capacitance。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 This is a low-noise sensor consisting of Si photodiode, op amp, feedback resistance and capacitance, all integrated into a small package. By simply connecting to a power supply, it can be used in low-light-level measurement such as analytical equipment and measurement equipment. The photosensitive area of the photodiode is internally connected to the GND terminal making it highly resistant to EMC noise.。可见特性六条，行首是连字符，后面是一个普通空格：Use low power consumption FET input operational amplifier、Built-in Rf=1 GΩ and Cf=5 pF、Variable gain with an externally connected resistor、Low noise, low NEP、Package with shielding effect、Highly resistance to EMC noise。Ω 是 U+03A9。产品页没有写应用栏。下载标 459 KB/PDF。aria-label 写 Si photodiode with preamp S8745-01。主图 src 写成 k_s8745-01_-06_pp_xx.jpg.thumb.252.252.jpg。alt 写 S8745 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S8745-01。",
+        "规格表感光面积 2.4 × 2.4 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-5。冷却 Non-cooled。反向电压最大 20 V。光谱范围 190 to 1100 nm。峰值 960 nm。噪声等效功率典型 11.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。没有光灵敏度、暗电流、上升时间和截止频率这些行。" +
+          s8745Measure +
+          "光谱图是 svg，data-asset 写成 kspdb0232eb.svg，字母是小写。目录名是 03_15_new_Product_graph_svg。coreimg 时间戳 1635494707235。外形图 data-asset 写成 kspda0158eb.svg，字母是小写。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 时间戳 1635494580391。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 117 行，newState 是 false。productName 写 Si photodiode with preamp。productExp 写 Photodiode and preamp integrated with feedback resistance and capacitance。产品页二级标题也是这一句。thumbAlt 写 S8745 product photo。缩略图文件名是 k_s8745-01_-06_pp_xx.jpg。typeNameSort 写成 S08745-0001。类型的值和显示都写成 --。感光面积 2.4 × 2.4。光谱范围 190 to 1100。光灵敏度、暗电流、上升时间和截止频率都是 --。噪声等效功率 11.0×10<sup>-15</sup>。封装 Metal，封装类别 TO-5。冷却 Non-cooled。手册标 459 KB。另一只放在同一页。`,
+        s8745SheetLead +
+          "产品页噪声等效功率写成 11.0×10<sup>-15</sup>，对得上 11 fW/Hz<sup>1/2</sup>。产品页没有写光灵敏度 0.52 V/nW。产品页反向电压最大 20 V，手册写的是运放电源 ±20 V。窗材料石英玻璃，产品页规格表没有这一行。" +
+          placeS8745,
+      ]),
+      page("S8745-06", "2022-05", part("S8745-06"), [
+        "产品页没有写发布日期。说明、正文和六条特性与 S8745-01 相同，仍写 Rf=1 GΩ、Cf=5 pF 和 Highly resistance。aria-label 写 Si photodiode with preamp S8745-06。主图仍是 k_s8745-01_-06_pp_xx.jpg.thumb.252.252.jpg。alt 仍写 S8745 product photo。" +
+          "一级标题写 S8745-06。",
+        "规格表感光面积 2.4 × 2.4 mm。封装 Metal。封装类别 TO-5。反向电压最大 20 V。光谱范围 340 to 1100 nm。峰值 960 nm。噪声等效功率典型 8.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>。没有光灵敏度这一行。" +
+          s8745Measure +
+          "光谱图和外形图的 data-asset、时间戳与 S8745-01 相同。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 118 行，newState 是 false。productExp 与 S8745-01 相同。thumbAlt 仍写 S8745 product photo。typeNameSort 写成 S08745-0006。光谱范围的值写成 340 to 1100。噪声等效功率 8.0×10<sup>-15</sup>。下一行是第 119 行，S8746-01。它共用这份手册，是别的前缀。`,
+        "手册窗材料是 Borosilicate glass，光谱范围 340 to 1100 nm，对得上产品页。光灵敏度 λ=λp 是 0.6 V/nW，产品页没有写。噪声等效功率 8 fW/Hz<sup>1/2</sup>，对得上 8.0×10<sup>-15</sup>。" +
+          placeS8745,
       ]),
     ],
   },
