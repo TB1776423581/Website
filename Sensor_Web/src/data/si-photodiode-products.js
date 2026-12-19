@@ -633,6 +633,18 @@ const placeS9219 =
 const s9219SheetLead =
   `手册 ${s9219Sheet}。文件名是 s9219_series_kspd1063e.pdf。目录号 KSPD1063E07。后页页眉写成两行：Si photodiodes，是复数，再写 S9219 series。副题是 Spectral response like human eye。文本层没有单独的正文段。特性第一条写成 Accurate visible-compensated filter is used.，句末有句号。下一行是 High reliable metal package。再写 S9219: Metal package with BNC connector，下一行才是 (photosensitive area: ϕ11.3 mm)，ϕ 是 U+03D5。S9219-01 写成 S9219-01: TO-5 (photosensitive area: 3.6 × 3.6 mm)。应用写 Photometry、Luxmeter。绝对最大额定值的标题没有写温度。反向电压两只都是 5 V，符号写成 VR max。工作温度 S9219 是 -20 to +50 °C，S9219-01 是 -40 to +50 °C。贮存温度两只都是 -55 to +50 °C，° 是 U+00B0。注写成 *1:  No dew condensation，冒号后面是两个空格。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围两只典型都是 380 to 780 nm，条件 *2 写 Conforms to specified range for V(λ)。峰值两只都是 550 nm。光灵敏度条件 λ=λp，S9219 典型 0.24 A/W，S9219-01 典型 0.22 A/W。短路电流条件 100 lx, 2856 K，S9219 典型 4.5 µA，S9219-01 典型 0.6 µA，µ 是 U+00B5。暗电流条件 VR=10 mV，S9219 典型 50 pA、最大 500 pA，S9219-01 典型 10 pA、最大 50 pA。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，S9219 典型 2.5 µs，S9219-01 典型 0.5 µs。终端电容条件 VR=0 V, f=10 kHz，10 和 k 之间有空格，S9219 典型 1100 pF，S9219-01 典型 150 pF。光谱图号 KSPDB0227EE。产品页资源名是 kspdb0227ee.svg，字母是小写。暗电流图号 KSPDB0162EB，图题写 Dark current vs. reverse voltage (S7160/S9219 series)。终端电容图号 KSPDB0163EC，图题写 Terminal capacitance vs. reverse voltage (S7160/S9219 series)。外形图题写 Dimensional outlines (unit: mm)。S9219 这一侧写 25.0 ± 0.1、17.5 ± 0.1、11.3、Photosensitive area (100 mm2)、Photosensitive surface、BNC: UG-625B/U、Core: Cathode、Case: Anode、16.0、+0 和 -0.1。mm2 的 2 没有写成上标。图号 KSPDA0077EB。S9219-01 这一侧写 9.1 ± 0.2、8.3 ± 0.1、Window、6.1 ± 0.1、Photosensitive surface、0.45 lead、5.08 ± 0.2、1.5 max. 和 Common to case。lead 的 l 是小写。图号 KSPDA0078EB。图题还写 Dimensional outline (S7160, S9219, unit: mm) 和 Dimensional outline (S7160-01, S9219-01, unit: mm)。S7160 和 S7160-01 不在这 183 行索引里，前缀不同，不放进这一页。注意事项的项目符号是 ∙，∙ 是 U+2219。末页写 Information described in this material is current as of November 2020.，句号后面有一个空格。最后一行写 Cat. No. KSPD1063E07  Nov. 2020 DN，E07 和 Nov 之间有两个空格。地址写 Higashi-ku。记为约 2020 年 11 月。`;
 
+const s9295Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s9295_series_kspd1064e.pdf";
+
+const s9295Measure =
+  "规格表没有类型，没有光灵敏度，没有暗电流，没有上升时间，没有截止频率，也没有终端电容。封装类别这一格写成 --。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，顺序是先 Typ. 再温度，Noise equivalent power: λ=λp, f=10 Hz，λ 是 U+03BB，冒号后面有一个空格，10 和 Hz 之间有空格，unless otherwise noted。两只产品页这一行相同。";
+
+const placeS9295 =
+  "手册应用写 NOx detection、Low-light-level measurement, etc.。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s9295SheetLead =
+  `手册 ${s9295Sheet}。文件名是 s9295_series_kspd1064e.pdf。目录号 KSPD1064E04。后页页眉写成两行：Si photodiodes with preamp，photodiodes 是复数，再写 S9295 series。副题是 Large area photodiode integrated with op amp and TE-cooler。正文写 The S9295 series is。反馈电阻写成 10 GΩ，Ω 是 U+03A9。应用写 NOx detection、Low-light-level measurement, etc.。特性里制冷写成两行：S9295      : ΔT=50 °C，S9295 和冒号之间有六个空格，下一行 S9295-01: ΔT=30 °C，冒号前面没有空格。Δ 是 U+0394，° 是 U+00B0。封面另写 The S9295 series may be damaged by Electro Static Discharge, etc. Please see Precautions in P.6.。绝对最大额定值反向没有单独的光电二极管反向电压。前置放大器电源 Vcc 是 ±20 V。工作温度 -30 to +60 °C，贮存温度 -40 to +80 °C。注写成 *1: No dew condensation，冒号后面是一个空格。制冷器允许电压写成 5 V*3，注 *3 写 S9295-01: 3.7 V。制冷器允许电流 1 A。热敏电阻功耗 0.2 mW。注 *2 写 Ripple max.: 10%。推荐工作条件电源是 ±5 to ±15 V，制冷器电流 0.8 A max.，热敏电阻功耗 0.03 mW max.，负载电阻 100 kΩ min.，Ω 是 U+2126。Note 写成 Note:  Exceeding，冒号后面是两个空格。电特性表头写 Electrical and optical characteristics (Typ. Vcc=±15 V, RL=1 MΩ)，Ω 是 U+03A9。S9295 这一列条件是 Td=-25 °C，S9295-01 是 Td=-5 °C。光谱范围 190 to 1100 nm，峰值 960 nm，反馈电阻 10 GΩ，印在两只中间。GΩ 的 Ω 是 U+2126。光灵敏度条件 λ=200 nm 是 0.9 V/nW，λ=λp 是 5.1 V/nW，也印在中间。输出噪声条件 Dark state, f=10 Hz，S9295 是 20 µV rms/Hz1/2，S9295-01 是 25 µV rms/Hz1/2，µ 是 U+00B5，1/2 没有写成上标。噪声等效功率条件 λ=λp, f=10 Hz，S9295 是 4，S9295-01 是 5，单位写成 fW/Hz1/2。输出失调电压 ±2 mV，输出幅度 13 V，供电电流 0.3 mA，印在中间。截止频率条件 -3 dB，S9295 是 190 Hz，S9295-01 是 180 Hz。热敏电阻 S9295 是 86 kΩ，S9295-01 是 30 kΩ。光谱图号 KSPDB0228EA。频率响应图号 KSPDB0229EA。噪声等效功率图号 KSPDB0230EB。输出噪声图号 KSPDB0231EA。元件温度图号 S9295 是 KSPDB0151EB，图题还写 S6204/-03、S7875/-02、S8785/-02。S9295-01 是 KSPDB0172EB，图题还写 S6204-01、S8785-01。接线图号 KSPDC0047EA，写 Rf=10 GΩ，并写 S9295: Two-stage、S9295-01: One-stage。热敏电阻图号 KSPDB0152EA，图题还写 S6204 series、S8785 series。这些别的前缀不在这 183 行索引里，不放进这一页。外形图两侧都写 42.0 ± 0.4、34.0 ± 0.2、ϕ24.3 ± 0.2、Photosensitive area、Window、ϕ16.0 ± 0.2、(2 ×)ϕ4、Sapphire window (t=0.5)、Photosensitive surface、ϕ1.0 Lead 和 Index mark，ϕ 是 U+03D5。S9295 图号 KSPDA0071EC。S9295-01 图号 KSPDA0079EB。图注写 A tantalum or ceramic capacitor of 0.1 to 10 µF，µ 是 U+00B5。引脚符号是 U+F0C3 和 U+F0C9。末页写 Information described in this material is current as of February, 2021.，February 后面有一个逗号。最后一行写 Cat. No. KSPD1064E04  Feb. 2021 DN，E04 和 Feb 之间有两个空格。地址写 Higashi-ku。记为约 2021 年 2 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2940,6 +2952,44 @@ export const siPhotodiodeProducts = [
         s9219SheetLead +
           "产品页光灵敏度 0.22 A/W，测量条件写 λ=λp，对得上典型值。产品页暗电流只写最大 50 pA，没有写典型 10 pA。产品页上升时间 0.5 μs，μ 是 U+03BC。手册单位是 µs，µ 是 U+00B5，条件还有 RL=1 kΩ。产品页测量条件只写 VR=0 V。产品页终端电容 150 pF，对得上。手册条件是 f=10 kHz，产品页测量条件写成 f=1 kHz。产品页峰值 550 nm、光谱范围 380 to 780 nm，对得上。产品页第三条特性写成 TO-5 (active area: 3.6 × 3.6 mm)，active 不是 photosensitive，也没有写 S9219-01:。产品页没有写短路电流，也没有写工作温度和贮存温度。外形图产品页资源名是 KSPDA0078EB.svg，对得上图号。" +
           placeS9219,
+      ]),
+    ],
+  },
+
+  {
+    id: "s9295",
+    date: "2021-02",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S9295：滨松带前置放大器和制冷器的大面积硅光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s9295_series_kspd1064e.pdf。末页写 Information described in this material is current as of February, 2021。最后一行写 Cat. No. KSPD1064E04 Feb. 2021 DN，记为约 2021 年 2 月。索引 newState 都是 false，是第 126 行和第 127 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S9295", "2021-02", part("S9295"), [
+        "产品页没有写发布日期。导语写 Si photodiode with preamp，photodiode 是单数。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。起句写成 THe，H 是大写。noise. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。各条特性之间也是连字符，连字符前面没有空格，后面有一个空格。low-light-level、TE-cooler 和 I-V 中间是连字符。反馈电阻的 Ω 是 U+03A9。制冷特性的 Δ 是 U+0394，℃ 是 U+2103。感光面积的 × 是 U+00D7，两边有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Large area photodiode integrated with op amp and TE-cooler。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文起句也写成 THe S9295 is。可见特性九条，行首是连字符，后面是一个普通空格：Large photosensitive area: 10 × 10 mm、UV to NIR Si photodiode optimized for precision photometry、Compact hermetic package with sapphire window、High precision FET input operational amplifier、High gain: Rf=10 GΩ、Low noise and NEP、High cooling efficiency: ΔT=50 ℃、High stability with thermistor、Highly resistant to EMC noise。产品页没有写应用栏。下载标 459 KB/PDF。aria-label 写 Si photodiode with preamp S9295。主图 src 写成 k_s9295_s8785_pp_xx.jpg.thumb.252.252.jpg。alt 写 S9295 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S9295。",
+        "规格表感光面积 10 × 10 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 --。冷却 TE-cooled。光谱范围 190 to 1100 nm。峰值 960 nm。噪声等效功率典型 4.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。没有光灵敏度，没有暗电流，没有上升时间，没有截止频率，也没有终端电容。" +
+          s9295Measure +
+          "光谱图是 jpg，data-asset 写成 k_s9295_sr_xx,0.jpg，文件名里有逗号。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 文件名写成 k-s9295-sr-xx%2C0.jpeg，下划线换成连字符，逗号写成 %2C，时间戳 1635494132324。外形图 data-asset 写成 KSPDA0071EC.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0071ec.svg，时间戳 1635494546671。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 126 行，newState 是 false。productName 写 Si photodiode with preamp。productExp 写 Large area photodiode integrated with op amp and TE-cooler。产品页二级标题也是这一句。thumbAlt 写 S9295 product photo。缩略图文件名是 k_s9295_s8785_pp_xx.jpg。typeNameSort 写成 S09295。类型的值和显示都写成 --。感光面积 10 × 10。光谱范围 190 to 1100。光灵敏度是 --。暗电流是 --。上升时间是 --。截止频率是 --。终端电容是 --。噪声等效功率的值写成 4.0×10<sup>-15</sup>，显示写成 W/Hz<sup>1/2</sup>。封装 Metal。封装类别是 --。冷却 TE-cooled。手册标 459 KB。索引地址 ${index}。下一行是第 127 行，S9295-01，同一前缀，放在这一页。`,
+        s9295SheetLead +
+          "产品页噪声等效功率写成 4.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册写成 4，单位 fW/Hz1/2，1/2 没有写成上标。条件 λ=λp, f=10 Hz，对得上。手册这一列还写 Td=-25 °C，产品页测量条件没有写元件温度。产品页峰值 960 nm、光谱范围 190 to 1100 nm，对得上。产品页没有写光灵敏度 0.9 V/nW 和 5.1 V/nW，也没有写输出噪声 20 µV、截止频率 190 Hz、失调电压、输出幅度、供电电流和热敏电阻 86 kΩ。产品页制冷写成一条，ΔT=50 ℃，℃ 是 U+2103。手册把两只分成两行，温度写成 °C。产品页正文起句是 THe。手册写成 The S9295 series。外形图产品页资源名是 KSPDA0071EC.svg，对得上图号。接线图写 S9295: Two-stage。" +
+          placeS9295,
+      ]),
+      page("S9295-01", "2021-02", part("S9295-01"), [
+        "产品页没有写发布日期。导语写 Si photodiode with preamp，photodiode 是单数。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。起句写成 The。noise. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。各条特性之间也是连字符，连字符前面没有空格，后面有一个空格。low-light-level、TE-cooler 和 I-V 中间是连字符。反馈电阻的 Ω 是 U+03A9。制冷特性的 Δ 是 U+0394，℃ 是 U+2103。感光面积的 × 是 U+00D7，两边有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Large area photodiode integrated with op amp and TE-cooler。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文起句写成 The S9295-01 is。可见特性九条，行首是连字符，后面是一个普通空格：Large photosensitive area: 10 × 10 mm、UV to NIR Si photodiode optimized for precision photometry、Compact hermetic package with sapphire window、High precision FET input operational amplifier、High gain: Rf=10 GΩ、Low noise and NEP、High cooling efficiency: ΔT=30 ℃、High stability with thermistor、Highly resistant to EMC noise。产品页没有写应用栏。下载标 459 KB/PDF。aria-label 写 Si photodiode with preamp S9295-01。主图 src 写成 k_s9295-01_s8785-01_pp_xx.jpg.thumb.252.252.jpg。alt 写 S9295-01 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S9295-01。",
+        "规格表感光面积 10 × 10 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 --。冷却 TE-cooled。光谱范围 190 to 1100 nm。峰值 960 nm。噪声等效功率典型 5.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。没有光灵敏度，没有暗电流，没有上升时间，没有截止频率，也没有终端电容。" +
+          s9295Measure +
+          "光谱图是 jpg，data-asset 写成 k_s9295_sr_xx,0.jpg，文件名里有逗号。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 文件名写成 k-s9295-sr-xx%2C0.jpeg，下划线换成连字符，逗号写成 %2C，时间戳 1635494132324。外形图 data-asset 写成 KSPDA0079EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0079eb.svg，时间戳 1635494546950。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 127 行，newState 是 false。productName 写 Si photodiode with preamp。productExp 写 Large area photodiode integrated with op amp and TE-cooler。产品页二级标题也是这一句。thumbAlt 写 S9295-01 product photo。缩略图文件名是 k_s9295-01_s8785-01_pp_xx.jpg。typeNameSort 写成 S09295-0001。类型的值和显示都写成 --。感光面积 10 × 10。光谱范围 190 to 1100。光灵敏度是 --。暗电流是 --。上升时间是 --。截止频率是 --。终端电容是 --。噪声等效功率的值写成 5.0×10<sup>-15</sup>，显示写成 W/Hz<sup>1/2</sup>。封装 Metal。封装类别是 --。冷却 TE-cooled。手册标 459 KB。索引地址 ${index}。下一行是第 128 行，S9674。它用 s9674_kspd1070e.pdf，是别的前缀。`,
+        s9295SheetLead +
+          "产品页噪声等效功率写成 5.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册写成 5，单位 fW/Hz1/2，1/2 没有写成上标。条件 λ=λp, f=10 Hz，对得上。手册这一列还写 Td=-5 °C，产品页测量条件没有写元件温度。产品页峰值 960 nm、光谱范围 190 to 1100 nm，对得上。产品页没有写光灵敏度，也没有写输出噪声 25 µV、截止频率 180 Hz 和热敏电阻 30 kΩ。产品页制冷写成一条，ΔT=30 ℃，℃ 是 U+2103。手册写成 S9295-01: ΔT=30 °C，冒号前面没有空格。绝对最大制冷器电压写成 5 V*3，注写 S9295-01: 3.7 V。产品页正文起句是 The。外形图产品页资源名是 KSPDA0079EB.svg，对得上图号。接线图写 S9295-01: One-stage。" +
+          placeS9295,
       ]),
     ],
   },
