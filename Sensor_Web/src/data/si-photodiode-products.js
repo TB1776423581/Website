@@ -672,6 +672,21 @@ const placeS9981 =
 const s9981SheetLead =
   `手册 ${s9981Sheet}。文件名是 s9981-01ct_kspd1089e.pdf。目录号 KSPD1089E02。文本层从正文起句。后页页眉写 Si photodiode，再写 S9981-01CT。正文写 The S9981-01CT is，reflow 是普通字母，没有写成 ﬂ。特性写 Compatible with lead-free reflow soldering、Surface mount type, compact, thin leadless package、Operating/storage temperature: -40 to +125 °C、Photosensitive area: 1.3 × 1.3 mm、High sensitivity: 0.65 A/W (λ=960 nm)。应用写 Raindrop detection、Sunlight detection and the like。结构表感光面积 1.3 × 1.3 mm，封装 Glass epoxy，密封材料 Silicone resin。反向电压 10 V，符号写成 VR max.，条件 Ta=25 °C。工作温度和贮存温度都是 -40 to +125 °C，条件写 No dew condensation*1，° 是 U+00B0。回流焊条件写 JEDEC MSL 4，Peak temperature: 250 °C, twice (see P.5)。注写成 *1:  When，冒号后面是两个空格，并写 high temperature environment。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 320 to 1100 nm，峰值 960 nm。光灵敏度条件 λ=λp，最小 0.55 A/W、典型 0.65 A/W。短路电流条件 100 lx, 2856 K，典型 1.65 µA，µ 是 U+00B5。短路电流温度系数典型 +0.1 %/°C。半功率角写成 Half-power angle，典型 ±60 degrees。暗电流条件 VR=5 V，典型 0.01 nA、最大 1 nA。暗电流温度系数典型 1.12 times/°C。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，10 to 90%，典型 0.5 µs。终端电容条件 VR=0 V, f=10 kHz，10 和 k 之间有空格，典型 200 pF、最大 400 pF。光谱图号 KSPDB0385EA。产品页资源名也是 KSPDB0385EA.svg。光灵敏度温度特性图号 KSPDB0322EB。线性图号 KSPDB0386EA。暗电流图号 KSPDB0387EA。终端电容图号 KSPDB0388EA。指向性图号 KSPDB0389EC。第 2 页还有一行写 Short circuit current vs. illuminance (S9674)。S9674 是别的前缀，已经单独成页。外形图题写 Dimensional outline (unit: mm)。图上写 Photosensitive area (1.3 × 1.3)、4.2、(3.5)、Photosensitive surface、1.4 ± 0.2、0.85、(0.55)、(2×) R0.3、0.85、2.2 和 Recommended land pattern。(2×) 的 × 两边没有空格。公差写 Tolerance unless otherwise noted: ±0.15, ±2°。芯片位置写 Chip position accuracy: with respect to package center，并写 X≤±0.2, Y≤±0.2, θ≤±2°，≤ 是 U+2264，θ 是 U+03B8。手册图号是 KSPDA0218EA。产品页资源名是 KSPDA0218EA,0.svg，多了逗号和 0。焊盘图号 KPINC0040EA。包装写 Reel (conforms to JEITA ET-7200)，外径写成 Reel outer diameter 254 mm，数量 2000 pcs/reel。载带图上的直径写成 ɸ1.5，ɸ 是 U+0278。载带图号 KSPDC0096EA。回流曲线图号 KPINB0440EA，峰值写成 250 °C max.。末页写 Information described in this material is current as of March 2023.。最后一行写 Cat. No. KSPD1089E02  Mar. 2023 DN，E02 和 Mar 之间有两个空格。地址写 Higashi-ku。记为约 2023 年 3 月。`;
 
+const s10043Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s10043_kspd1072e.pdf";
+
+const s10043Measure =
+  "规格表没有类型，没有截止频率，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Photosensitivity: λ=193 nm，λ 是 U+03BB，冒号后面有一个空格。这一行没有写 Typ.，也没有写暗电流、上升时间和终端电容的条件。";
+
+const placeS10043 =
+  "手册应用写 ArF excimer laser detection、Various UV detection。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s10043Docs =
+  "相关文档里未密封产品注意事项 Precautions / Unsealed products 标 373 KB/PDF，文件名是 kxx-a12014-eng.pdf，这一条出现两次。免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF。金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，技术笔记 Technical note / Si photodiodes 标 2.8 MB/PDF。";
+
+const s10043SheetLead =
+  `手册 ${s10043Sheet}。文件名是 s10043_kspd1072e.pdf。目录号 KSPD1072E03。封面写 Si photodiode，再写 S10043。副题是一行：Highly reliable photodiode for VUV detection。正文和产品页第一句相同。第二句把 films 的 fi 写成 ﬁ，ﬁ 是 U+FB01。曝光量写成 1 kJ/cm2，2 没有写成上标。特性第一条在 expo- 处拆开，下一行写 sure to ArF (λ=193 nm) excimer laser，句末没有句号。第二条写成 Windowless package*1。应用写 ArF excimer laser detection、Various UV detection。绝对最大额定值标题写 Ta=25 °C。反向电压 5 V，符号写成 VR max。工作温度 -20 to +60 °C，贮存温度 -55 to +80 °C，° 是 U+00B0。注写成 *1:  The S10043 uses a windowless package，冒号后面是两个空格，并写 shipped with the package held with glass tape. Remove the glass tape when using.。注写成 *2:  No dew condensation，冒号后面也是两个空格。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 190 to 1000 nm，峰值 720 nm。光灵敏度条件 λ=193 nm，最小 10 mA/W、典型 15 mA/W。暗电流条件 VR=10 mV，典型 0.1 nA、最大 1 nA。终端电容条件 VR=0 V, f=10 kHz，10 和 k 之间有空格，典型 4 nF。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+03A9，10 to 90%，典型 9 μs，μ 是 U+03BC。光谱图号 KSPDB0257EA。灵敏度变化图号 KSPDB0264EE，条件写成 Ta=25 ˚C，˚ 是 U+02DA，图上还标了 S8552, S8553 和 S1227/S1337 series (unsealed product)。这些是别的前缀。外形图题写 Dimensional outline (unit: mm)。图上写 16.5 ± 0.2、Photosensitive area 10 × 10、Photosensitive surface、Glass、Black ceramic、(2 ×) ϕ0.5、Fe·Ni·Co alloy、15.1 ± 0.3、12.5 ± 0.2、Anode terminal mark 和 Tape。ϕ 是 U+03D5，· 是 U+00B7。芯片位置写 Chip position accuracy with respect to the package center，并写 -0.3≤X, Y≤+0.3，≤ 是 U+2264。手册图号是 KSPDA0171EB。产品页资源名也是 KSPDA0171EB.svg。操作注意的项目符号是 ·，· 是 U+00B7。紫外注意事项的项目符号是 ∙，∙ 是 U+2219。末页写 Information described in this material is current as of December 2016.，句号后面有一个空格。最后一行写 Cat. No. KSPD1072E03  Dec. 2016 DN，E03 和 Dec 之间有两个空格。地址写 Higashi-ku。记为约 2016 年 12 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3069,6 +3084,32 @@ export const siPhotodiodeProducts = [
         s9981SheetLead +
           "产品页光灵敏度 0.65 A/W，测量条件写 λ=λp，对得上典型值，没有写最小 0.55 A/W。特性写成 λ=960 nm，手册条件写成 λ=λp，峰值是 960 nm。产品页暗电流只写最大 1000 pA，对得上最大 1 nA，没有写典型 0.01 nA。产品页测量条件把暗电流写成 VR==5 V，等号是两个。手册写成 VR=5 V。产品页上升时间 0.5 μs，μ 是 U+03BC。手册单位是 µs，µ 是 U+00B5，条件还有 RL=1 kΩ 和 10 to 90%。产品页测量条件没有写上升时间。产品页终端电容只写典型 200 pF，没有写最大 400 pF。手册条件是 f=10 kHz，产品页测量条件写成 f=1 MHz。产品页峰值 960 nm、光谱范围 320 to 1100 nm、反向电压 10 V、感光面积 1.3 × 1.3 mm，对得上。产品页特性第一条写成 Suitable for lead-free solder reflow。手册写成 Compatible with lead-free reflow soldering。产品页第二条写成 small and thin。手册写成 compact, thin。产品页正文和二级标题把 reflow 写成 reﬂow。手册正文写成 reflow。产品页没有写短路电流、半功率角、温度系数和密封材料。光谱图产品页资源名是 KSPDB0385EA.svg，对得上图号。外形图产品页资源名多了逗号和 0，手册图号是 KSPDA0218EA。" +
           placeS9981,
+      ]),
+    ],
+  },
+
+  {
+    id: "s10043",
+    date: "2016-12",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S10043：滨松真空紫外探测用硅光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s10043_kspd1072e.pdf。末页写 Information described in this material is current as of December 2016。最后一行写 Cat. No. KSPD1072E03 Dec. 2016 DN，记为约 2016 年 12 月。索引 newState 是 false，是第 130 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S10043", "2016-12", part("S10043"), [
+        "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。cm2. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。两条特性之间也是连字符，连字符前后都没有空格。description 里的 cm2 没有写成上标。λ 是 U+03BB。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Highly reliable photodiode for VUV detection。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S10043 is a Si photodiode designed to detect high-power ArF excimer lasers (193 nm) with high accuracy and stability. By combining our newly developed technologies for forming ultra-thin PN junctions and high-reliability ultra-thin metal films, the S10043 shows almost no change in sensitivity even after exposure to ArF excimer laser beam of 1 kJ/cm<sup>2</sup>.。可见正文的 films 是普通字母，cm 的 2 是上标。可见特性两条，行首是连字符，后面是一个普通空格：Greatly improved sensitivity stability even after exposure to ArF (λ=193 nm) excimer laser.、Windowless package。第一条句末有句号。产品页没有写应用栏。下载标 176 KB/PDF。aria-label 写 Si photodiode S10043。主图 src 写成 k_s10043_pp_xx.jpg.thumb.252.252.jpg。alt 写 Si photodiode product photo，没有写型号。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S10043。",
+        "规格表感光面积 10 × 10 mm，× 是 U+00D7，两边有空格。封装 Ceramic。封装类别 Unsealed。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 720 nm。光灵敏度典型 0.015 A/W。暗电流最大 1000 pA。上升时间典型 9 μs，μ 是 U+03BC。终端电容典型 4000 pF。没有截止频率，也没有噪声等效功率。" +
+          s10043Measure +
+          "光谱图是 jpg，data-asset 写成 k_s10043_sr_xx,0.jpg，文件名里有逗号。目录名是 03_02_Characteristic Chart，Chart 前面有一个空格。coreimg 文件名写成 k-s10043-sr-xx%2C0.jpeg，下划线换成连字符，逗号写成 %2C，时间戳 1635494108018。外形图 data-asset 写成 KSPDA0171EB.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0171eb.svg，时间戳 1635494547199。" +
+          s10043Docs,
+        `${indexIntro}这一行是第 130 行，newState 是 false。productName 写 Si photodiode。productExp 写 Highly reliable photodiode for VUV detection。产品页二级标题也是这一句。thumbAlt 写 Si photodiode product photo，没有写型号。缩略图文件名是 k_s10043_pp_xx.jpg。typeNameSort 写成 S10043。类型的值和显示都写成 For VUV detection。感光面积 10 × 10。光谱范围 190 to 1000。光灵敏度 0.015 A/W。暗电流 1000 pA。上升时间 9 μs，μ 是 U+03BC。截止频率是 --。终端电容 4000 pF。噪声等效功率是 --。封装 Ceramic，封装类别 Unsealed。冷却 Non-cooled。手册标 176 KB。索引地址 ${index}。下一行是第 131 行，S10625-01CT。它用 s10625-01ct_kspd1081e.pdf，是别的前缀。`,
+        s10043SheetLead +
+          "产品页光灵敏度写成 0.015 A/W，测量条件写 λ=193 nm。手册写成典型 15 mA/W，15 mA/W 等于 0.015 A/W，没有写最小 10 mA/W。产品页暗电流只写最大 1000 pA，对得上最大 1 nA，没有写典型 0.1 nA，测量条件也没有写 VR=10 mV。产品页上升时间 9 μs，对得上，测量条件没有写上升时间。手册条件还有 RL=1 kΩ 和 10 to 90%。产品页终端电容写成 4000 pF，对得上手册典型 4 nF，测量条件没有写电容条件。手册条件是 f=10 kHz。产品页峰值 720 nm、光谱范围 190 to 1000 nm、反向电压 5 V、感光面积 10 × 10 mm，对得上。产品页特性第一条句末有句号，手册没有。产品页第二条没有写 *1。产品页正文把 films 写成普通字母，cm 的 2 写成上标。手册把 films 写成 ﬁlms，cm2 的 2 没有写成上标。产品页没有写工作温度和贮存温度。外形图产品页资源名是 KSPDA0171EB.svg，对得上图号。" +
+          placeS10043,
       ]),
     ],
   },
