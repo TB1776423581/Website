@@ -699,6 +699,18 @@ const placeS10625 =
 const s10625SheetLead =
   `手册 ${s10625Sheet}。文件名是 s10625-01ct_kspd1081e.pdf。目录号 KSPD1081E03。封面写 Si photodiode，再写 S10625-01CT。副题是一行：COB type, applicable to lead-free solder reﬂow，ﬂ 是 U+FB02。正文两句和产品页相同，但 reflow 的 fl 写成 ﬂ。特性写 COB type、Small package: 3.2 × 2.7 × 1.1t mm、Applicable to lead-free solder reﬂow、Photosensitive area: 1.3 × 1.3 mm。封装尺寸的 × 是 U+00D7，1.1 后面的 t 没有写成上标，t 和 mm 之间有一个空格。应用写 Optical switches。结构表头写成 Speciﬁcation，ﬁ 是 U+FB01。感光面积 1.3 × 1.3 mm，封装 Glass epoxy，密封材料 Epoxy resin。反向电压 10 V，符号写成 VR max，条件 Ta=25 °C。工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，° 是 U+00B0。回流焊写成 Reﬂow soldering conditions*1，Peak temperature 240 °C max., 1 time (see page 5)。注 *1 写 JEDEC level 4。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 320 to 1100 nm，峰值 940 nm。光灵敏度条件 λ=λp，典型 0.54 A/W。短路电流条件写成 100 lx, 2856K，2856 和 K 之间没有空格，最小 1.4 μA、典型 1.9 μA、最大 2.4 μA，μ 是 U+03BC。暗电流条件 VR=1 V，典型 0.01 nA、最大 10 nA。温度系数写成 Temperature cofﬁcient of ID，cofﬁcient 少了一个 e，ﬁ 是 U+FB01，典型 1.12 times/°C。上升时间条件 VR=0 V, RL=1 KΩ，K 是大写，Ω 是 U+03A9，10 to 90%，典型 0.5 μs。终端电容条件 VR=0 V, f=10 kHz，典型 200 pF、最大 400 pF。光谱图号 KSPDB0310EA。产品页资源名也是 KSPDB0310EA.svg。短路电流图号 KSPDB0311EA。指向性图号 KSPDB0312EA。暗电流图号 KSPDB0337EA。终端电容图号 KSPDB0338EA。外形图题写 Dimensional outlines (unit: mm)。图上写 Photosensitive area 1.3 × 1.3、3.2*、(2.3)、Photosensitive surface、(4 ×) (R0.25)、2.0、1.1、Anode (common)、Cathode (common)、Electrode 和 Index mark。公差写 Tolerance unless otherwise noted: ±0.2。芯片位置写 Chip position accuracy with respect to package dimensions marked *，并写 X, Y≤±0.3，≤ 是 U+2264。手册图号是 KSPDA0207EA。产品页资源名也是 KSPDA0207EA.svg。焊盘图号 KSPDC0084EA。包装写 Reel (conforms to JEITA ET-7200)，外径 178 mm，数量 2000 pcs/reel。载带图号 KPINC0024EA。回流曲线图号 KSPDB0313EC，峰值写成 240 °C max.。第 5 页写 tesitng，testing 少了一个 i。末页写 Information described in this material is current as of July 2017.，句号后面有一个空格。最后一行写 Cat. No. KSPD1081E03  Jul. 2017 DN，E03 和 Jul 之间有两个空格。地址写 Higashi-ku。记为约 2017 年 7 月。`;
 
+const s10783Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s10783_etc_kpin1079e.pdf";
+
+const s10783Measure =
+  "规格表没有类型，也没有上升时间。封装类别这一格写成 --。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=780 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=2.5 V，Cutoff frequency: V<sub>R</sub>=2.5 V, λ=780 nm，Terminal capacitance: V<sub>R</sub>=2.5 V, f=1 MHz，Noise equivalent power: V<sub>R</sub>=2.5 V，unless otherwise noted。1 和 M 之间有空格。噪声等效功率的条件没有写波长。";
+
+const placeS10783 =
+  "手册应用写 Laser diode monitors of optical disk unit (high-speed APC)、Sensors for red laser diode。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s10783SheetLead =
+  `手册 ${s10783Sheet}。文件名是 s10783_etc_kpin1079e.pdf。目录号 KPIN1079E04。文本层从正文起句。后页页眉写 Si PIN photodiodes，是复数，再写 S10783, S10784, S11062-35GT。正文写 These are photosensors for high-speed APC (automatic power control)，并写 S10783 is a surface-mount type。特性写 High-speed response，下面写 300 MHz typ. (λ=650 nm, VR=2.5 V) 和 250 MHz typ. (λ=780 nm, VR=2.5 V)。灵敏度写成 S10783, S11062-35GT: 0.46 A/W typ. (λ=660 nm)。应用写 Laser diode monitors of optical disk unit (high-speed APC)、Sensors for red laser diode。结构表 S10783 感光面积 ϕ0.8 mm，ϕ 是 U+03D5，有效感光面积 0.5 mm2，2 没有写成上标，封装 Plastic，密封材料是横线。反向电压 20 V，功耗 50 mW，印在三只中间。工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，° 是 U+00B0。注写成 *1:  No dew condensation，冒号后面是两个空格。焊接温度 S10783 是横线。封面另写 S10783 and S10784 do not support lead-free soldering.。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。S10783 光谱范围 330 to 1040 nm，峰值 760 nm。光灵敏度条件 λ=660 nm，最小 0.41 A/W、典型 0.46 A/W。λ=780 nm，最小 0.47 A/W、典型 0.52 A/W。暗电流条件 VR=2.5 V，典型 0.01 nA、最大 1.0 nA。温度系数典型 1.15 times/°C。截止频率条件 VR=2.5 V, RL=50 Ω，Ω 是 U+2126。λ=660 nm，最小 150 MHz、典型 300 MHz。λ=780 nm，最小 125 MHz、典型 250 MHz。终端电容条件 VR=2.5 V, f=1 MHz，典型 4.5 pF、最大 9 pF。噪声等效功率条件 VR=2.5 V，典型写成 3.5 × 10-15，× 两边有空格，指数没有写成上标。单位写成 W/Hz1/2，1/2 没有写成上标。光谱图号 KPINB0355EB。产品页资源名是 KPINB0355.svg，没有 EB。线性图号 KPINB0396EB。频率图号 KPINB0360EA 和 KPINB0361EA。外形图题写 Dimensional outline (unit: mm)，并写 S10783。图上写 Photosensitive area (ɸ0.8)、4.1 ± 0.2、(Including burr)、1.5 ± 0.4、4.0*、7.0 ± 0.3、0.7 ± 0.3、Photosensitive surface、NC、Cathode、Anode。ɸ 是 U+0278。公差写 Tolerance unless otherwise noted: ±0.1。位置写 X, Y≤±0.2 和 θ≤±2°，≤ 是 U+2264，θ 是 U+03B8。并写 Lead surface finish: silver plating、Standard packing: stick (50 pcs/stick)。手册图号是 KPINA0105EC。产品页资源名是 KPINA0105.svg，没有 EC。S10784 和 S11062-35GT 是别的前缀，不放进这一页。S10784 是第 133 行，S11062-35GT 是第 135 行。末页写 Information described in this material is current as of July 2025.。最后一行写 Cat. No. KPIN1079E04  Jul. 2025 DN，E04 和 Jul 之间有两个空格。地址写 Chuo-ku。记为约 2025 年 7 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3148,6 +3160,32 @@ export const siPhotodiodeProducts = [
         s10625SheetLead +
           "产品页光灵敏度 0.54 A/W，测量条件写 λ=λp，对得上典型值。产品页暗电流只写最大 10000 pA，对得上最大 10 nA，没有写典型 0.01 nA。产品页测量条件写 VR=1 V，对得上。产品页上升时间 0.5 μs，对得上，测量条件没有写上升时间。手册条件写成 RL=1 KΩ，K 是大写，还有 10 to 90%。产品页终端电容只写典型 200 pF，没有写最大 400 pF。手册和产品页的电容条件都是 f=10 kHz。产品页峰值 940 nm、光谱范围 320 to 1100 nm、反向电压 10 V、感光面积 1.3 × 1.3 mm，对得上。产品页封装尺寸用小写 x，可见特性把 t 写成上标，t 和 mm 之间没有空格。手册用 ×，t 没有写成上标，t 和 mm 之间有一个空格。产品页正文和二级标题把 reflow 写成普通字母。手册写成 reﬂow。产品页没有写短路电流、温度系数、工作温度、贮存温度和密封材料。光谱图产品页资源名是 KSPDB0310EA.svg，对得上图号。外形图产品页资源名是 KSPDA0207EA.svg，对得上图号。" +
           placeS10625,
+      ]),
+    ],
+  },
+
+  {
+    id: "s10783",
+    date: "2025-07",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S10783：滨松表面贴装高速 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s10783_etc_kpin1079e.pdf。末页写 Information described in this material is current as of July 2025。最后一行写 Cat. No. KPIN1079E04 Jul. 2025 DN，记为约 2025 年 7 月。索引 newState 是 false，是第 132 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S10783", "2025-07", part("S10783"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。nm. 和 Features 之间有两个空格。Features 和连字符之间没有空格，连字符后面有一个空格。各条特性之间也是连字符，连字符前面没有空格，后面有一个空格。response: 和 300 之间没有空格。High-speed 中间是连字符。λ 是 U+03BB。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：High-speed detector with plastic package。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S10783 is a high-speed APC (auto power control) detector developed for monitoring laser diodes with a peak wavelength of 660 nm or 780 nm.。可见特性三条，行首是连字符，后面是一个普通空格。第一条写成 High-speed response:，下一行写 300 MHz typ. (λ=650 nm, V<sub>R</sub>=2.5 V), 250 MHz typ. (λ=780 nm, V<sub>R</sub>=2.5 V)。第二条写 High sensitivity: 0.46 A/W typ. (λ=650 nm)。第三条写 Surface mount type。产品页没有写应用栏。下载标 738 KB/PDF。aria-label 写 Si PIN photodiode S10783。主图 src 写成 k_s10783_pp_xx.jpg.thumb.252.252.jpg。alt 写 S10783 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S10783。",
+        "规格表感光面积 φ0.8 mm，φ 是 U+03C6。封装 Plastic。封装类别 --。冷却 Non-cooled。反向电压最大 20 V。光谱范围 330 to 1040 nm。峰值 760 nm。光灵敏度典型 0.52 A/W。暗电流最大 1000 pA。截止频率典型 250 MHz。终端电容典型 4.5 pF。噪声等效功率典型 3.5×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。没有上升时间。" +
+          s10783Measure +
+          "光谱图是 svg，data-asset 写成 KPINB0355.svg，没有字母后缀。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kpinb0355.svg，时间戳 1739422696934。外形图 data-asset 写成 KPINA0105.svg，没有字母后缀。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0105.svg，时间戳 1739422696970。" +
+          s9674Docs,
+        `${indexIntro}这一行是第 132 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 High-speed detector with surface-mount plastic package。产品页二级标题写成 High-speed detector with plastic package，没有写 surface-mount。thumbAlt 写 S10783 product photo。缩略图文件名是 k_s10783_pp_xx.jpg。typeNameSort 写成 S10783。类型的值和显示都写成 --。感光面积 φ0.8，φ 是 U+03C6。光谱范围 330 to 1040。光灵敏度 0.52 A/W。暗电流 1000 pA。上升时间是 --。截止频率 250 MHz。终端电容 4.5 pF。噪声等效功率的值写成 3.5×10<sup>-15</sup>，显示写成 W/Hz<sup>1/2</sup>。封装 Plastic。封装类别是 --。冷却 Non-cooled。手册标 738 KB。索引地址 ${index}。下一行是第 133 行，S10784。它是别的前缀，手册仍是 s10783_etc_kpin1079e.pdf。`,
+        s10783SheetLead +
+          "产品页光灵敏度 0.52 A/W，测量条件写 λ=780 nm，对得上典型值，没有写最小 0.47 A/W。特性写成 0.46 A/W typ. (λ=650 nm)。手册特性写成 λ=660 nm，电特性表的 0.46 A/W 条件也是 λ=660 nm。产品页暗电流只写最大 1000 pA，对得上最大 1.0 nA，没有写典型 0.01 nA。产品页截止频率 250 MHz，测量条件写 λ=780 nm，对得上典型值，没有写最小 125 MHz。特性还写了 300 MHz，条件 λ=650 nm。手册特性也写 λ=650 nm，电特性表的 300 MHz 条件写成 λ=660 nm。产品页终端电容只写典型 4.5 pF，没有写最大 9 pF。产品页噪声等效功率写成 3.5×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册文本层 × 两边有空格，指数和 1/2 都没有写成上标。产品页峰值 760 nm、光谱范围 330 to 1040 nm、反向电压 20 V，对得上。产品页感光面积写成 φ0.8，φ 是 U+03C6。手册结构表写成 ϕ0.8，ϕ 是 U+03D5。外形图写成 ɸ0.8，ɸ 是 U+0278。产品页没有写有效感光面积、功耗、工作温度和贮存温度。光谱图产品页资源名没有 EB。外形图产品页资源名没有 EC。" +
+          placeS10783,
       ]),
     ],
   },
