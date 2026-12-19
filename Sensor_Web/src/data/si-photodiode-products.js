@@ -645,6 +645,21 @@ const placeS9295 =
 const s9295SheetLead =
   `手册 ${s9295Sheet}。文件名是 s9295_series_kspd1064e.pdf。目录号 KSPD1064E04。后页页眉写成两行：Si photodiodes with preamp，photodiodes 是复数，再写 S9295 series。副题是 Large area photodiode integrated with op amp and TE-cooler。正文写 The S9295 series is。反馈电阻写成 10 GΩ，Ω 是 U+03A9。应用写 NOx detection、Low-light-level measurement, etc.。特性里制冷写成两行：S9295      : ΔT=50 °C，S9295 和冒号之间有六个空格，下一行 S9295-01: ΔT=30 °C，冒号前面没有空格。Δ 是 U+0394，° 是 U+00B0。封面另写 The S9295 series may be damaged by Electro Static Discharge, etc. Please see Precautions in P.6.。绝对最大额定值反向没有单独的光电二极管反向电压。前置放大器电源 Vcc 是 ±20 V。工作温度 -30 to +60 °C，贮存温度 -40 to +80 °C。注写成 *1: No dew condensation，冒号后面是一个空格。制冷器允许电压写成 5 V*3，注 *3 写 S9295-01: 3.7 V。制冷器允许电流 1 A。热敏电阻功耗 0.2 mW。注 *2 写 Ripple max.: 10%。推荐工作条件电源是 ±5 to ±15 V，制冷器电流 0.8 A max.，热敏电阻功耗 0.03 mW max.，负载电阻 100 kΩ min.，Ω 是 U+2126。Note 写成 Note:  Exceeding，冒号后面是两个空格。电特性表头写 Electrical and optical characteristics (Typ. Vcc=±15 V, RL=1 MΩ)，Ω 是 U+03A9。S9295 这一列条件是 Td=-25 °C，S9295-01 是 Td=-5 °C。光谱范围 190 to 1100 nm，峰值 960 nm，反馈电阻 10 GΩ，印在两只中间。GΩ 的 Ω 是 U+2126。光灵敏度条件 λ=200 nm 是 0.9 V/nW，λ=λp 是 5.1 V/nW，也印在中间。输出噪声条件 Dark state, f=10 Hz，S9295 是 20 µV rms/Hz1/2，S9295-01 是 25 µV rms/Hz1/2，µ 是 U+00B5，1/2 没有写成上标。噪声等效功率条件 λ=λp, f=10 Hz，S9295 是 4，S9295-01 是 5，单位写成 fW/Hz1/2。输出失调电压 ±2 mV，输出幅度 13 V，供电电流 0.3 mA，印在中间。截止频率条件 -3 dB，S9295 是 190 Hz，S9295-01 是 180 Hz。热敏电阻 S9295 是 86 kΩ，S9295-01 是 30 kΩ。光谱图号 KSPDB0228EA。频率响应图号 KSPDB0229EA。噪声等效功率图号 KSPDB0230EB。输出噪声图号 KSPDB0231EA。元件温度图号 S9295 是 KSPDB0151EB，图题还写 S6204/-03、S7875/-02、S8785/-02。S9295-01 是 KSPDB0172EB，图题还写 S6204-01、S8785-01。接线图号 KSPDC0047EA，写 Rf=10 GΩ，并写 S9295: Two-stage、S9295-01: One-stage。热敏电阻图号 KSPDB0152EA，图题还写 S6204 series、S8785 series。这些别的前缀不在这 183 行索引里，不放进这一页。外形图两侧都写 42.0 ± 0.4、34.0 ± 0.2、ϕ24.3 ± 0.2、Photosensitive area、Window、ϕ16.0 ± 0.2、(2 ×)ϕ4、Sapphire window (t=0.5)、Photosensitive surface、ϕ1.0 Lead 和 Index mark，ϕ 是 U+03D5。S9295 图号 KSPDA0071EC。S9295-01 图号 KSPDA0079EB。图注写 A tantalum or ceramic capacitor of 0.1 to 10 µF，µ 是 U+00B5。引脚符号是 U+F0C3 和 U+F0C9。末页写 Information described in this material is current as of February, 2021.，February 后面有一个逗号。最后一行写 Cat. No. KSPD1064E04  Feb. 2021 DN，E04 和 Feb 之间有两个空格。地址写 Higashi-ku。记为约 2021 年 2 月。`;
 
+const s9674Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s9674_kspd1070e.pdf";
+
+const s9674Measure =
+  "规格表没有类型，没有截止频率，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>==5 V，等号写成两个，Terminal capacitance: V<sub>R</sub>=0 V, f=1 MHz，unless otherwise noted。1 和 M 之间有空格。测量条件没有写上升时间。";
+
+const placeS9674 =
+  "手册应用写 Rain sensor、Sun sensor, etc.。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s9674Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，表面贴装产品注意事项 Precautions / Surface mount type products 标 407 KB/PDF，文件名是 kxx-a12029-eng.pdf。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，技术笔记 Technical note / Si photodiodes 标 2.8 MB/PDF。";
+
+const s9674SheetLead =
+  `手册 ${s9674Sheet}。文件名是 s9674_kspd1070e.pdf。目录号 KSPD1070E05。封面写 Si photodiode，再写 S9674。副题分成两行：Applicable to lead-free solder reflow and wide，下一行 temperature range。正文把 reflow 的 fl 写成 ﬂ，ﬂ 是 U+FB02。特性第一条也写成 reﬂow。电特性表头写成 Electrical and optical characterisitcs，characterisitcs 少了一个 c。光灵敏度写成 Photo sensitivity，中间有空格。温度系数写成 coefﬁcient，ﬁ 是 U+FB01。绝对最大反向电压 10 V，符号写成 VR max.，后面有句号。工作温度和贮存温度都是 -40 to +125 °C，° 是 U+00B0。回流焊写成 Reﬂow soldering condition*1，Peak temperature 260 °C, two times (see page 5)。注 *1 写 JEDEC level 4。光谱范围典型 320 to 1100 nm，峰值 960 nm。光灵敏度条件 λ=λp，最小 0.6 A/W、典型 0.7 A/W。短路电流条件 100 lx, 2856 K，典型 4.8 μA，μ 是 U+03BC。短路电流温度系数典型 +0.1 %/°C。半值角典型 ±60 degree。暗电流条件 VR=5 V，典型 0.01 nA、最大 1 nA。暗电流温度系数典型 1.12 times/°C。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+03A9，10 to 90%，典型 2 μs。终端电容条件 VR=0 V, f=10 kHz，10 和 k 之间有空格，典型 500 pF。光谱图号 KSPDB0248EA。产品页资源名也是 KSPDB0248EA.svg。光灵敏度温度特性图号 KSPDB0322EB。线性图号 KSPDB0323EA。暗电流图号 KSPDB0250EB。指向性图号 KSPDB0249EA。终端电容图号 KSPDB0251EA。外形图题写 Dimensional outline (unit: mm)。图上写 Photosensitive area (2 × 2)、5.7、4.6、(4.1)、Cathode index、Photosensitive surface、1.4 ± 0.2、0.85、(0.55)、1.05、3.3、(2 ×) R0.3、(6.5)、(3.2) 和 Recommended land pattern。公差写 Tolerance unless otherwise noted: ±0.15, ±2°。手册图号是 KSPDA0179EC。产品页资源名也是 KSPDA0179EC.svg。包装写 Reel (conforms to JEITA ET-7200)，数量 2000 pcs/reel。载带图号 KSPDC0088EA。回流温度曲线图号 KPINB0385EB。第 5 页写 tesitng，testing 少了一个 i。末页写 Information described in this material is current as of July, 2015.，July 后面有一个逗号。最后一行写 Cat. No. KSPD1070E05  Jul. 2015 DN，E05 和 Jul 之间有两个空格。地址写 Higashi-ku。记为约 2015 年 7 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -2990,6 +3005,32 @@ export const siPhotodiodeProducts = [
         s9295SheetLead +
           "产品页噪声等效功率写成 5.0×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册写成 5，单位 fW/Hz1/2，1/2 没有写成上标。条件 λ=λp, f=10 Hz，对得上。手册这一列还写 Td=-5 °C，产品页测量条件没有写元件温度。产品页峰值 960 nm、光谱范围 190 to 1100 nm，对得上。产品页没有写光灵敏度，也没有写输出噪声 25 µV、截止频率 180 Hz 和热敏电阻 30 kΩ。产品页制冷写成一条，ΔT=30 ℃，℃ 是 U+2103。手册写成 S9295-01: ΔT=30 °C，冒号前面没有空格。绝对最大制冷器电压写成 5 V*3，注写 S9295-01: 3.7 V。产品页正文起句是 The。外形图产品页资源名是 KSPDA0079EB.svg，对得上图号。接线图写 S9295-01: One-stage。" +
           placeS9295,
+      ]),
+    ],
+  },
+
+  {
+    id: "s9674",
+    date: "2015-07",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S9674：滨松可无铅回流焊的表面贴装硅光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s9674_kspd1070e.pdf。末页写 Information described in this material is current as of July, 2015。最后一行写 Cat. No. KSPD1070E05 Jul. 2015 DN，记为约 2015 年 7 月。索引 newState 是 false，是第 128 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S9674", "2015-07", part("S9674"), [
+        "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。board. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。各条特性之间也是连字符，连字符前后都没有空格。lead-free 中间是连字符。温度写成 +125  °C，125 和 ° 之间有两个空格，° 是 U+00B0。感光面积的 × 是 U+00D7，两边有空格。λ 是 U+03BB。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Applicable to lead-free solder reflow and wide temperature range。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S9674 is a photodiode that is applicable to lead-free solder reflow and has an extremely wide operating and storage temperature range (-40 to +125 °C). The small and thin leadless package allows reducing the mount area on a printed circuit board.。可见正文的 125 和 ° 之间是一个空格。可见特性五条，行首是连字符，后面是一个普通空格：Suitable for lead-free solder reflow、Surface mount type, small and thin leadless package、Operating/storage temperature: -40 to +125 °C、Photosensitive area: 2 × 2 mm、High sensitivity: 0.7 A/W (λ=960 nm)。可见特性的 125 和 ° 之间也是一个空格。产品页没有写应用栏。下载标 224 KB/PDF。aria-label 写 Si photodiode S9674。主图 src 写成 k_s9674_pp_xx.jpg.thumb.252.252.jpg。alt 写 S9674 product photo。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S9674。",
+        "规格表感光面积 2.0 × 2.0 mm，× 是 U+00D7，两边有空格。封装 Glass epoxy。封装类别 Surface mount type。冷却 Non-cooled。反向电压最大 10 V。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.7 A/W。暗电流最大 1000 pA。上升时间典型 2 μs，μ 是 U+03BC。终端电容典型 500 pF。没有截止频率，也没有噪声等效功率。" +
+          s9674Measure +
+          "光谱图是 svg，data-asset 写成 KSPDB0248EA.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kspdb0248ea.svg，时间戳 1635494723031。外形图 data-asset 写成 KSPDA0179EC.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0179ec.svg，时间戳 1635494647290。" +
+          s9674Docs,
+        `${indexIntro}这一行是第 128 行，newState 是 false。productName 写 Si photodiode。productExp 写 Suitable for lead-free solder reflow, operating/storage temperature: -40 to +125 °C，° 是 U+00B0。产品页二级标题写成 Applicable to lead-free solder reflow and wide temperature range，和索引这一句不同。thumbAlt 写 S9674 product photo。缩略图文件名是 k_s9674_pp_xx.jpg。typeNameSort 写成 S09674。类型的值和显示都写成 --。感光面积 2.0 × 2.0。光谱范围 320 to 1100。光灵敏度 0.7 A/W。暗电流 1000 pA。上升时间 2 μs，μ 是 U+03BC。截止频率是 --。终端电容 500 pF。噪声等效功率是 --。封装 Glass epoxy，封装类别 Surface mount type。冷却 Non-cooled。手册标 224 KB。索引地址 ${index}。下一行是第 129 行，S9981-01CT。它用 s9981-01ct_kspd1089e.pdf，是别的前缀。`,
+        s9674SheetLead +
+          "产品页光灵敏度 0.7 A/W，测量条件写 λ=λp，对得上典型值，没有写最小 0.6 A/W。特性写成 λ=960 nm，手册条件写成 λ=λp，峰值是 960 nm。产品页暗电流只写最大 1000 pA，对得上最大 1 nA，没有写典型 0.01 nA。产品页测量条件把暗电流写成 VR==5 V，等号是两个。手册写成 VR=5 V。产品页上升时间 2 μs，对得上，测量条件没有写上升时间。手册条件还有 RL=1 kΩ 和 10 to 90%。产品页终端电容 500 pF，对得上。手册条件是 f=10 kHz，产品页测量条件写成 f=1 MHz。产品页峰值 960 nm、光谱范围 320 to 1100 nm、反向电压 10 V，对得上。产品页规格表感光面积写成 2.0 × 2.0 mm，特性写成 2 × 2 mm。产品页没有写短路电流、半值角和温度系数。外形图产品页资源名是 KSPDA0179EC.svg，对得上图号。光谱图产品页资源名是 KSPDB0248EA.svg，对得上图号。" +
+          placeS9674,
       ]),
     ],
   },
