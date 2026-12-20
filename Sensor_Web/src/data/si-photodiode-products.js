@@ -735,6 +735,21 @@ const s11062Measure =
 const s11062SheetLead =
   `手册仍是 ${s10783Sheet}。文件名是 s10783_etc_kpin1079e.pdf。目录号 KPIN1079E04。文本层从正文起句。后页页眉写 Si PIN photodiodes，是复数，再写 S10783, S10784, S11062-35GT。正文写 These are photosensors for high-speed APC (automatic power control)，并写 S11062-35GT is a surface-mount type leadless package that supports lead-free reflow soldering。下一句写 The S11062-35GT can reduce stray light by shielding the outside of the photosensitive area.。特性写 High-speed response，下面写 300 MHz typ. (λ=650 nm, VR=2.5 V) 和 250 MHz typ. (λ=780 nm, VR=2.5 V)。灵敏度写成 S10783, S11062-35GT: 0.46 A/W typ. (λ=660 nm)。另有一条 Light-shielding outside of photosensitive area，下一行写 (S11062-35GT)。应用写 Laser diode monitors of optical disk unit (high-speed APC)、Sensors for red laser diode。结构表右列是 S11062-35GT，感光面积 ϕ0.79 mm，ϕ 是 U+03D5，有效感光面积 0.49 mm2，2 没有写成上标，封装 Glass epoxy，密封材料 Silicone resin。反向电压 20 V，功耗 50 mW，工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，三只共用，° 是 U+00B0。焊接温度 S11062-35GT 写成 245 (twice)*2。注写成 *1:  No dew condensation，冒号后面是两个空格。注 *2 写 Reflow soldering, JEDEC J-STD-020 MSL 5a, see P.8。封面另写 S10783 and S10784 do not support lead-free soldering.。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。S11062-35GT 光谱范围 330 to 1000 nm，峰值 760 nm。光灵敏度条件 λ=660 nm，最小 0.41 A/W、典型 0.46 A/W。λ=780 nm，最小 0.47 A/W、典型 0.52 A/W。暗电流条件 VR=2.5 V，典型 0.01 nA、最大 1.0 nA。温度系数典型 1.15 times/°C。截止频率条件 VR=2.5 V, RL=50 Ω，Ω 是 U+2126。λ=660 nm，最小 150 MHz、典型 300 MHz。λ=780 nm，最小 125 MHz、典型 250 MHz。终端电容条件 VR=2.5 V, f=1 MHz，典型 4.5 pF、最大 9 pF。噪声等效功率条件 VR=2.5 V，典型写成 3.5 × 10-15，× 两边有空格，指数没有写成上标。单位写成 W/Hz1/2，1/2 没有写成上标。光谱图号 KPINB0355EB。产品页资源名是 KPINB0355.svg，没有 EB。线性图号 KPINB0396EB。指向性图 S11062-35GT 的图号是 KPINB0469EA。频率图号 KPINB0360EA 和 KPINB0361EA。外形图题写 Dimensional outline (unit: mm)，并写 S11062-35GT。图上写 Photosensitive area、ɸ0.79、Cathode index、5.7*、(4.6)、(4.1)、Photosensitive surface、1.4 ± 0.2、0.95、(0.55)、(3.1)、4.0*、1.05、3.3、1.05、(2 ×) R0.3、(6.5)、(3.2)、0.8、2.5、(2.8) 和 Recommended land pattern。ɸ 是 U+0278，× 是 U+00D7。公差写 Tolerance unless otherwise noted:，下一行写 ±0.15, ±2°。芯片位置写 Chip position accuracy with respect to，下一行写 package dimensions marked*:，并写 X, Y ≤ ±0.2, θ ≤ ±2°，≤ 两边有空格，≤ 是 U+2264，θ 是 U+03B8。手册图号是 KPINA0130EA。产品页资源名是 KPINA0130.svg，没有 EA。包装写 Reel (conforms to JEITA ET-7200)，外径 254 mm，轴径 100 mm，带宽 12 mm，材料 PS，数量 2000 pcs/reel。载带图号 KPINC0045EA。回流曲线图号 KPINB0470EA，峰值写成 245 °C max.。注意的项目符号是 ∙，∙ 是 U+2219。S10783 和 S10784 已经单独成页。末页写 Information described in this material is current as of July 2025.。最后一行写 Cat. No. KPIN1079E04  Jul. 2025 DN，E04 和 Jul 之间有两个空格。地址写 Chuo-ku。记为约 2025 年 7 月。`;
 
+const s11141Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s11141-10_s11142-10_kspd1083e.pdf";
+
+const s11141Measure =
+  "规格表没有类型，没有光谱范围，没有峰值，没有光灵敏度，没有上升时间，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，V<sub>R</sub>=5 V。没有写 Typ.，也没有写光灵敏度、暗电流、截止频率和终端电容各自的条件。";
+
+const placeS11141 =
+  "手册应用写 Backscattered electron detector for scanning electron microscope (SEM)。这句话对不上本站的应用标签，所以不放在应用下面。没有写 TOF。手册画的是增益和探测效率对电子能量的曲线，不是按波段成像，所以不放在技术下面。";
+
+const s11141Docs =
+  "相关文档里未密封产品注意事项 Precautions / Unsealed products 标 373 KB/PDF，文件名是 kxx-a12014-eng.pdf，这一条出现两次。免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，技术笔记 Technical note / Si photodiodes 标 2.8 MB/PDF。";
+
+const s11141SheetLead =
+  `手册 ${s11141Sheet}。文件名是 s11141-10_s11142-10_kspd1083e.pdf。目录号 KSPD1083E01。封面写 Electron beam detector，再写 Si photodiodes，再写 S11141-10 和 S11142-10。副题分成两行：High sensitivity, direct detection of low，下一行写 energy (1 keV or more) electron beams。封面没有正文段。特性写 Direct detection of low energy (1 keV or more) electron beams with high sensitivity。增益写成 High gain: 300 times,，下一行写 high detection efﬁ ciency: 72 % (incident electron en-，再下一行写 ergy: 1.5 keV)。ﬁ 是 U+FB01，ﬁ 和 ciency 之间有一个空格，百分号前面有一个空格，en- 在行末拆开。感光面积写成 Large active area size，下一行写 S11141-10: 10 × 10 mm，× 是 U+00D7。孔写成 ϕ2.0 mm hole in center of active area，ϕ 是 U+03D5。应用写 Backscattered electron detector for scanning electron microscope (SEM)。结构表左列是 S11141-10，感光面积 10 × 10 mm，元素数 1。封装 Ceramic 和窗材料 None 印在两只中间。反向电压 20 V，符号写成 VR max.，后面有句号，条件 Ta=25 °C。工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C，° 是 U+00B0。焊接写成 260 °C or less, within 5 s。注写成 *1: No condensation，冒号后面是一个空格。Note 写成 Note:  Exceeding，冒号后面是两个空格。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。入射电子能量范围最小 1 keV、最大 30 keV，典型是横线。输出电流条件 Electron energy 1.5 keV，Ip=100 pA*3，典型 30 nA。暗电流条件 VR=10 mV，典型 0.5 nA、最大 3 nA。VR=5 V，典型 5 nA、最大 60 nA。终端电容条件 VR=0 V, f=10 kHz，10 和 k 之间有空格，典型 1700 pF、最大 2500 pF。VR=5 V, f=10 kHz，典型 450 pF、最大 680 pF。截止频率表头写成 Cut-off frequency，中间有连字符。条件 VR=0 V, RL=50 Ω，Ω 是 U+03A9，λ=400 nm, -3 dB，典型 0.4 MHz。VR=5 V, RL=50 Ω，λ=400 nm, -3 dB，典型 2.5 MHz。电子倍增增益条件 Electron energy 1.5 keV，Ip=100 pA*3，典型 300。注 *2 写 Per 1 element。注 *3 写 Injection current (probe current)。增益图号 KSPDB0344EA。探测效率图号 KSPDB0347EA。图下公式写成 GTH = Electorn energy/3.62，Electorn 少了一个 c。倍增原理图号 KSPDC0089EA。暗电流图号 KSPDB0345EA。终端电容图号 KSPDB0346EA。外形图题写 Dimensional outlines (unit: mm, tolerance unless otherwise noted: ±0.2)，outlines 是复数。图上写 S11141-10、25.0、(0.5)、10.0、ɸ2.3、(2 ×) 3.0、(2 ×) 0.2、Light shield Al、ɸ2.0、Chip hole、5.5 ± 0.2、Photosensitive area、Wire protection resin、ɸ7.0 和 Ceramic hole。ɸ 是 U+0278。手册图号是 KSPDA0187EA。产品页资源名也是 KSPDA0187EA.svg。焊接注意的项目符号是 ·，· 是 U+00B7。注意事项的项目符号是 ∙，∙ 是 U+2219。S11142-10 是第 137 行，前缀不同，不放进这一页。末页写 Information described in this material is current as of November, 2014.，November 后面有一个逗号，句号后面有一个空格。最后一行写 Cat. No. KSPD1083E01  Nov. 2014 DN，E01 和 Nov 之间有两个空格。地址写 Higashi-ku。记为约 2014 年 11 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3288,6 +3303,32 @@ export const siPhotodiodeProducts = [
         s11062SheetLead +
           "产品页光灵敏度 0.52 A/W，测量条件写 λ=780 nm，对得上典型值，没有写最小 0.47 A/W。特性写成 0.46 A/W typ. (λ=660 nm)，对得上手册特性。产品页暗电流只写最大 1000 pA，对得上最大 1.0 nA，没有写典型 0.01 nA。产品页截止频率 250 MHz，测量条件写 λ=780 nm，对得上典型值，没有写最小 125 MHz。特性还写了 300 MHz，条件 λ=650 nm。手册特性也写 λ=650 nm，电特性表的 300 MHz 条件写成 λ=660 nm。产品页终端电容只写典型 4.5 pF，没有写最大 9 pF。产品页噪声等效功率写成 3.5×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册文本层 × 两边有空格，指数和 1/2 都没有写成上标。产品页峰值 760 nm、光谱范围 330 to 1000 nm、反向电压 20 V，对得上。产品页感光面积写成 φ0.79，φ 是 U+03C6。手册结构表写成 ϕ0.79，ϕ 是 U+03D5。外形图写成 ɸ0.79，ɸ 是 U+0278。产品页二级标题写 plastic package。规格表封装写 Glass epoxy。手册结构表也写 Glass epoxy。产品页正文写 photosensor 和 automatic power control。name=\"description\" 写 high-speed APC (auto power control) detector。产品页没有写有效感光面积、功耗、工作温度和贮存温度。光谱图产品页资源名没有 EB。外形图产品页资源名没有 EA。" +
           placeS10783,
+      ]),
+    ],
+  },
+
+  {
+    id: "s11141-10",
+    date: "2014-11",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S11141-10：滨松扫描电镜用电子束探测 Si 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s11141-10_s11142-10_kspd1083e.pdf。末页写 Information described in this material is current as of November, 2014。最后一行写 Cat. No. KSPD1083E01 Nov. 2014 DN，记为约 2014 年 11 月。索引 newState 是 false，是第 136 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S11141-10", "2014-11", "https://www.hamamatsu.com/us/en/product/optical-sensors/electron_ion-sensor/photodiode-for-electron-beam-detection/S11141-10.html", [
+        "产品页没有写发布日期。索引 detailUrl 仍写硅光电二极管路径，打开后以 302 跳到 https://www.hamamatsu.com/us/en/product/optical-sensors/electron_ion-sensor/photodiode-for-electron-beam-detection/S11141-10.html 。这一页用跳转后的产品页。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes,Photodiodes for electron beam detection，逗号后面没有空格，末尾没有空格。name=\"description\" 和 og:description 是同一句，从 Features 起句，没有产品说明句。Features 和连字符之间没有空格，连字符后面也没有空格。各条特性之间也是连字符，连字符前后都没有空格。原文把两个不换行空格写成 &amp;nbsp&amp;nbsp，没有分号。解析后 times 后面是字面的 &nbsp&nbsp。72 和 % 之间有一个空格。electronenergy 中间没有空格。感光面积的 × 是 U+00D7。φ 是 U+03C6。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：High sensitivity, direct detection of low energy (1 keV or more) electron beams。二级标题下面是一个只含不换行空格的 p，U+00A0，然后直接是特性段，没有另写正文。特性段以粗体 Features 开头，后面是 br。可见特性的行首是连字符，后面是一个普通空格。第二条写成 High gain: 300 times，下一行先是两个 U+00A0，再接一个普通空格，然后写 high detection efficiency: 72 % (incident electronenergy: 1.5 keV)。第三条写 Large photosensitive area size: 10 × 10 mm。第四条写 φ2.0 mm hole in center of photosensitive area。产品页没有写应用栏。下载标 461 KB/PDF。aria-label 写 Si photodiode S11141-10。主图 src 写成 k_s11141-10_pp_xx.jpg.thumb.252.252.jpg。alt 写 Si photodiode product photo。没有图注。锚点多一项 Notice。Notice 正文写 The chip of this product is not sealed and is exposed. 下一行写 Parts such as electrodes on the chip are not protected by an enclosure or window and so require especially strict care during handling compared to ordinary products. 再下一行写 Before using this product, always read “Precautions / Unsealed products” described below.。引号是弯引号，“ 是 U+201C，” 是 U+201D。这段后面多一个 </p>。相关产品轮播列出 Si photodiode S11142-10，链接走 electron_ion-sensor 路径。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。" +
+          "一级标题写 S11141-10。",
+        "规格表感光面积 10 × 10 mm，× 是 U+00D7，两边有空格。元素数 1。封装 Ceramic。封装类别 Unsealed。没有冷却这一行。入射电子能量范围典型 1 to 30 keV。电子倍增增益典型 300。反向电压最大 20 V。暗电流最大 60000 pA。截止频率典型 2.5 MHz。终端电容典型 450 pF。没有光谱范围，没有峰值，没有光灵敏度，没有上升时间，也没有噪声等效功率。" +
+          s11141Measure +
+          "产品页没有光谱图。外形图是 svg，data-asset 写成 KSPDA0187EA.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0187ea.svg，时间戳 1635494648538。" +
+          s11141Docs,
+        `${indexIntro}这一行是第 136 行，newState 是 false。productName 写 Si photodiode。productExp 写 High sensitivity, direct detection of low energy (1 keV or more) electron beams。产品页二级标题也是这一句。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s11141-10_pp_xx.jpg。typeNameSort 写成 S11141-0010。类型的值写成 For electron beam，显示写成 For electron beam detection。感光面积 10 × 10，× 是 U+00D7。光谱范围是 --。光灵敏度是 --。暗电流 60000 pA。上升时间是 --。截止频率 2.5 MHz。终端电容 450 pF。噪声等效功率是 --。封装 Ceramic，封装类别 Unsealed。冷却 Non-cooled。手册标 461 KB。索引地址 ${index}。下一行是第 137 行，S11142-10。它用同一份 s11141-10_s11142-10_kspd1083e.pdf，是别的前缀。`,
+        s11141SheetLead +
+          "产品页入射电子能量范围写成典型 1 to 30 keV。手册这一行最小 1 keV、最大 30 keV，典型是横线。产品页电子倍增增益 300，对得上典型值。产品页暗电流只写最大 60000 pA，对得上 VR=5 V 的最大 60 nA，没有写典型 5 nA，也没有写 VR=10 mV 的 0.5 nA 和 3 nA。产品页测量条件只写 Ta=25 ℃ 和 VR=5 V。产品页截止频率 2.5 MHz，对得上 VR=5 V 的典型值，没有写 VR=0 V 的 0.4 MHz。手册截止频率条件还写了 RL=50 Ω、λ=400 nm 和 -3 dB。产品页终端电容只写典型 450 pF，对得上 VR=5 V 的典型值，没有写最大 680 pF，也没有写 VR=0 V 的 1700 pF 和 2500 pF。手册电容条件写了 f=10 kHz。产品页反向电压 20 V、感光面积 10 × 10 mm、元素数 1、封装 Ceramic、封装类别 Unsealed，对得上。产品页特性写 photosensitive area 和 φ2.0，φ 是 U+03C6。手册特性写 active area 和 ϕ2.0，ϕ 是 U+03D5。产品页把 efficiency 写成普通字母，并把 electron energy 写成 electronenergy。手册写成 efﬁ ciency，并把 electron energy 在行末拆开。产品页没有写输出电流、工作温度、贮存温度和窗材料。产品页规格表没有冷却行，索引写 Non-cooled。外形图产品页资源名是 KSPDA0187EA.svg，对得上图号。" +
+          placeS11141,
       ]),
     ],
   },
