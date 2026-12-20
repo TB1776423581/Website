@@ -753,6 +753,18 @@ const s11141SheetLead =
 const s11142SheetLead =
   `手册仍是 ${s11141Sheet}。文件名是 s11141-10_s11142-10_kspd1083e.pdf。目录号 KSPD1083E01。特性感光面积写成 S11142-10: 14 × 14 mm (6.925 × 6.925 mm/1 ch)，× 是 U+00D7。另有一条 S11142-10: 4-element photodiode，下一行写 Detects reﬂ ection electron beam position (angle)。ﬂ 是 U+FB02，ﬂ 和 ection 之间有一个空格。结构表右列是 S11142-10，感光面积 14 × 14 mm，元素数 4。封装 Ceramic 和窗材料 None 印在两只中间。反向电压 20 V，工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C，焊接 260 °C or less, within 5 s，两只共用。电特性表头把这一列写成 S11142-10*2。入射电子能量范围最小 1 keV、最大 30 keV，典型是横线。输出电流条件 Electron energy 1.5 keV，Ip=100 pA*3，典型 30 nA。暗电流条件 VR=10 mV，典型 0.2 nA、最大 1.2 nA。VR=5 V，典型 3 nA、最大 60 nA。终端电容条件 VR=0 V, f=10 kHz，典型 800 pF、最大 1200 pF。VR=5 V, f=10 kHz，典型 200 pF、最大 300 pF。截止频率条件 VR=0 V, RL=50 Ω，Ω 是 U+03A9，λ=400 nm, -3 dB，典型 0.8 MHz。VR=5 V, RL=50 Ω，λ=400 nm, -3 dB，典型 5 MHz。电子倍增增益典型 300。注 *2 写 Per 1 element。外形图题仍写 Dimensional outlines (unit: mm, tolerance unless otherwise noted: ±0.2)。图上写 S11142-10、35.0、7.5 ± 0.2、ɸ2.3、Light shield Al、1.8 0.3、Anode common、0.15、ɸ2.0、Chip hole、Photosensitive area、14.0、Wire protection resin、ɸ7.0 和 Ceramic hole。ɸ 是 U+0278。文本层有一处写成 (cid:2)。手册图号是 KSPDA0188EA。产品页资源名也是 KSPDA0188EA.svg。S11141-10 已经单独成页。末页仍是 November, 2014，Cat. No. KSPD1083E01 Nov. 2014 DN。记为约 2014 年 11 月。`;
 
+const s12109Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s12109-32_kpin1097e.pdf";
+
+const s12109Measure =
+  "规格表没有类型，感光面积写成 -，噪声等效功率写成 --。表头 Package category 的 c 是小写。封装类别原文写成 Receptacle<br />with FC panel。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度前面，Photosensitivity: λ=850 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=3.3 V，Cutoff frequency: V<sub>R</sub>=3.3 V，Terminal capacitance: V<sub>R</sub>=3.3 V, f=1 MHz,  unless otherwise noted。1 和 M 之间有空格。MHz 后面的逗号和 unless 之间有两个空格。截止频率的条件没有写波长，也没有写 RL 和 -3 dB。测量条件没有写上升时间，也没有写噪声等效功率。";
+
+const placeS12109 =
+  "手册应用写 Optical fiber communications、Optical measurement。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。手册和产品页都没有光谱响应图，也不是按波段成像，所以不放在技术下面。";
+
+const s12109SheetLead =
+  `手册 ${s12109Sheet}。文件名是 s12109-32_kpin1097e.pdf。目录号 KPIN1097E01。文本层从正文起句。正文和产品页相同：This high-speed photosensor was developed for optical fiber communication in the 0.85 µm band. This receptacle type Si PIN photodiode is compatible with GI-50 multimode optical fiber.。µm 的 µ 是 U+00B5。特性没有连字符：High-speed response: 1 GHz typ.、GI-50 multimode optical fiber compatible。应用写 Optical fiber communications、Optical measurement。绝对最大额定值反向电压 20 V，符号写成 VR max，没有句号，条件 Ta=25 °C。工作温度 -20 to +70 °C，贮存温度 -40 to +85 °C，条件写 No dew condensation*1，° 是 U+00B0。注写成 *1:  When，冒号后面是两个空格。Note 写成 Note:  Exceeding，冒号后面也是两个空格。电特性表头写 Electrical and optical characteristics (Ta=25 °C, unless otherwise noted)。光谱范围典型 320 to 1000 nm，峰值 760 nm。光灵敏度写成 Photosensitivity*2，条件 λ=850 nm, VR=3.3 V，最小 0.25 A/W、典型 0.42 A/W。注 *2 写 Using a GI-50 multimode optical fiber。暗电流条件 Dark state, VR=3.3 V，典型 1 pA、最大 100 pA。截止频率条件 VR=3.3 V, RL=50 Ω，Ω 是 U+2126，λ=850 nm, -3 dB，典型 1 GHz。终端电容条件 VR=3.3 V, f=1 MHz，下一行写 Case: GND，典型 1.6 pF。外形图题写 Dimensional outline (unit: mm)。图上写 9.25 ± 0.1、(2 ×) ɸ2.2 ± 0.1、11*、Housing、JIS C5970、FC receptacle、ɸ2.54*。ɸ 是 U+0278，× 是 U+00D7。公差写 Tolerance unless otherwise noted: ±0.2。并写 * Reference values。手册图号是 KPINA0129EA。产品页资源名也是 KPINA0129EA.svg。引脚写 Cathode、Case*3、Anode。注 *3 写 It is not connected to the housing.。焊接写 Soldering temperature: 260 °C (within 10 seconds)。注意事项的项目符号是 ∙，∙ 是 U+2219。末页写 The content of this document is current as of June 2023.。最后一行写 Cat. No. KPIN1097E01  Jun. 2023 DN，E01 和 Jun 之间有两个空格。地址写 Higashi-ku。记为约 2023 年 6 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3358,6 +3370,32 @@ export const siPhotodiodeProducts = [
         s11142SheetLead +
           "产品页入射电子能量范围写成典型 1 to 30 keV。手册这一行最小 1 keV、最大 30 keV，典型是横线。产品页电子倍增增益 300，对得上典型值。产品页暗电流只写最大 60000 pA，对得上 VR=5 V 的最大 60 nA，没有写典型 3 nA，也没有写 VR=10 mV 的 0.2 nA 和 1.2 nA。产品页测量条件只写 Ta=25 ℃ 和 VR=5 V。产品页截止频率 5 MHz，对得上 VR=5 V 的典型值，没有写 VR=0 V 的 0.8 MHz。手册截止频率条件还写了 RL=50 Ω、λ=400 nm 和 -3 dB。产品页终端电容只写典型 200 pF，对得上 VR=5 V 的典型值，没有写最大 300 pF，也没有写 VR=0 V 的 800 pF 和 1200 pF。手册电容条件写了 f=10 kHz。手册电特性按每个元素计，产品页没有写 Per 1 element。产品页反向电压 20 V、感光面积 14 × 14 mm、元素数 4、封装 Ceramic、封装类别 Unsealed，对得上。产品页特性写 photosensitive area 和 φ2.0，φ 是 U+03C6。手册特性写 active area，并另写每通道 6.925 × 6.925 mm。产品页把 efficiency 写成普通字母，并把 electron energy 写成 electronenergy。手册写成 efﬁ ciency，并把 electron energy 在行末拆开。产品页导语写 Si photodiode array。页面标题写 Si photodiode，没有写 array。产品页没有写输出电流、工作温度、贮存温度和窗材料。产品页规格表没有冷却行，索引写 Non-cooled。外形图产品页资源名是 KSPDA0188EA.svg，对得上图号。" +
           placeS11141,
+      ]),
+    ],
+  },
+
+  {
+    id: "s12109-32",
+    date: "2023-06",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S12109-32：滨松多模光纤插座型 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s12109-32_kpin1097e.pdf。末页写 The content of this document is current as of June 2023。最后一行写 Cat. No. KPIN1097E01 Jun. 2023 DN，记为约 2023 年 6 月。索引 newState 是 false，是第 138 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S12109-32", "2023-06", part("S12109-32"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。页面没有 name=\"description\"。og:description 是空的。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Multimode optical fiber compatible, receptacle type。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 This high-speed photosensor was developed for optical fiber communication in the 0.85 µm band. This receptacle type Si PIN photodiode is compatible with GI-50 multimode optical fiber.。µm 的 µ 是 U+00B5。正文后面有 br。可见特性两条，行首是连字符，后面是一个普通空格：High-speed response: 1 GHz typ.、GI-50 multimode optical fiber compatible。产品页没有写应用栏。下载标 198 KB/PDF。aria-label 写 Si PIN photodiode S12109-32。主图 src 写成 k_s12109-32_pp_xx.jpg.thumb.252.252.jpg。alt 写 S12109-32 product photo。没有图注。相关产品轮播列出 Si PIN photodiode S5973 和 Si PIN photodiode S5973-01。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。" +
+          "一级标题写 S12109-32。",
+        "规格表感光面积写成 -。封装 Metal。封装类别 Receptacle with FC panel。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1000 nm。峰值 760 nm。光灵敏度典型 0.42 A/W。暗电流最大 100 pA。截止频率典型 1000 MHz。终端电容典型 1.6 pF。噪声等效功率写成 --。没有上升时间。" +
+          s12109Measure +
+          "产品页没有光谱图。外形图是 svg，data-asset 写成 KPINA0129EA.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0129ea.svg，时间戳 1739422813446。" +
+          s4797Docs,
+        `${indexIntro}这一行是第 138 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Multimode optical fiber compatible, receptacle type。产品页二级标题也是这一句。thumbAlt 写 S12109-32 product photo。缩略图文件名是 k_s12109-32_pp_xx.jpg。typeNameSort 写成 S12109-0032。类型的值和显示都写成 --。感光面积的值和显示都写成 -。光谱范围 320 to 1000。光灵敏度 0.42 A/W。暗电流 100 pA。上升时间是 --。截止频率 1000 MHz。终端电容 1.6 pF。噪声等效功率是 --。封装 Metal。封装类别的值写成 Receptacle<br>with FC，显示写成 Receptacle<br>with FC panel。冷却 Non-cooled。手册标 198 KB。索引地址 ${index}。下一行是第 139 行，S12271。它用 s12271_kpin1085e.pdf，是别的前缀。`,
+        s12109SheetLead +
+          "产品页光灵敏度 0.42 A/W，测量条件写 λ=850 nm，对得上典型值，没有写最小 0.25 A/W。手册光灵敏度条件还写了 VR=3.3 V，并注明使用 GI-50 多模光纤。产品页暗电流只写最大 100 pA，对得上最大 100 pA，没有写典型 1 pA。手册暗电流条件写 Dark state, VR=3.3 V。产品页截止频率写成 1000 MHz。特性写成 1 GHz typ.。手册截止频率典型 1 GHz，条件还写了 RL=50 Ω、λ=850 nm 和 -3 dB。产品页测量条件没有写这些。产品页终端电容 1.6 pF，对得上典型值。手册电容条件还写了 Case: GND。产品页峰值 760 nm、光谱范围 320 to 1000 nm、反向电压 20 V、封装 Metal，对得上。产品页感光面积写成 -。手册没有感光面积这一行。产品页截止频率用 MHz，手册和特性用 GHz。产品页没有写工作温度和贮存温度。外形图产品页资源名是 KPINA0129EA.svg，对得上图号。" +
+          placeS12109,
       ]),
     ],
   },
