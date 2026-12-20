@@ -717,6 +717,18 @@ const s10784Measure =
 const s10784SheetLead =
   `手册仍是 ${s10783Sheet}。文件名是 s10783_etc_kpin1079e.pdf。目录号 KPIN1079E04。正文写 S10784 is a plastic package with lens。特性灵敏度写成 S10784: 0.45 A/W typ. (λ=660 nm)。高速响应两行和 S10783 相同：300 MHz typ. (λ=650 nm, VR=2.5 V)，250 MHz typ. (λ=780 nm, VR=2.5 V)。结构表 S10784 感光面积 ϕ3.0 mm，ϕ 是 U+03D5，有效感光面积 7.0 mm2，2 没有写成上标，封装写成 Plastic with lens，密封材料是横线。反向电压 20 V，功耗 50 mW，工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，三只共用。焊接温度 S10784 是横线。封面写 S10783 and S10784 do not support lead-free soldering.。电特性表 S10784 光谱范围 340 to 1040 nm，峰值 760 nm。光灵敏度条件 λ=660 nm，最小 0.40 A/W、典型 0.45 A/W。λ=780 nm，最小 0.46 A/W、典型 0.51 A/W。暗电流条件 VR=2.5 V，典型 0.01 nA、最大 1.0 nA。温度系数典型 1.15 times/°C。截止频率条件 VR=2.5 V, RL=50 Ω，Ω 是 U+2126。λ=660 nm，最小 150 MHz、典型 300 MHz。λ=780 nm，最小 125 MHz、典型 250 MHz。终端电容条件 VR=2.5 V, f=1 MHz，典型 4.5 pF、最大 9 pF。噪声等效功率条件 VR=2.5 V，典型写成 3.5 × 10-15，× 两边有空格，指数没有写成上标。单位写成 W/Hz1/2。光谱图号 KPINB0355EB。产品页资源名是 KPINB0355.svg，没有 EB。外形图题写 Dimensional outline (unit: mm)，并写 S10784。图上写 6°、8°、4.0 ± 0.2、4.2 max.、2.2 ± 0.15、(Including burr)、0.7、Center of lens、Lens ɸ3.0、3.8*、R1.5、1.2、2.54。ɸ 是 U+0278。公差写 Tolerance unless otherwise noted: ±0.1。位置写 X, Y≤±0.2 和 θ≤±2°，≤ 是 U+2264，θ 是 U+03B8。并写 Lead surface finish: silver plating、Standard packing: polyethylene pack [anti-static type]，下一行写 (500 pcs/pack)。手册图号是 KPINA0032EC。同一页还写了 KPINA0032EVC。产品页资源名是 KPINA0032EC.svg。S10783 已经单独成页。S11062-35GT 是第 135 行，前缀不同，不放进这一页。末页写 Information described in this material is current as of July 2025.。最后一行写 Cat. No. KPIN1079E04  Jul. 2025 DN，E04 和 Jul 之间有两个空格。地址写 Chuo-ku。记为约 2025 年 7 月。`;
 
+const s10993Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s10993-02ct_kpic0087e.pdf";
+
+const s10993Measure =
+  "规格表没有类型，没有上升时间，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ.，顺序是先温度再 Typ.，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=2.5 V，Cutoff frequency: V<sub>R</sub>=2.5 V，Terminal capacitance: V<sub>R</sub>=2.5 V, f=1 MHz，unless otherwise noted。1 和 M 之间有空格。截止频率的条件没有写波长，也没有写 RL 和 -3 dB。";
+
+const placeS10993 =
+  "手册应用写 Optical switches。这句话对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s10993SheetLead =
+  `手册 ${s10993Sheet}。文件名是 s10993-02ct_kpic0087e.pdf，文件名写 kpic。目录号写成 KPIN1087E03，目录号写 KPIN。封面写 Si PIN photodiode，再写 S10993-02CT。副题是一行：COB type, applicable to lead-free solder reﬂow，ﬂ 是 U+FB02。正文写 The S10993-02CT is a，有 is。processes 在 pro- 处拆开，下一行写 cesses。特性写 COB type、Small package: 3.1 × 1.8 × 0.8t mm、Applicable to lead-free solder reﬂow、Photosensitive area: 1.06 × 1.06 mm。封装尺寸的 × 是 U+00D7，0.8 后面的 t 没有写成上标，t 和 mm 之间有一个空格。应用写 Optical switches。结构表头写成 Speciﬁcation，ﬁ 是 U+FB01。感光面积 1.06 × 1.06 mm，封装 Glass epoxy，密封材料 Silicone resin。反向电压 10 V，符号写成 VR max，条件 Ta=25 °C。工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，条件写 No dew condensation*1，° 是 U+00B0。回流焊写成 Reﬂow soldering conditions*2，Peak temperature 260 °C max., 2 times (see P.6)。注 *2 写 JEDEC level 2a。注写成 *1:  When，冒号后面是两个空格。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 380 to 1100 nm，峰值 960 nm。光灵敏度条件 λ=650 nm，最小 0.41 A/W、典型 0.46 A/W。λ=λp，典型 0.6 A/W。短路电流条件 100 lx, 2856 K，典型 1.2 μA，μ 是 U+03BC。暗电流条件 VR=2.5 V，典型 0.02 nA、最大 1 nA。截止频率条件 VR=2.5 V, λ=650 nm，RL=50 Ω，Ω 是 U+03A9，-3 dB，最小 5 MHz、典型 10 MHz。终端电容条件 VR=2.5 V, f=1 MHz，典型 6 pF、最大 12 pF。光谱图号 KPINB0390EA。产品页资源名也是 KPINB0390EA.svg。光灵敏度温度特性图号 KPINB0398EB。线性图号 KPINB0397EA。暗电流图号 KPINB0391EA。终端电容图号 KPINB0392EA。指向性图号 KPINB0399EA。外形图题写 Dimensional outline (unit: mm)。图上写 3.1、Photosensitive surface、Photosensitive area 1.06 × 1.06、(0.25)、1.2、0.6、1.75、Cathode、Anode、Index mark 和 Electrode。公差写 Tolerance unless otherwise noted: ± 0.1，± 后面有一个空格。芯片位置写 X, Y≤±0.15，≤ 是 U+2264。手册图号是 KPINA0118EA。产品页资源名也是 KPINA0118EA.svg。焊盘图号 KPINC0022EA。包装写 Reel (conforms to JEITA ET-7200)，外径 180 mm，数量 3000 pcs/reel。载带图号 KPINC0023EA。回流曲线图号 KPINB0403EB，峰值写成 260 °C max.。末页写 Information described in this material is current as of February 2019.，句号后面有一个空格。最后一行写 Cat. No. KPIN1087E03  Feb. 2019 DN，E03 和 Feb 之间有两个空格。地址写 Higashi-ku。记为约 2019 年 2 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3218,6 +3230,32 @@ export const siPhotodiodeProducts = [
         s10784SheetLead +
           "产品页光灵敏度 0.51 A/W，测量条件写 λ=780 nm，对得上典型值，没有写最小 0.46 A/W。特性写成 0.45 A/W Typ. (λ=650 nm)，Typ. 的 T 是大写。手册特性写成 λ=660 nm，电特性表的 0.45 A/W 条件也是 λ=660 nm。产品页暗电流只写最大 1000 pA，对得上最大 1.0 nA，没有写典型 0.01 nA。产品页截止频率 250 MHz，测量条件写 λ=780 nm，对得上典型值，没有写最小 125 MHz。特性还写了 300 MHz，条件 λ=650 nm。手册特性也写 λ=650 nm，电特性表的 300 MHz 条件写成 λ=660 nm。产品页终端电容只写典型 4.5 pF，没有写最大 9 pF。产品页噪声等效功率写成 3.5×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册文本层 × 两边有空格，指数和 1/2 都没有写成上标。产品页峰值 760 nm、光谱范围 340 to 1040 nm、反向电压 20 V，对得上。产品页感光面积写成 φ3.0，φ 是 U+03C6。手册结构表写成 ϕ3.0，ϕ 是 U+03D5。外形图写成 Lens ɸ3.0，ɸ 是 U+0278。特性写成 φ3 mm，没有小数。产品页没有写有效感光面积、功耗、工作温度和贮存温度。光谱图产品页资源名没有 EB。外形图产品页资源名是 KPINA0032EC.svg，对得上手册图号 KPINA0032EC。" +
           placeS10783,
+      ]),
+    ],
+  },
+
+  {
+    id: "s10993-02ct",
+    date: "2019-02",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S10993-02CT：滨松可无铅回流焊的 COB Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s10993-02ct_kpic0087e.pdf。末页写 Information described in this material is current as of February 2019。最后一行写 Cat. No. KPIN1087E03 Feb. 2019 DN，记为约 2019 年 2 月。索引 newState 是 false，是第 134 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S10993-02CT", "2019-02", part("S10993-02CT"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。正文起句写成 The S10993-02CT a Si PIN photodiode，02CT 和 a 之间没有 is。board. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。各条特性之间也是连字符，连字符前后都没有空格。lead-free 中间是连字符。封装尺寸写成 3.1 x 1.8 x 0.8tmm，x 是小写字母，不是 ×，t 没有写成上标，t 和 mm 之间没有空格。感光面积的 × 是 U+00D7，两边有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：COB type, applicable to lead-free solder reflow。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S10993-02CT a Si PIN photodiode for visible to near infrared range and is compatible with lead-free solder reflow processes. The small and thin leadless package allows reducing the mount area on a printed circuit board.。可见特性四条，行首是连字符，后面是一个普通空格：COB type、Small package: 3.1 x 1.8 x 0.8<sup>t</sup>mm、Applicable to lead-free solder reflow、Photosensitive area: 1.06 × 1.06 mm。可见特性的封装尺寸仍用小写 x，t 是上标，t 和 mm 之间没有空格。产品页没有写应用栏。下载标 244 KB/PDF。aria-label 写 Si PIN photodiode S10993-02CT。主图 src 写成 k_s10993-02ct_pp_xx.jpg.thumb.252.252.jpg。alt 写 s10993-02ct 製品写真，型号是小写，后面是日文。没有图注。相关产品这一块是空的，class 是 JS__Load--ContentsRelated1 State--Hide，没有列型号。" +
+          "一级标题写 S10993-02CT。",
+        "规格表感光面积 1.06 × 1.06 mm，× 是 U+00D7，两边有空格。封装 Glass epoxy。封装类别 Surface mount type。冷却 Non-cooled。反向电压最大 10 V。光谱范围 380 to 1100 nm。峰值 960 nm。光灵敏度典型 0.6 A/W。暗电流最大 1000 pA。截止频率典型 10 MHz。终端电容典型 6 pF。没有上升时间，也没有噪声等效功率。" +
+          s10993Measure +
+          "光谱图是 svg，data-asset 写成 KPINB0390EA.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kpinb0390ea.svg，时间戳 1635494719826。外形图 data-asset 写成 KPINA0118EA.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0118ea.svg，时间戳 1635494548727。" +
+          s9674Docs,
+        `${indexIntro}这一行是第 134 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 COB type, applicable to lead-free solder reflow。产品页二级标题也是这一句。thumbAlt 写 s10993-02ct 製品写真。缩略图文件名是 k_s10993-02ct_pp_xx.jpg。typeNameSort 写成 S10993-0002CT。类型的值和显示都写成 --。感光面积 1.06 × 1.06。光谱范围 380 to 1100。光灵敏度 0.6 A/W。暗电流 1000 pA。上升时间是 --。截止频率 10 MHz。终端电容 6 pF。噪声等效功率是 --。封装 Glass epoxy，封装类别 Surface mount type。冷却 Non-cooled。手册标 244 KB。索引地址 ${index}。下一行是第 135 行，S11062-35GT。它用 s10783_etc_kpin1079e.pdf，是别的前缀。`,
+        s10993SheetLead +
+          "产品页光灵敏度 0.6 A/W，测量条件写 λ=λp，对得上典型值。手册还写了 λ=650 nm，最小 0.41 A/W、典型 0.46 A/W，产品页没有写。产品页暗电流只写最大 1000 pA，对得上最大 1 nA，没有写典型 0.02 nA。产品页测量条件写 VR=2.5 V，对得上。产品页截止频率 10 MHz，对得上典型值，没有写最小 5 MHz。产品页测量条件没有写 λ=650 nm，也没有写 RL=50 Ω 和 -3 dB。手册截止频率条件写了这些。产品页终端电容只写典型 6 pF，没有写最大 12 pF。手册和产品页的电容条件都是 VR=2.5 V, f=1 MHz。产品页峰值 960 nm、光谱范围 380 to 1100 nm、反向电压 10 V、感光面积 1.06 × 1.06 mm，对得上。产品页正文少了 is。手册写成 The S10993-02CT is a。产品页封装尺寸用小写 x，可见特性把 t 写成上标，t 和 mm 之间没有空格。手册用 ×，t 没有写成上标，t 和 mm 之间有一个空格。产品页正文和二级标题把 reflow 写成普通字母。手册写成 reﬂow。产品页没有写短路电流、工作温度、贮存温度和密封材料。光谱图产品页资源名是 KPINB0390EA.svg，对得上图号。外形图产品页资源名是 KPINA0118EA.svg，对得上图号。" +
+          placeS10993,
       ]),
     ],
   },
