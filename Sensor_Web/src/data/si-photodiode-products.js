@@ -795,6 +795,26 @@ const s12497SheetLead =
 const s12498SheetLead =
   `手册仍是 ${s12497Sheet}。文件名是 s12497_s12498_kspd1085e.pdf。目录号 KSPD1085E02。结构表右列是 S12498，感光面积 6.0 × 6.0 mm，× 是 U+00D7。封装 PWB with pins 和窗材料 None 印在两只中间。反向电压 10 V，工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C，两只共用。电特性光谱范围最小 400 nm、最大 1100 nm，典型是横线。峰值 920 nm。光灵敏度条件 λ=540 nm，最小 0.32 A/W、典型 0.36 A/W。λ=920 nm，最小 0.52 A/W、典型 0.57 A/W。短路电流条件 100 lx, 2856 K，最小 15 µA、典型 30 µA，µ 是 U+00B5。暗电流条件 VR=10 mV，典型 10 pA、最大 150 pA。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+03A9，下一行写 10 to 90%, λ=658 nm，典型 15 µs。终端电容条件 VR=0 V, f=10 kHz，最小 330 pF、典型 380 pF、最大 430 pF。光谱图仍是 KSPDB0360EA，曲线标 S12497, S12498。外形图题仍写 Dimensional outlines (unit: mm)，outlines 是复数。S12498 图上写 10.0、8.5、Index mark、Photosensitive area、6.0 × 6.0、Photosensitive surface、(0.2)、1.6、(5.0)、(2 ×) ϕ0.45 Lead 和 7.4。ϕ 是 U+03D5。公差写 Tolerance unless otherwise noted: ±0.2。手册图号是 KSPDA0213EA。产品页资源名也是 KSPDA0213EA.svg。S12497 已经单独成页。末页仍是 March, 2020，Cat. No. KSPD1085E02 Mar. 2020 DN。记为约 2020 年 3 月。`;
 
+const s12698Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s12698_series_kspd1084e.pdf";
+
+const s12698Measure =
+  "规格表没有截止频率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度后面，Photosensitivity: λ=800 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 mV，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。10 和 k 之间有空格。测量条件没有写上升时间。";
+
+const placeS12698 =
+  "手册应用写 Power monitor for UV light sources、Analytical instruments、Optical measurement equipment。产品页正文写 suitable for applications such as monitoring intense UV light sources。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s12698Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF，文件名是 kxx-a12028-eng.pdf。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，文件名是 si_pd_kspd0001e.pdf。技术笔记写成 Technical note / Si photodiodes，标 2.8 MB/PDF，文件名是 si_pd_kspd9001e.pdf。";
+
+const s12698Page =
+  "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes，只写了一次，末尾没有空格。name=\"description\" 和 og:description 是同一句。sources. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：High UV tolerance, photodiodes for UV monitor。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S12698 series are Si photodiodes that have achieved high reliability for monitoring ultraviolet light by employing a structure that does not use resin. They exhibit low sensitivity deterioration under UV light irradiation and are suitable for applications such as monitoring intense UV light sources.。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符，后面是一个普通空格。四条写 With UV glass window (hermetically sealed)、High sensitivity in UV region、High reliability for monitoring UV light irradiation、Resin material not used。产品页没有写应用栏。下载标 812 KB/PDF。没有图注。锚点是 Specifications、Spectral response、Dimensional outline (unit: mm) 和 Related documents，没有 Notice。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。";
+
+const s12698Chart =
+  "光谱图是 jpeg，data-asset 写成 k_s12698_sr_xx,0.jpg，逗号后面是 0。目录名是 03_02_Characteristic Chart，Characteristic 和 Chart 之间有一个空格。coreimg 文件名写成 k-s12698-sr-xx%2C0.jpeg，时间戳 1635494161123。光谱图没有 alt。外形图标题写 Dimensional outline (unit: mm)，outline 是单数。目录名是 03_14_new_Product_Dimensional outline_svg，Dimensional 和 outline 之间有一个空格。外形图没有 alt。";
+
+const s12698SheetLead =
+  `手册 ${s12698Sheet}。文件名是 s12698_series_kspd1084e.pdf。目录号 KSPD1084E12。pdf 信息里的 Title 是 Si photodiodes S12698 series。封面写 Si photodiodes，再写 S12698 series。副题是一行：High UV resistance, photodiodes for UV monitor。产品页和索引二级标题写成 High UV tolerance。正文写 The S12698 series are Si photodiodes that have achieved high reliability for monitoring ultraviolet light. They exhibit low sensitivity deterioration under UV light irradiation and are suitable for applications such as monitoring intense UV light sources.。手册正文没有写 by employing a structure that does not use resin。特性没有连字符：With UV glass window (hermetically sealed)、High sensitivity in UV region、High reliability for monitoring UV light irradiation、No resin that causes outgassing。产品页第四条写成 Resin material not used。应用写 Power monitor for UV light sources、Analytical instruments、Optical measurement equipment。产品页没有应用栏。结构表窗材料 UV glass，六只共用。反向电压 5 V，符号写成 VR max。工作温度 -40 to +100 °C，贮存温度 -55 to +125 °C，° 是 U+00B0，条件标 *1。星号注写成 *1:，冒号后面是 U+0007，下一行写 No dew condensation。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。光谱范围 190 to 1000 nm，峰值 800 nm，光灵敏度条件 λ=λp，0.38 A/W，六只共用。暗电流温度系数 1.12 times/°C，六只共用。暗电流条件 VR=10 mV。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，λ=655 nm，单位写成 µs，µ 是 U+00B5。终端电容条件 VR=0 V, f=10 kHz。分流电阻写 min.，单位 GΩ。噪声等效功率单位写成 W/Hz1/2，1/2 没有写成上标，× 两边有空格。光谱图号 KSPDB0350EB，条件 (Typ. Ta=25 °C)。紫外照射后光谱变化图号 KSPDB0355EB，条件写成 (Typ. Ta=25 °C, D2 lamp: 30 W, irradiation distance: approx. 70 mm, irradiation time: 1000 h)。温度特性图号 KSPDB0351EC，条件只写 (Typ.)。指向性图号 KSPDB0439EB 标 S12698/-07，KSPDB0440EB 标 S12698-01/-04/-08，KSPDB0441EA 标 S12698-02，条件写成 (Typ. Ta=25 °C, light source: tungsten lamp)。暗电流图号 KSPDB0352EE。终端电容图号 KSPDB0353EE。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。紫外注意事项的项目符号是 ∙，∙ 是 U+2219。∙ 后面是 U+0007。product's 的撇号是 U+2019。相关产品写 Si photodiode S12698-01Q for UV laser monitor。索引 183 行里没有 S12698-01Q。相关信息写 Precautions / Metal, ceramic, plastic package products，ceramic 和 plastic 是小写。产品页写成 Metal, Ceramic, Plastic。末页写 Information described in this material is current as of October 2026.，October 后面没有逗号。Cat. No. KSPD1084E12 和 Oct. 2026 DN 分成两行。末页写 Created in Japan。记为约 2026 年 10 月。`;
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3504,6 +3524,92 @@ export const siPhotodiodeProducts = [
         s12498SheetLead +
           "产品页光灵敏度 0.57 A/W，测量条件写 λ=920 nm，对得上典型值，没有写最小 0.52 A/W。手册还写了 λ=540 nm，最小 0.32 A/W、典型 0.36 A/W，产品页没有写。产品页暗电流只写最大 150 pA，对得上，没有写典型 10 pA。产品页测量条件写 VR=10 mV，对得上。产品页上升时间 15 μs，μ 是 U+03BC，对得上典型值。手册单位写成 µs，µ 是 U+00B5。手册上升时间条件还写了 RL=1 kΩ、10 to 90% 和 λ=658 nm。产品页测量条件没有写上升时间。产品页终端电容只写典型 380 pF，没有写最小 330 pF 和最大 430 pF。手册和产品页的电容条件都是 VR=0 V, f=10 kHz。产品页峰值 920 nm、反向电压 10 V、感光面积 6.0 × 6.0 mm，对得上。产品页光谱范围写成 400 to 1100 nm。手册光谱范围最小 400 nm、最大 1100 nm，典型是横线。产品页封装写 Glass epoxy。手册结构表封装写 PWB with pins。产品页封装类别写 Unsealed。手册窗材料写 None。产品页正文写 The S12498 is。手册写成 The S12497 and S12498 are。产品页二级标题只写副题。索引 productExp 把副题和感光面积接上，中间没有空格，并把 × 写成小写 x。产品页可见特性把感光面积和 Easy scintillator mounting 写在同一行。产品页没有写短路电流、工作温度、贮存温度和窗材料。光谱图产品页资源名是 KSPDB0360EA.svg，对得上图号。外形图产品页资源名是 KSPDA0213EA.svg，对得上图号。" +
           placeS12497,
+      ]),
+    ],
+  },
+
+  {
+    id: "s12698",
+    date: "2026-10",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S12698：滨松高紫外耐受的紫外监测 Si 光电二极管",
+    summary:
+      "产品页没有写发布日期。六只共用这一页。手册文件名是 s12698_series_kspd1084e.pdf。末页写 Information described in this material is current as of October 2026。Cat. No. KSPD1084E12 和 Oct. 2026 DN 分成两行，记为约 2026 年 10 月。索引 newState 都是 false，是第 142 行到第 147 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S12698", "2026-10", part("S12698"), [
+        s12698Page +
+          "一级标题写 S12698。aria-label 写 Si photodiode S12698。主图 src 写成 k_s1226-18bk_s1336-18bk_pp_xx.jpg.thumb.252.252.jpg，文件名同时写 S1226-18BK 和 S1336-18BK。alt 写 Si photodiode product photo。相关产品列出 Si photodiode S12698-01、Si photodiode S12698-02 和 Si photodiode S12698-04。图注 alt 都写 Si photodiode product photo。相关产品没有列出 S12698-07 和 S12698-08。",
+        "规格表感光面积 1.1 × 1.1 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-18。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 800 nm。光灵敏度典型 0.38 A/W。暗电流最大 10 pA。上升时间典型 0.1 μs，μ 是 U+03BC。终端电容典型 25 pF。噪声等效功率典型 1.0×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s12698Measure +
+          s12698Chart +
+          "外形图 data-asset 写成 KSPDA0209.svg。coreimg 文件名写成小写 kspda0209.svg，时间戳 1739422899437。" +
+          s12698Docs,
+        `${indexIntro}这一行是第 142 行，newState 是 false。productName 写 Si photodiode。productExp 与二级标题相同，写 High UV tolerance, photodiodes for UV monitor。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s1226-18bk_s1336-18bk_pp_xx.jpg。typeNameSort 写成 S12698。类型的值和显示都写成 --。感光面积 1.1 × 1.1，× 是 U+00D7。光谱范围 190 to 1000。光灵敏度 0.38 A/W。暗电流 10 pA。上升时间 0.1 μs，μ 是 U+03BC。截止频率是 --。终端电容 25 pF。噪声等效功率的值写成 1.0×10<sup>-14</sup>，× 是 U+00D7，显示补上 W/Hz<sup>1/2</sup>。封装 Metal。封装类别 TO-18。冷却 Non-cooled。手册标 812 KB。索引地址 ${index}。其余五只放在同一页。`,
+        s12698SheetLead +
+          "结构表这一只封装 TO-18 (2-pin)，感光面积 1.1 × 1.1 mm，和 S12698-07 共用这一行感光面积。电特性型号写成 S12698/-07。短路电流最小 0.6 µA、典型 0.8 µA，µ 是 U+00B5。暗电流最大 10 pA。上升时间 0.1 µs。终端电容 25 pF。分流电阻最小 1 GΩ。噪声等效功率 1 × 10-14。外形图号 KSPDA0209EC。产品页资源名写成 KSPDA0209.svg，没有印 EC。图上写 ϕ4.7 ± 0.1、ϕ3.0、ϕ5.4、Photosensitive area、1.1 × 1.1、UV glass、Photosensitive surface、3.6、2.4、ϕ0.45、Lead、14、2.54。ϕ 是 U+03D5，± 是 U+00B1。公差写 Tolerance unless otherwise noted: ±0.2。感光面中心对管帽中心写成 -0.5≤X≤+0.5 和 -0.5≤Y≤+0.5，≤ 是 U+2264，≤ 两边没有空格。并写 Connected to case。窗玻璃那句写 The UV glass window may extend a maximum of 0.2 mm beyond the upper surface of the cap。产品页光灵敏度 0.38 A/W，测量条件写 λ=800 nm，对得上峰值。产品页暗电流只写最大 10 pA。产品页上升时间 0.1 μs，μ 是 U+03BC。手册单位写成 µs。产品页噪声等效功率写成 1.0×10<sup>-14</sup>。手册写成 1 × 10-14。产品页封装类别 TO-18。手册写成 TO-18 (2-pin)。产品页没有写短路电流、分流电阻、工作温度、贮存温度和窗材料。" +
+          placeS12698,
+      ]),
+      page("S12698-01", "2026-10", part("S12698-01"), [
+        s12698Page +
+          "一级标题写 S12698-01。aria-label 写 Si photodiode S12698-01。主图 src 写成 k_s1226-5bk_s1336-5bk_pp_xx.jpg.thumb.252.252.jpg，文件名同时写 S1226-5BK 和 S1336-5BK。alt 写 Si photodiode product photo。相关产品列出 Si photodiode S12698、Si photodiode S12698-02 和 Si photodiode S12698-04。",
+        "规格表感光面积 2.4 × 2.4 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-5。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 800 nm。光灵敏度典型 0.38 A/W。暗电流最大 30 pA。上升时间典型 0.5 μs，μ 是 U+03BC。终端电容典型 230 pF。噪声等效功率典型 2.0×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s12698Measure +
+          s12698Chart +
+          "外形图 data-asset 写成 KSPDA0210.svg。coreimg 文件名写成小写 kspda0210.svg，时间戳 1711434572792。" +
+          s12698Docs,
+        `${indexIntro}这一行是第 143 行，newState 是 false。productName 写 Si photodiode。productExp 与二级标题相同。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s1226-5bk_s1336-5bk_pp_xx.jpg。typeNameSort 写成 S12698-0001。类型的值和显示都写成 --。感光面积 2.4 × 2.4。光谱范围 190 to 1000。光灵敏度 0.38 A/W。暗电流 30 pA。上升时间 0.5 μs。截止频率是 --。终端电容 230 pF。噪声等效功率的值写成 2.0×10<sup>-14</sup>。封装 Metal。封装类别 TO-5。冷却 Non-cooled。手册标 812 KB。`,
+        `手册仍是 ${s12698Sheet}，记为约 2026 年 10 月。结构表这一只封装 TO-5 (2-pin)，感光面积 2.4 × 2.4 mm，和 S12698-08 共用这一行感光面积。电特性型号写成 S12698-01/-08。短路电流最小 1.7 µA、典型 2.5 µA，µ 是 U+00B5。暗电流最大 30 pA。上升时间 0.5 µs。终端电容 230 pF。分流电阻最小 0.3 GΩ，Ω 是 U+2126。噪声等效功率 2 × 10-14。外形图号 KSPDA0210EC。产品页资源名写成 KSPDA0210.svg。图上写 ϕ5.9 ± 0.1、ϕ8.1 ± 0.1、ϕ9.1、Photosensitive area、2.4 × 2.4、UV glass、Photosensitive surface、4.1、2.9、ϕ0.45、Lead、20、5.08。ϕ 是 U+03D5。公差写 Tolerance unless otherwise noted: ±0.2。感光面中心对管帽中心写成 -0.5≤X≤+0.5 和 -0.5≤Y≤+0.5。并写 Connected to case。窗玻璃那句写 maximum of 0.2 mm。产品页噪声等效功率写成 2.0×10<sup>-14</sup>。手册写成 2 × 10-14。产品页封装类别 TO-5。手册写成 TO-5 (2-pin)。` +
+          placeS12698,
+      ]),
+      page("S12698-02", "2026-10", part("S12698-02"), [
+        s12698Page +
+          "一级标题写 S12698-02。aria-label 写 Si photodiode S12698-02。主图 src 写成 k_s1226-8bk_s1336-8bk_pp_xx.jpg.thumb.252.252.jpg，文件名同时写 S1226-8BK 和 S1336-8BK。alt 写 Si photodiode product photo。相关产品列出 Si photodiode S12698、Si photodiode S12698-01 和 Si photodiode S12698-04。",
+        "规格表感光面积 5.8 × 5.8 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-8。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 800 nm。光灵敏度典型 0.38 A/W。暗电流最大 100 pA。上升时间典型 1.5 μs，μ 是 U+03BC。终端电容典型 700 pF。噪声等效功率典型 3.5×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s12698Measure +
+          s12698Chart +
+          "外形图 data-asset 写成 KSPDA0211.svg。coreimg 文件名写成小写 kspda0211.svg，时间戳 1711434591147。" +
+          s12698Docs,
+        `${indexIntro}这一行是第 144 行，newState 是 false。productName 写 Si photodiode。productExp 与二级标题相同。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s1226-8bk_s1336-8bk_pp_xx.jpg。typeNameSort 写成 S12698-0002。类型的值和显示都写成 --。感光面积 5.8 × 5.8。光谱范围 190 to 1000。光灵敏度 0.38 A/W。暗电流 100 pA。上升时间 1.5 μs。截止频率是 --。终端电容 700 pF。噪声等效功率的值写成 3.5×10<sup>-14</sup>。封装 Metal。封装类别 TO-8。冷却 Non-cooled。手册标 812 KB。`,
+        `手册仍是 ${s12698Sheet}，记为约 2026 年 10 月。结构表这一只封装 TO-8 (2-pin)，感光面积 5.8 × 5.8 mm。电特性这一行单独写 S12698-02。短路电流最小 12 µA、典型 18 µA，µ 是 U+00B5。暗电流最大 100 pA。上升时间 1.5 µs。终端电容 700 pF。分流电阻最小 0.1 GΩ，Ω 是 U+2126。噪声等效功率 3.5 × 10-14。指向性图号 KSPDB0441EA。外形图号 KSPDA0211EC。产品页资源名写成 KSPDA0211.svg。图上写 ϕ10.5 ± 0.1、ϕ12.35 ± 0.1、ϕ13.9、Photosensitive area、5.8 × 5.8、0.085、UV glass、Photosensitive surface、5.0、1.9、ϕ0.45、Lead、15、7.5、Index mark。ϕ 是 U+03D5。公差写 Tolerance unless otherwise noted: ±0.2。感光面中心对管帽中心写成 -0.485≤X≤+0.315 和 -0.4≤Y≤+0.4。并写 Connected to case。窗玻璃那句写 maximum of 0.2 mm。产品页封装类别 TO-8。手册写成 TO-8 (2-pin)。` +
+          placeS12698,
+      ]),
+      page("S12698-04", "2026-10", part("S12698-04"), [
+        s12698Page +
+          "一级标题写 S12698-04。aria-label 写 Si photodiode S12698-04。主图 src 写成 k_s1226-44bk_s1336-44bk_pp_xx.jpg.thumb.252.252.jpg，文件名同时写 S1226-44BK 和 S1336-44BK。alt 写 Si photodiode product photo。相关产品列出 Si photodiode S12698、Si photodiode S12698-01 和 Si photodiode S12698-02。",
+        "规格表感光面积 3.6 × 3.6 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-5。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 800 nm。光灵敏度典型 0.38 A/W。暗电流最大 50 pA。上升时间典型 0.6 μs，μ 是 U+03BC。终端电容典型 240 pF。噪声等效功率典型 2.5×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s12698Measure +
+          s12698Chart +
+          "外形图 data-asset 写成 KSPDA0221.svg。coreimg 文件名写成小写 kspda0221.svg，时间戳 1711434216199。" +
+          s12698Docs,
+        `${indexIntro}这一行是第 145 行，newState 是 false。productName 写 Si photodiode。productExp 与二级标题相同。thumbAlt 写 Si photodiode product photo。缩略图文件名是 k_s1226-44bk_s1336-44bk_pp_xx.jpg。typeNameSort 写成 S12698-0004。类型的值和显示都写成 --。感光面积 3.6 × 3.6。光谱范围 190 to 1000。光灵敏度 0.38 A/W。暗电流 50 pA。上升时间 0.6 μs。截止频率是 --。终端电容 240 pF。噪声等效功率的值写成 2.5×10<sup>-14</sup>。封装 Metal。封装类别 TO-5。冷却 Non-cooled。手册标 812 KB。`,
+        `手册仍是 ${s12698Sheet}，记为约 2026 年 10 月。结构表这一只封装 TO-5 (2-pin)，感光面积 3.6 × 3.6 mm。电特性这一行单独写 S12698-04。短路电流最小 4.3 µA、典型 6.5 µA，µ 是 U+00B5。暗电流最大 50 pA。上升时间 0.6 µs。终端电容 240 pF。分流电阻最小 0.2 GΩ，Ω 是 U+2126。噪声等效功率 2.5 × 10-14。外形图号 KSPDA0221EB。产品页资源名写成 KSPDA0221.svg。图上写 ϕ5.9 ± 0.1、ϕ8.1 ± 0.1、ϕ9.1、Photosensitive area、3.6 × 3.6、0.3、UV glass、Photosensitive surface、4.1、2.9、ϕ0.45、Lead、20、5.08。ϕ 是 U+03D5。公差写 Tolerance unless otherwise noted: ±0.2。感光面中心对管帽中心写成 -0.8≤X≤+0.2 和 -0.5≤Y≤+0.5。并写 Connected to case。窗玻璃那句写 maximum of 0.2 mm。产品页封装类别 TO-5。手册写成 TO-5 (2-pin)。` +
+          placeS12698,
+      ]),
+      page("S12698-07", "2026-10", part("S12698-07"), [
+        "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes。name=\"description\" 和 og:description 是同一句，没有写三脚那一句。型号区 class 含 Type--Migration。二级标题写 High UV tolerance, photodiodes for UV monitor。正文在 sources. 后面先是一个不换行空格，U+00A0，再写 The S12698-07 is a 3-pin type with case connection pins electrically independent from anodes.。特性第四条 Resin material not used 后面多一个 br。特性段后面还有一个只含不换行空格的 p。产品页没有写应用栏。下载标 812 KB/PDF。一级标题写 S12698-07。aria-label 写 Si photodiode S12698-07。主图 src 写成 k_s1226-18bk_s1336-18bk_pp_xx.jpg，没有 .thumb.252.252。alt 写 Si photodiode product photo。相关产品列出 Si photodiode S12698、Si photodiode S12698-08、Si photodiode S12698-01、Si photodiode S12698-02 和 Si photodiode S12698-04。S12698-08 那张图的 src 是 k_s12698-08_pp_xx.jpg，没有 alt。其余相关图 alt 写 Si photodiode product photo。",
+        "规格表感光面积 1.1 × 1.1 mm，× 是 U+00D7，两边有空格。元素数 1。没有封装类别这一行。封装 Metal。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 800 nm。光灵敏度典型 0.38 A/W。暗电流最大 10 pA。上升时间典型 0.1 μs，μ 是 U+03BC。终端电容典型 25 pF。噪声等效功率典型 1×10<sup>-14</sup> W/Hz<sup>1/2</sup>，1 后面没有 .0，× 两边没有空格。" +
+          s12698Measure +
+          "测量条件这一格在 noted 后面多一个换行。" +
+          s12698Chart +
+          "外形图 data-asset 写成 KSPDA0231.svg。coreimg 文件名写成小写 kspda0231.svg，时间戳 1793066122160。" +
+          s12698Docs,
+        `${indexIntro}这一行是第 146 行，newState 是 false。productName 写 Si photodiode。productExp 与二级标题相同。thumbAlt 是 null。缩略图文件名是 k_s12698-07_pp_xx.jpg。产品页主图仍用 k_s1226-18bk_s1336-18bk_pp_xx.jpg。typeNameSort 写成 S12698-0007。类型的值写成 UV to NIR (IR sensitivity，括号没有闭合。类型的显示写成 UV to NIR (IR sensitivity suppressed)。感光面积 1.1 × 1.1。光谱范围 190 to 1000。光灵敏度 0.38 A/W。暗电流 10 pA。上升时间 0.1 μs。截止频率是 --。终端电容 25 pF。噪声等效功率的值写成 1×10<sup>-14</sup>，1 后面没有 .0。封装 Metal。封装类别 TO-18。冷却 Non-cooled。手册标 812 KB。产品页规格表没有封装类别。`,
+        `手册仍是 ${s12698Sheet}，记为约 2026 年 10 月。结构表这一只封装 TO-18 (3-pin)，感光面积 1.1 × 1.1 mm，和 S12698 共用。电特性与 S12698 写在同一行 S12698/-07。短路电流最小 0.6 µA、典型 0.8 µA。暗电流最大 10 pA。上升时间 0.1 µs。终端电容 25 pF。分流电阻最小 1 GΩ，Ω 是 U+2126。噪声等效功率 1 × 10-14。产品页写成 1×10<sup>-14</sup>。外形图号 KSPDA0231EA。产品页资源名写成 KSPDA0231.svg。图上写 ϕ4.7 ± 0.1、Window、ϕ3.0、ϕ5.4、Photosensitive area、1.1 × 1.1、UV glass、Photosensitive surface、3.7、2.0、0.4 max、ϕ0.43、Lead、(12.7)、ϕ2.54、Case。ϕ 是 U+03D5。公差写 Tolerance unless otherwise noted: ±0.2。感光面中心对管帽中心写成 -0.3≤X≤+0.3 和 -0.2≤Y≤+0.2。窗玻璃那句写 maximum of 0.2 mm。手册写 Case，没有写 Connected to case。产品页正文写 case connection pins electrically independent from anodes。` +
+          placeS12698,
+      ]),
+      page("S12698-08", "2026-10", part("S12698-08"), [
+        "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes。name=\"description\" 和 og:description 是同一句，没有写三脚那一句。型号区 class 含 Type--Migration。二级标题写 High UV tolerance, photodiodes for UV monitor。正文在 sources. 后面是一个普通空格，再写 The S12698-08 is a 3-pin type with case connection pins electrically independent from anodes.。特性第四条后面没有多写 br。产品页没有写应用栏。下载标 812 KB/PDF。一级标题写 S12698-08。aria-label 写 Si photodiode S12698-08。主图 src 写成 k_s1226-5bk_s1336-5bk_pp_xx.jpg，没有 .thumb.252.252。alt 写 Si photodiode product photo。相关产品列出 Si photodiode S12698-01、Si photodiode S12698-07、Si photodiode S12698、Si photodiode S12698-02 和 Si photodiode S12698-04。S12698-07 那张图的 src 是 k_s12698-07_pp_xx.jpg，没有 alt。",
+        "规格表感光面积 2.4 × 2.4 mm，× 是 U+00D7，两边有空格。封装 Metal。封装类别 TO-5。冷却 Non-cooled。反向电压最大 5 V。光谱范围 190 to 1000 nm。峰值 800 nm。光灵敏度典型 0.38 A/W。暗电流最大 30 pA。上升时间典型 0.5 μs，μ 是 U+03BC。终端电容典型 230 pF。噪声等效功率典型 2.0×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s12698Measure +
+          s12698Chart +
+          "外形图 data-asset 写成 KSPDA0244.svg。coreimg 文件名写成小写 kspda0244.svg，时间戳 1793066242030。" +
+          s12698Docs,
+        `${indexIntro}这一行是第 147 行，newState 是 false。productName 写 Si photodiode。productExp 与二级标题相同。thumbAlt 是 null。缩略图文件名是 k_s12698-08_pp_xx.jpg。产品页主图仍用 k_s1226-5bk_s1336-5bk_pp_xx.jpg。typeNameSort 写成 S12698-0008。类型的值和显示都写成 --。感光面积 2.4 × 2.4。光谱范围 190 to 1000。光灵敏度 0.38 A/W。暗电流 30 pA。上升时间 0.5 μs。截止频率是 --。终端电容 230 pF。噪声等效功率的值写成 2.0×10<sup>-14</sup>。封装 Metal。封装类别 TO-5。冷却 Non-cooled。手册标 812 KB。下一行是第 148 行，S12742-220。它用 s12742_series_kspd1082e.pdf，是别的前缀。`,
+        `手册仍是 ${s12698Sheet}，记为约 2026 年 10 月。结构表这一只封装 TO-5 (3-pin)，感光面积 2.4 × 2.4 mm，和 S12698-01 共用。电特性与 S12698-01 写在同一行 S12698-01/-08。短路电流最小 1.7 µA、典型 2.5 µA。暗电流最大 30 pA。上升时间 0.5 µs。终端电容 230 pF。分流电阻最小 0.3 GΩ，Ω 是 U+2126。噪声等效功率 2 × 10-14。产品页写成 2.0×10<sup>-14</sup>。外形图号 KSPDA0244EA。产品页资源名写成 KSPDA0244.svg。图上写 ϕ5.9 ± 0.1、Window、ϕ8.1 ± 0.1、ϕ9.1、Photosensitive area、2.4 × 2.4、UV glass、Photosensitive surface、4.2、2.3、20、5.08、0.4 max、ϕ0.45、Lead、Case。ϕ 是 U+03D5。公差写 Tolerance unless otherwise noted: ±0.2。感光面中心对管帽中心写成 -0.5≤X≤+0.5 和 -0.5≤Y≤+0.5。窗玻璃那句写 maximum of 0.15 mm，其余五只写 0.2 mm。产品页正文写 case connection pins electrically independent from anodes。产品页封装类别 TO-5。手册写成 TO-5 (3-pin)。` +
+          placeS12698,
       ]),
     ],
   },
