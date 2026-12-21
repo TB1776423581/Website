@@ -777,6 +777,21 @@ const placeS12271 =
 const s12271SheetLead =
   `手册 ${s12271Sheet}。文件名是 s12271_kpin1085e.pdf。目录号 KPIN1085E03。pdf 信息里的 Title 是 Si PIN photodiode S12271。封面写 Si PIN photodiode，再写 S12271。副题分成两行：Large area, high-speed PIN photodiode for UV，下一行写 to near IR photometry。正文和产品页相同：The S12271 is a high-speed Si PIN photodiode having a large photosensitive area of φ4.1 mm. Using quartz glass as the light input window, this photodiode delivers high sensitivity extending to the UV region and is suitable for optical power meters.。φ 是 U+03C6。特性没有连字符：Quartz glass window、High UV sensitivity、Large photosensitive area: φ4.1 mm、High-speed response: 60 MHz (VR=100 V)。应用写 Optical power meters、Radiation detectors。产品页没有应用栏。结构表封装 TO-8，单位写成 mm。感光面积 φ4.1 mm。有效感光面积 13.2 mm2，2 没有写成上标。反向电压 120 V，符号写成 VR max，没有句号。功耗 50 mW。工作温度 -20 to +60 °C，贮存温度 -55 to +80 °C，° 是 U+00B0。Note 写成 Note:  Exceeding，冒号后面是两个空格。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 190 to 1100 nm，峰值 960 nm。光灵敏度条件 λ=λp，最小 0.4 A/W、典型 0.5 A/W。λ=200 nm，最小 0.08 A/W、典型 0.10 A/W。暗电流条件 VR=100 V，典型 0.1 nA、最大 30 nA。温度系数写成 Temperature coefﬁ cient of ID，ﬁ 是 U+FB01，ﬁ 和 cient 之间有一个空格，典型 1.15 times/°C。终端电容条件 VR=100 V, f=1 MHz，1 和 M 之间有空格，典型 10 pF、最大 20 pF。截止频率条件 VR=100 V, RL=50 Ω，Ω 是 U+03A9，下一行写 -3 dB，典型 60 MHz。噪声等效功率条件 λ=λp, VR=100 V，典型写成 1.5 × 10-14，× 两边有空格，指数没有写成上标。单位写成 W/Hz1/2，1/2 没有写成上标。光谱图号 KPINB0386EA，条件 (Typ. Ta=25 °C)。温度特性图号 KPINB0387EA，条件只写 (Typ.)。暗电流图号 KPINB0388EA，纵轴写成 10pA，10 和 pA 之间没有空格。终端电容图号 KPINB0389EA。外形图题写 Dimensional outline (unit: mm)。图上写 φ10.5 ± 0.1、φ12.35 ± 0.1、φ13.9 ± 0.2、Photosensitive area、φ4.1、Quartz glass、Photosensitive surface、2.8 ± 0.2、5.0 ± 0.2、φ0.45、Lead、0.5 max.、(15)、7.5 ± 0.2、Index mark (φ1.4)、φ1.0 max.、Case、Distance from photosensitive area center to cap center、-0.4≤X≤+0.4 和 -0.4≤Y≤+0.4。± 是 U+00B1，≤ 是 U+2264，≤ 两边没有空格。引脚旁的 φ 在图上是直径符号。文本层把 φ0.45 写成 (cid:289)(cid:289)(cid:289)0.45，把 Index mark 写成 Index mark (  1.4)，括号里是两个空格。手册图号是 KPINA0114EA。产品页资源名也是 KPINA0114EA.svg。紫外注意事项的项目符号是 ∙，∙ 是 U+2219。∙ 后面有两个空格。product's 的撇号是 U+2019。末页写 Information described in this material is current as of October, 2015.，October 后面有一个逗号，句号后面有一个空格。最后一行写 Cat. No. KPIN1085E03  Oct. 2015 DN，E03 和 Oct 之间有两个空格。地址写 Higashi-ku。记为约 2015 年 10 月。`;
 
+const s12497Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s12497_s12498_kspd1085e.pdf";
+
+const s12497Measure =
+  "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度前面，Photosensitivity: λ=920 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 mV，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。10 和 k 之间有空格。测量条件没有写上升时间。";
+
+const placeS12497 =
+  "手册应用写 Non-destructive X-ray inspection、General industrial measurement and the like。产品页正文写 non-destructive inspection of baggage and the like and general industrial measurement。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s12497Docs =
+  "相关文档里未密封产品注意事项 Precautions / Unsealed products 标 373 KB/PDF，文件名是 kxx-a12014-eng.pdf，这一条出现两次。免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF。金属、陶瓷和塑料产品注意事项 Precautions / Metal, Ceramic, Plastic products 标 290 KB/PDF。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF。技术笔记写成 Technical note / X-ray detectors，标 2.4 MB/PDF，文件名是 x-ray_kmpd9016e.pdf。";
+
+const s12497SheetLead =
+  `手册 ${s12497Sheet}。文件名是 s12497_s12498_kspd1085e.pdf。目录号 KSPD1085E02。pdf 信息里的 Title 是 Si photodiodes S12497, S12498。封面写 Si photodiodes，再写 S12497, S12498。副题是一行：A scintillator can be mounted directly on the chip.。正文写 The S12497 and S12498 are Si photodiodes suitable for non-destructive inspection of baggage and the like and general industrial measurement. As they are back-illuminated photodiodes, photosensitive area does not have wires, and therefore a scintillator can be mounted directly on the photodiode.。特性没有连字符：Spectral response range : 400 to 1100 nm，range 和冒号之间有一个空格。Photosensitive area 单独一行，下一行写 S12497: 9.5 × 9.5 mm, S12498: 6.0 × 6.0 mm。Easy scintillator mounting。× 是 U+00D7。应用写 Non-destructive X-ray inspection、General industrial measurement and the like。产品页没有应用栏。结构表左列是 S12497，感光面积 9.5 × 9.5 mm。封装 PWB with pins 和窗材料 None 印在两只中间，单位都是横线。反向电压 10 V，符号写成 VR max，没有句号，条件 Ta=25 °C。工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C，条件写 No dew condensation*，° 是 U+00B0。星号注写成 *，后面是一个空格，再是 U+0007。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围最小 400 nm、最大 1100 nm，典型是横线。峰值 920 nm。光灵敏度条件 λ=540 nm，最小 0.32 A/W、典型 0.36 A/W。λ=920 nm，最小 0.52 A/W、典型 0.57 A/W。短路电流条件 100 lx, 2856 K，最小 60 µA、典型 75 µA，µ 是 U+00B5。暗电流条件 VR=10 mV，典型 50 pA、最大 200 pA。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+03A9，下一行写 10 to 90%, λ=658 nm，典型 15 µs。终端电容条件 VR=0 V, f=10 kHz，最小 750 pF、典型 950 pF、最大 1150 pF。电特性注写成 Note:，冒号后面是两个 U+0007，再写 These products are also available as scintillator-mounted products。光谱图号 KSPDB0360EA，曲线标 S12497, S12498，条件 (Typ. Ta=25 °C)。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。S12497 图上写 16.0、12.0、Index mark、Photosensitive area、9.5 × 9.5、Photosensitive surface、(0.2)、1.6、(5.0)、(2 ×) ϕ0.45 Lead 和 12.5。ϕ 是 U+03D5，× 是 U+00D7。公差写 Tolerance unless otherwise noted: ±0.2。手册图号是 KSPDA0212EA。产品页资源名也是 KSPDA0212EA.svg。S12498 的外形图号是 KSPDA0213EA。文本层把 Dimensional outlines 和 KSPDB0360EA 印进光谱图一带。相关信息的项目符号是 ∙，∙ 是 U+2219。S12498 是第 141 行，前缀不同，不放进这一页。末页写 Information described in this material is current as of March, 2020.，March 后面有一个逗号。最后一行写 Cat. No. KSPD1085E02 Mar. 2020 DN，E02 和 Mar 之间有一个空格。地址写 Higashi-ku。记为约 2020 年 3 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3434,6 +3449,32 @@ export const siPhotodiodeProducts = [
         s12271SheetLead +
           "产品页光灵敏度 0.5 A/W，测量条件写 λ=960 nm，对得上 λ=λp 的典型值，没有写最小 0.4 A/W。手册还写了 λ=200 nm，最小 0.08 A/W、典型 0.10 A/W，产品页没有写。产品页暗电流只写最大 30000 pA，对得上最大 30 nA，没有写典型 0.1 nA。产品页测量条件写 VR=100 V，对得上。产品页截止频率 60 MHz，对得上典型值。手册截止频率条件还写了 RL=50 Ω 和 -3 dB。产品页测量条件没有写这些。产品页终端电容只写典型 10 pF，没有写最大 20 pF。手册和产品页的电容条件都是 VR=100 V, f=1 MHz。产品页噪声等效功率写成 1.5×10<sup>-14</sup> W/Hz<sup>1/2</sup>，× 两边没有空格，指数和 1/2 都是上标。手册文本层 × 两边有空格，指数和 1/2 都没有写成上标。手册噪声等效功率条件写 λ=λp, VR=100 V。产品页测量条件也写 λ=λp。产品页峰值 960 nm、光谱范围 190 to 1100 nm、反向电压 120 V、感光面积 φ4.1 mm，对得上。产品页封装写 Metal。手册结构表封装写 TO-8。产品页封装类别写 TO-8。产品页正文 the light 和 power meters 中间有空格。name=\"description\" 写成 thelight 和 powermeters。产品页特性把 VR 写成下标。手册特性写成 VR=100 V，没有下标。产品页没有写有效感光面积、功耗、工作温度、贮存温度和 200 nm 光灵敏度。光谱图产品页用 jpg，没有写成手册图号。外形图产品页资源名是 KPINA0114EA.svg，对得上图号。" +
           placeS12271,
+      ]),
+    ],
+  },
+
+  {
+    id: "s12497",
+    date: "2020-03",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S12497：滨松可直接贴闪烁体的背照硅光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s12497_s12498_kspd1085e.pdf。末页写 Information described in this material is current as of March, 2020。最后一行写 Cat. No. KSPD1085E02 Mar. 2020 DN，记为约 2020 年 3 月。索引 newState 是 false，是第 140 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S12497", "2020-03", part("S12497"), [
+        "产品页没有写发布日期。导语写 Si photodiode。页面标题和 og:title 在型号和竖线之间有一个空格。keywords 写 Si photodiodes,Si photodiodes，逗号后面没有空格，同一词写了两次，末尾没有空格。name=\"description\" 和 og:description 是同一句。photodiode. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面有一个空格。range 和冒号之间有一个空格。nm 和后面的连字符之间没有空格，连字符后面也没有空格。mm 和后面的连字符之间没有空格，连字符后面也没有空格。× 是 U+00D7。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：A scintillator can be mounted directly on the chip.。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S12497 is a Si photodiode suitable for non-destructive inspection of baggage and the like and general industrial measurement. As it is a back-illuminated photodiode, photosensitive area does not have wires, and therefore a scintillator can be mounted directly on the photodiode.。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符，后面是一个普通空格。第一条写 Spectral response range : 400 to 1100 nm，range 和冒号之间有一个空格。第二条和第三条写在同一行：Photosensitive area: 9.5 × 9.5 mm - Easy scintillator mounting，mm 后面是一个空格，再是连字符，再是一个空格。产品页没有写应用栏。下载标 345 KB/PDF。aria-label 写 Si photodiode S12497。主图 src 写成 k_s12497_pp_xx.jpg.thumb.252.252.jpg。alt 写 S12497 product photo。没有图注。锚点多一项 Notice。Notice 正文写 The chip of this product is not sealed and is exposed. 下一行写 Parts such as electrodes on the chip are not protected by an enclosure or window and so require especially strict care during handling compared to ordinary products. 再下一行写 Before using this product, always read “Precautions / Unsealed products” described below.。引号是弯引号，“ 是 U+201C，” 是 U+201D。这段后面多一个 </p>。相关产品轮播列出 Si photodiode S12498。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。" +
+          "一级标题写 S12497。",
+        "规格表感光面积 9.5 × 9.5 mm，× 是 U+00D7，两边有空格。封装 Glass epoxy。封装类别 Unsealed。冷却 Non-cooled。反向电压最大 10 V。光谱范围 400 to 1100 nm。峰值 920 nm。光灵敏度典型 0.57 A/W。暗电流最大 200 pA。上升时间典型 15 μs，μ 是 U+03BC。终端电容典型 950 pF。没有截止频率，也没有噪声等效功率。" +
+          s12497Measure +
+          "光谱图是 svg，data-asset 写成 KSPDB0360EA.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kspdb0360ea.svg，时间戳 1635494719048。光谱图没有 alt。外形图 data-asset 写成 KSPDA0212EA.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0212ea.svg，时间戳 1635494587128。" +
+          s12497Docs,
+        `${indexIntro}这一行是第 140 行，newState 是 false。productName 写 Si photodiode。productExp 写 A scintillator can be mounted directly on the chip.photosensitive area: 9.5 x 9.5 mm，chip. 和 photosensitive 之间没有空格，x 是小写字母，不是 ×。产品页二级标题只写到 chip.，没有写感光面积。thumbAlt 写 S12497 product photo。缩略图文件名是 k_s12497_pp_xx.jpg。typeNameSort 写成 S12497。类型的值和显示都写成 --。感光面积 9.5 × 9.5，× 是 U+00D7。光谱范围 400 to 1100。光灵敏度 0.57 A/W。暗电流 200 pA。上升时间 15 μs，μ 是 U+03BC。截止频率是 --。终端电容 950 pF。噪声等效功率是 --。封装的值写成 Glass，显示写成 Glass epoxy。封装类别 Unsealed。冷却 Non-cooled。手册标 345 KB。索引地址 ${index}。下一行是第 141 行，S12498。它用同一份 s12497_s12498_kspd1085e.pdf，是别的前缀。`,
+        s12497SheetLead +
+          "产品页光灵敏度 0.57 A/W，测量条件写 λ=920 nm，对得上典型值，没有写最小 0.52 A/W。手册还写了 λ=540 nm，最小 0.32 A/W、典型 0.36 A/W，产品页没有写。产品页暗电流只写最大 200 pA，对得上，没有写典型 50 pA。产品页测量条件写 VR=10 mV，对得上。产品页上升时间 15 μs，μ 是 U+03BC，对得上典型值。手册单位写成 µs，µ 是 U+00B5。手册上升时间条件还写了 RL=1 kΩ、10 to 90% 和 λ=658 nm。产品页测量条件没有写上升时间。产品页终端电容只写典型 950 pF，没有写最小 750 pF 和最大 1150 pF。手册和产品页的电容条件都是 VR=0 V, f=10 kHz。产品页峰值 920 nm、反向电压 10 V、感光面积 9.5 × 9.5 mm，对得上。产品页光谱范围写成 400 to 1100 nm。手册光谱范围最小 400 nm、最大 1100 nm，典型是横线。产品页封装写 Glass epoxy。手册结构表封装写 PWB with pins。产品页封装类别写 Unsealed。手册窗材料写 None。产品页正文写 The S12497 is 和 it is a back-illuminated photodiode。手册写成 The S12497 and S12498 are 和 they are back-illuminated photodiodes。产品页二级标题只写副题。索引 productExp 把副题和感光面积接上，中间没有空格，并把 × 写成小写 x。产品页可见特性把感光面积和 Easy scintillator mounting 写在同一行。产品页没有写短路电流、工作温度、贮存温度和窗材料。光谱图产品页资源名是 KSPDB0360EA.svg，对得上图号。外形图产品页资源名是 KSPDA0212EA.svg，对得上图号。" +
+          placeS12497,
       ]),
     ],
   },
