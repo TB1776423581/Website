@@ -845,6 +845,21 @@ const s12915Page =
 const s12915SheetLead =
   `手册 ${s12915Sheet}。文件名是 s12915_series_kspd1086e.pdf。目录号 KSPD1086E05。pdf 信息里的 Title 是 Si photodiodes S12915 series。封面写 Si photodiodes，再写 S12915 series。副题是一行：For visible to IR, general-purpose photometry。正文写 These Si photodiodes have high sensitivity in the visible range to near IR. They provide higher sensitivity than the S2387 series and can be used in high-humidity environments.。特性没有连字符：High sensitivity in visible to infrared range、Low dark current、High linearity。应用写 Analytical equipment、Optical measurement equipment, etc.。产品页没有应用栏。结构表窗材料 Epoxy resin，折射率 1.53，封装 ceramic，c 是小写，四只共用。产品页窗材料写成 Plastic potting。有效感光面积单位写成 mm2，2 没有写成上标。反向电压 30 V，符号写成 VR max。工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C，° 是 U+00B0，条件写 * No dew condensation.。星号注下一行行首是 U+0007，再写 When there is a temperature difference。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。光谱范围 340 to 1100 nm，峰值 960 nm，光灵敏度条件 λ=λp，0.64 A/W，四只共用。暗电流温度系数 1.12 times/°C，四只共用。暗电流条件 VR=10 mV。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，单位写成 µs，µ 是 U+00B5。终端电容条件 VR=0 V, f=10 kHz。分流电阻条件 VR=10 mV，单位 GΩ。噪声等效功率条件 VR=0 V, λ=λp，单位写成 W/Hz1/2，1/2 没有写成上标。光谱图号 KSPDB0363EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%。产品页光谱图资源名写成 KSPBD0371EA,0.svg，KSPBD 的 B 和 D 与手册图号对调。温度特性图号 KSPDB0364EA。暗电流图号 KSPDB0365EA，条件写成 (Typ. Ta=25 ˚C)，˚ 是 U+02DA。高温高湿图题写 Changes to spectral sensitivity due high temperature and high humidity，due 后面没有 to，条件写成 (Typ. Ta=85 °C, humidity: 85%, time: 1000 h)，图号 KSPDB0366EB。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。文本层还印出 S1337 和 S2387 的外形图题。相关产品表标题写 Products corresponding to current products，把 S2387-16R、S2387-33R、S2387-66R、S2387-1010R 分别对应到这四只。S2387 已经单独成页。相关信息写 Metal, ceramic, plastic package products，前面没有 Precautions /。产品页写成 Precautions / Metal, Ceramic, Plastic products。手册写 Technical note，产品页写 Selection guide。末页写 Information described in this material is current as of September 2024.，September 后面没有逗号。最后一行写 Cat. No. KSPD1086E05 Sep. 2024 DN，E05 和 Sep 之间有一个空格。末页印销售地址，地址写 Chuo-ku。记为约 2024 年 9 月。`;
 
+const s13337Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s13337-01_kpin1095e.pdf";
+
+const s13337Measure =
+  "规格表没有类型，没有上升时间，也没有窗材料。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度后面，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=10 V，Cutoff frequency: V<sub>R</sub>=10 V, R<sub>L</sub>=50 Ω，Ω 是 U+03A9，λ=830 nm, -3 dB，Terminal capacitance: V<sub>R</sub>=10 V, f=1 MHz，Noise equivalent power: V<sub>R</sub>=10 V, λ=λp，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS13337 =
+  "手册应用写 LD monitor、Optical measurement equipment。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s13337Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。表面贴装产品注意事项 Precautions / Surface mount type products 标 407 KB/PDF，文件名是 kxx-a12029-eng.pdf。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，文件名是 si_pd_kspd0001e.pdf。技术笔记写成 Technical note / Si photodiodes，标 2.8 MB/PDF，文件名是 si_pd_kspd9001e.pdf。";
+
+const s13337SheetLead =
+  `手册 ${s13337Sheet}。文件名是 s13337-01_kpin1095e.pdf。目录号 KPIN1095E01。pdf 信息里的 Title 是 Si PIN photodiode S13337-01。封面写 Si PIN photodiode，再写 S13337-01。副题是一行：Si PIN photodiode for UV to near infrared region。正文写 The S13337-01 is a surface mount type Si PIN photodiode in a ceramic package with glass. This achieves high-speed response in the UV to near infrared region.。特性没有连字符：High-speed response、Surface mount type, compact, chip carrier package、Compatible with lead-free reflow soldering。应用写 LD monitor、Optical measurement equipment。产品页没有应用栏。结构表感光面积写成 ϕ0.8 mm，ϕ 是 U+03D5。产品页和索引写成 φ0.8 mm，φ 是 U+03C6。封装 Ceramic。窗材料 Borosilicate glass。反向电压 20 V，符号写成 VR，没有 max。工作温度 -25 to +85 °C，贮存温度 -40 to +100 °C，° 是 U+00B0，条件写 No dew condensation*1。焊接温度 240 (3 times)*2。星号注写成 *1: W，下一行 hen 前面是 U+0007。注 *2 写 Reflow soldering, JEDEC J-STD-020 MSL 2, see P.4。Note 写成 Note: E，E 后面是 U+0007，再是一个空格，再写 xceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 320 to 1000 nm，最小和最大是横线。峰值 800 nm。光灵敏度条件 λ=λp，最小 500 mA/W、典型 570 mA/W。暗电流条件 VR=10 V，典型 3 pA、最大 500 pA。温度系数符号写成 ICID，典型 1.15 times/°C。截止频率条件分成两行：VR=10 V, RL=50 Ω，Ω 是 U+03A9，下一行写 λ=830 nm, -3 dB，典型 500 MHz。终端电容条件 VR=10 V, f=1 MHz，典型 3 pF。噪声等效功率条件 VR=10 V, λ=λp，典型写成 3.1 × 10-15，× 两边有空格，指数没有写成上标。单位写成 W/Hz1/2，1/2 没有写成上标。光谱图号 KPINB0453EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%。温度特性图号 KPINB0454EA，条件只写 (Typ.)。暗电流图号 KPINB0455EA。文本层把暗电流图条件写成 (Typ. Ta=25 ˚C)，˚ 是 U+02DA。终端电容图号 KPINB0456EA，条件写成 (Typ. Ta=25 °C, f=1 MHz)。频率响应图号 KPINB0457EA，条件写成 (Typ. Ta=25 °C, λ=830 nm, VR=10 V, RL=50 Ω)。指向性图号 KPINB0458EA，条件写成 (Typ. Ta=25 °C, light source: tungsten lamp)。外形图题写 Dimensional outline (unit: mm)，outline 是单数。图号 KPINA0127EA。图上感光面写成 ɸ0.8，ɸ 是 U+0278。图上写 Index mark、4.5、3.0、3.8、(0.25)、(0.25)、Borosilicate glass、Photosensitive surface、1.5 ± 0.15、0.5、1.0、0.82、(6 ×) 0.5、1.25、2.0、1.25、NC、Cathode、Anode、(1.9)、(6 ×) R0.2。± 是 U+00B1，≤ 是 U+2264。公差写 Tolerance unless otherwise noted: ±0.1。芯片位置写成 Chip position accuracy with respect to package center，下一行写 -0.2≤X≤+0.2 和 -0.2≤Y≤+0.2。推荐焊盘图号 KPINC0041EA。回流焊图号 KSPDB0400EB。相关信息的项目符号是 ⸱，⸱ 是 U+2E31。手册写 Surface mount type products，前面没有 Precautions /。产品页写成 Precautions / Surface mount type products。末页写 Information described in this material is current as of March 2023.，March 后面没有逗号。最后一行写 Cat. No. KPIN1095E01 Mar. 2023 DN，E01 和 Mar 之间有一个空格。末页印 Optical Semiconductor Sales，地址写 Chuo-ku。记为约 2023 年 3 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -3736,6 +3751,32 @@ export const siPhotodiodeProducts = [
         `${indexIntro}这一行是第 154 行，newState 是 false。productExp 与二级标题相同。缩略图文件名是 k_s1227-1010br_s1337-1010br_s12915-1010r_pp_xx.jpg。typeNameSort 写成 S12915-1010R。感光面积 10 × 10。光谱范围 340 to 1100。光灵敏度 0.64 A/W。暗电流 50 pA。上升时间 33 μs。截止频率是 --。终端电容 13000 pF。噪声等效功率的值写成 2.8×10<sup>-15</sup>。封装 Ceramic。封装类别 --。冷却 Non-cooled。手册标 520 KB。产品页封装这一行写 15 × 16.5 mm。下一行是第 155 行，S13337-01。它用 s13337-01_kpin1095e.pdf，是别的前缀。`,
         `手册仍是 ${s12915Sheet}，记为约 2024 年 9 月。结构表这一只有效感光面积 100 mm2。短路电流最小 76 µA、典型 95 µA。暗电流最大 50 pA。上升时间 33 µs。终端电容 13000 pF。分流电阻最小 0.05 GΩ、典型 5 GΩ，Ω 是 U+2126。噪声等效功率 2.8 × 10-15。外形图号 KSPDA0112EB。产品页资源名也是 KSPDA0112EB.svg。图上写 Photosensitive area、10 × 10、16.5 ± 0.2、15.0 ± 0.15、2.15 ± 0.1、0.9、0.3、φ0.5 Lead、10.5、0.5、15.1 ± 0.3、12.5 ± 0.2、13.7 ± 0.3、Anode terminal mark。产品页描述把 S2387series 写成一个词。` +
           placeS12915,
+      ]),
+    ],
+  },
+
+  {
+    id: "s13337-01",
+    date: "2023-03",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S13337-01：滨松紫外到近红外高速 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s13337-01_kpin1095e.pdf。末页写 Information described in this material is current as of March 2023。最后一行写 Cat. No. KPIN1095E01 Mar. 2023 DN，记为约 2023 年 3 月。索引 newState 是 false，是第 155 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S13337-01", "2023-03", part("S13337-01"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 写成 Si PIN photodiode S13337-01，型号和竖线之间有一个空格。keywords 写 Si photodiodes。name=\"description\" 和 og:description 是同一句。region. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Si PIN photodiode for UV to near infrared region。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S13337-01 is a surface mount type Si PIN photodiode in a ceramic package with glass. This achieves high-speed response in the UV to near infrared region.。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符，后面是一个普通空格。三条写 High-speed response、Surface mount type, compact, chip carrier package、Compatible with lead-free reflow soldering。产品页没有写应用栏。下载标 481 KB/PDF。aria-label 写 Si PIN photodiode S13337-01。主图 src 写成 k_s13337-01_pp_xx.jpg.thumb.252.252.jpg。alt 写 S13337-01 product photo。没有图注。锚点是 Specifications、Spectral response、Dimensional outline (unit: mm) 和 Related documents，没有 Notice。产品页没有相关产品。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。" +
+          "一级标题写 S13337-01。",
+        "规格表感光面积 φ0.8 mm，φ 是 U+03C6。封装 Ceramic。封装类别 Surface mount type。冷却 Non-cooled。反向电压最大 20 V。光谱范围 320 to 1000 nm。峰值 800 nm。光灵敏度典型 0.57 A/W。暗电流最大 500 pA。没有上升时间。截止频率典型 500 MHz。终端电容典型 3 pF。噪声等效功率典型 3.1×10<sup>-15</sup> W/Hz<sup>1/2</sup>，× 两边没有空格。" +
+          s13337Measure +
+          "光谱图是 svg，data-asset 写成 kpinb0453ea.svg，全部小写。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成 kpinb0453ea.svg，时间戳 1635494748435。光谱图没有 alt。外形图 data-asset 写成 kpina0127ea.svg，全部小写。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成 kpina0127ea.svg，时间戳 1635494696086。外形图没有 alt。" +
+          s13337Docs,
+        `${indexIntro}这一行是第 155 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Si PIN photodiode for UV to near infrared region。产品页二级标题也是这一句。thumbAlt 写 S13337-01 product photo。缩略图文件名是 k_s13337-01_pp_xx.jpg。typeNameSort 写成 S13337-0001。类型的值和显示都写成 --。感光面积的值写成 φ0.8，φ 是 U+03C6，显示写成 φ0.8 mm。光谱范围 320 to 1000。光灵敏度 0.57 A/W。暗电流 500 pA。上升时间是 --。截止频率 500 MHz。终端电容 3 pF。噪声等效功率的值写成 3.1×10<sup>-15</sup>，× 是 U+00D7，显示补上 W/Hz<sup>1/2</sup>。封装 Ceramic。封装类别的值写成 Surface mount，显示写成 Surface mount type。冷却 Non-cooled。手册标 481 KB。索引地址 ${index}。下一行是第 156 行，S13773。它用 s13773_s15193_kpin1088e.pdf，是别的前缀。`,
+        s13337SheetLead +
+          "产品页光灵敏度 0.57 A/W，对得上典型 570 mA/W，没有写最小 500 mA/W。产品页暗电流只写最大 500 pA，没有写典型 3 pA。产品页截止频率 500 MHz，对得上。手册截止频率条件还写了 RL=50 Ω、λ=830 nm 和 -3 dB。产品页终端电容 3 pF，条件 VR=10 V, f=1 MHz，对得上。产品页噪声等效功率写成 3.1×10<sup>-15</sup>。手册写成 3.1 × 10-15。产品页峰值 800 nm、反向电压 20 V、感光面积 φ0.8 mm，对得上。产品页光谱范围写成 320 to 1000 nm。手册光谱范围典型 320 to 1000 nm，最小和最大是横线。产品页封装写 Ceramic，封装类别写 Surface mount type。手册封装写 Ceramic，窗材料写 Borosilicate glass。产品页没有写窗材料、工作温度、贮存温度和焊接温度。光谱图产品页资源名是 kpinb0453ea.svg，对得上图号 KPINB0453EA，字母改成小写。外形图产品页资源名是 kpina0127ea.svg，对得上图号 KPINA0127EA。" +
+          placeS13337,
       ]),
     ],
   },
