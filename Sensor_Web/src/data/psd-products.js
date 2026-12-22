@@ -361,25 +361,6 @@ export const psdProducts = [
     ],
   },
   {
-    id: "s13773",
-    date: "2019-11",
-    companyId: "hamamatsu",
-    category: "product",
-    title: "S13773：滨松 LiDAR 用 Si PIN 光电二极管",
-    summary:
-      "产品页没有写发布日期。手册目录号 KPIN1088E05，页脚写 Nov. 2019 DN，并写 current as of November 2019，记为约 2019 年 11 月。索引 newState 是 false。手册电特性表只在 S15193 列标 NEW。",
-    applications: ["auto"],
-    technologies: [],
-    models: [
-      page("S13773", "2019-11", pin("S13773"), [
-        "产品页没有写发布日期。页面标题写 Si PIN photodiode S13773。二级标题写 Surface mount type, high-speed Si photodiode。meta description 同时写 The S13773 features high-speed response 和 the S15193 features improved near infrared sensitivity，并写 suitable for distance measurement laser monitoring。特性写 High-speed response: 500 MHz、Surface mount type、High reliability (wide temperature range)。",
-        "规格表感光面积 φ0.8 mm，元件数 1，封装 Glass epoxy，冷却 Non-cooled，反向电压最大 20 V。光谱范围 380 to 1000 nm。峰值 800 nm，光灵敏度典型 0.54 A/W，暗电流最大 500 pA，截止频率典型 500 MHz，终端电容典型 3 pF。测量条件把终端电容写成 λ=830 nm VR=10 V, f=10 MHz，截止频率写成 VR=10 V, RL=50 Ω,-3 dB，逗号后没有空格。产品页没有列出上升时间，也没有列出噪声等效功率。",
-        `索引 ${pinIndex} 的标题写 Si photodiodes for LiDAR。说明写 Standard products are automotive-grade, meeting the reliability requirements for high temperature environments。这一行 newState 是 false。productName 写 Si PIN photodiode。上升时间印成 --。封装类别 Surface mount type。手册标 1.1 MB。`,
-        `手册 ${pinSheet}。目录号 KPIN1088E05，页脚写 Nov. 2019 DN，并写 current as of November 2019，记为约 2019 年 11 月。感光面积写成 ɸ0.8 mm，窗口 Silicone resin。结构表没有冷却行。绝对最大额定值的焊接条件写 JEDEC J-STD-033C MSL 2a，注 *2 写 JEDEC J-STD-020 MSL 2a。截止频率条件是 λ=830 nm, VR=10 V, RL=50 Ω, -3 dB，典型 500 MHz。终端电容条件是 VR=10 V, f=10 kHz，典型 3 pF、最大 4 pF。暗电流典型 10 pA、最大 500 pA。噪声等效功率典型 1.1 × 10-14 W/Hz1/2。工作温度和贮存温度都是 -40 to +100 °C。应用写 Distance measurement laser monitor 和 Light monitor (from visible to near infrared region)。`,
-      ]),
-    ],
-  },
-  {
     id: "s15193",
     date: "2019-11",
     companyId: "hamamatsu",
