@@ -929,6 +929,21 @@ const s13993Docs =
 const s13993SheetLead =
   `手册 ${s13993Sheet}。文件名是 s13993_kpin1092e.pdf。目录号 KPIN1092E03。pdf 信息里的 Title 是 Si PIN photodiode S13993。封面写 Si PIN photodiode，再写 S13993。副题分成两行：Large-area Si PIN photodiode for direct，下一行写 radiation detection。正文写 The S13993 is an unsealed type large-area Si PIN photodiode for direct radiation detection. Since the photosensitive area is coated with Al, there is no sensitivity in the ultraviolet to near infrared region.。特性没有连字符：High quantum efficiency、High energy resolution、Low capacitance。应用写 Direct X-ray detection、Radiation detection，下一行写 (gamma-rays, beta-rays, charged particles, etc.)。Radiation 的 R 被拆开，文本层先印出 adiation，R 在下一处。产品页没有应用栏。结构表感光面积 10 × 10 mm，× 是 U+00D7。耗尽层厚度 0.3 mm。封装 Ceramic。窗材料 None。产品页和索引感光面积也写成 10 × 10 mm。反向电压 100 V，符号写成 VR，没有写 max。绝对最大额定值表头写 Absolute maximum ratings (Ta=25 °C)，° 是 U+00B0。工作温度 -20 to +60 °C，贮存温度 -20 to +80 °C，条件写 No dew condensation*1。注 *1 写成 *1:，冒号后面是 U+0007，再写 When。注里把 reliability 写成 relaiability。Note 写成 Note: E，E 后面换行，下一行行首是 U+0007，再写 xceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。X 射线能量最大 50 keV，最小和典型是横线。暗电流条件 VR=70 V，典型 2 nA、最大 6 nA。温度系数符号写成 TCID，条件 VR=70 V，典型 1.12 times/°C。文本层把 TCID 抽成 ICID。截止频率符号写成 fc，条件分成两行：VR=70 V, RL=50 Ω，Ω 是 U+03A9，下一行写 λ=780 nm, -3 dB，λ 是 U+03BB，典型 40 MHz。注 *2 写 Without Al coating on photosensitive area。终端电容条件 VR=70 V, f=10 kHz，典型 40 pF、最大 60 pF。没有噪声等效功率。产品页图题写 Photosensitivity vs. X-ray energy (theoretical value)。手册图号 KPINB0437EA，条件 (Ta=25 °C)，没有写 Typ.。暗电流图号 KPINB0438EA，条件 (Typ. Ta=25 °C)。终端电容图号 KPINB0439EA，条件写成 (Typ. Ta=25 °C, f=10 kHz)。外形图题写 Dimensional outline (unit: mm)，outline 是单数。图号 KPINA0125EB。图上写 14.5 +0/-0.5、1.4、0.05 (without Al coating)、12.7 +0/-0.5、Photosensitive area、(with Al coating)、10 × 10、Photosensitive surface、White ceramic、(2×) ɸ0.8、(2×) ɸ0.45、Fe‧Ni‧Co alloy、0.3 max.、0.7、1.78、(10)、5.0、1.25。ɸ 是 U+0278。‧ 是 U+2027。注写 Note: Al thickness on photosensitive surface，下一行写 approx. 1 μm，μ 是 U+03BC。相关信息的项目符号是 ‧，‧ 是 U+2027。手册写 Precautions / Metal, ceramic, plastic package products。产品页写成 Precautions / Metal, Ceramic, Plastic products。手册写 Precautions / Unsealed products。手册相关信息地址写成 www.hamamatsu.com/sp/ssd/doc_en.html。手册写 Catalogs，下一行写 Selection guide / Si photodiodes 和 Technical note / X-ray detectors。末页写 Information described in this material is current as of December 2024.，December 后面没有逗号。最后一行写 Cat. No. KPIN1092E03 Dec. 2024 DN，E03 和 Dec 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2024 年 12 月。`;
 
+const s14016Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s14016-01dt_kpin1089e.pdf";
+
+const s14016Measure =
+  "规格表没有类型，没有上升时间，没有噪声等效功率，也没有窗材料。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度后面，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=5 V，Cutoff frequency: V<sub>R</sub>=5 V, RL=50 Ω,-3 dB，Ω 是 U+03A9，Ω 后面是逗号，逗号后面没有空格，Terminal capacitance: V<sub>R</sub>=5 V, f=1 MHz，unless otherwise noted。1 和 M 之间有空格。";
+
+const placeS14016 =
+  "手册应用写 Optical switches。这一句对不上本站的应用标签，所以不放在应用下面。没有写 TOF，也没有写飞行时间。光谱响应是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s14016Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。表面贴装产品注意事项 Precautions / Surface mount type products 标 407 KB/PDF，文件名是 kxx-a12029-eng.pdf。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，文件名是 si_pd_kspd0001e.pdf。技术笔记写成 Technical note / Si photodiodes，标 2.8 MB/PDF，文件名是 si_pd_kspd9001e.pdf。";
+
+const s14016SheetLead =
+  `手册 ${s14016Sheet}。文件名是 s14016-01dt_kpin1089e.pdf。目录号 KPIN1089E02。pdf 信息里的 Title 是 Si PIN photodiode S14016-01DT。封面写 Si PIN photodiode，再写 S14016-01DT。副题是一行：Compact photosensor in a plastic package。正文写 The S14016-01DT is a Si PIN photodiode for visible to near infrared range. It is provided in a compact surface mount type plastic package.。特性没有连字符：Surface mount type, compact、Package size: 4 × 3 mm、Photosensitive area: 1.8 × 2.1 mm、High sensitivity: 0.7 A/W (λ=960 nm)。应用写 Optical switches。产品页没有应用栏。结构表感光面积写成 2.1 × 1.8 mm，× 是 U+00D7。产品页、索引和手册特性写成 1.8 × 2.1 mm。封装 Epoxy。产品页和索引显示写成 Glass epoxy。索引封装的值写成 Glass。反向电压 10 V，符号写成 VR max，条件 Ta=25 °C，° 是 U+00B0。工作温度 -40 to +85 °C，贮存温度 -40 to +100 °C，条件写 No dew condensation*1。焊接温度符号写成 Tsol，值写成 240 (twice)，单位 °C。注 *1 写成 *1: W，下一行 hen 前面是 U+0007。注 *2 写 Reflow soldering, JEDEC J-STD-020 MSL 4, see P.5。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 320 to 1100 nm，最小和最大是横线。峰值 960 nm。光灵敏度条件 λ=λp，最小 0.6 A/W、典型 0.7 A/W。暗电流条件 VR=5 V，典型 0.1 nA、最大 10 nA。温度系数符号写成 TCID，条件 VR=5 V，典型 1.15 times/°C。截止频率符号写成 fc，条件分成两行：VR=5 V, RL=50 Ω，Ω 是 U+2126，下一行写 -3 dB，最小 5 MHz、典型 10 MHz。终端电容条件 VR=5 V, f=1 MHz，典型 12 pF、最大 24 pF。没有噪声等效功率。光谱图号 KPINB0414EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%。暗电流图号 KPINB0415EA，条件 (Typ. Ta=25 °C)。终端电容图号 KPINB0416EA，条件 (Typ. Ta=25 °C)。暗电流温度图号 KPINB0384EB，条件写成 (Typ. Ta=25 °C, VR=5 V)。短路电流图号 KPINB0419EA，条件写成 (Typ. Ta=25 °C, 2856 K, VR=0 V)。外形图题写 Dimensional outline (unit: mm)，outline 是单数。图号 KPINA0120EA。图上感光面写成 2.1 × 1.8。图上写 (4 ×) 0.45、(4 ×) 0.35、3.2 ± 0.2、(including burr)、Photosensitive area、Photosensitive surface、4.2 ± 0.2、0.335、2.54、4.0*、1.0 ± 0.4、3.0*、5.0 ± 0.3、0.45 ± 0.3、2.8、2.4、0.15、0.1、ϕ1.8 depth 0.15 max.、2.9、Cathode (common)、Anode。ϕ 是 U+03D5，± 是 U+00B1。公差写 Tolerance unless otherwise noted: ±0.1, 2°。并写 Shaded area indicates burr.。芯片位置写成 Chip position accuracy with respect to package dimensions marked *，下一行写 X, Y≤±0.2, θ≤±2°，≤ 是 U+2264，θ 是 U+03B8。推荐焊盘图号 KPINC0029EA，图上写 1.2、0.7、4.6、2.54。包装图号 KPINC0030EA。包装写 2000 pcs/reel。回流焊图号 KPINB0417EA。末页没有 Related information。末页写 The content of this document is current as of March 2020.，March 后面没有逗号。最后一行写 Cat. No. KPIN1089E02 Mar. 2020 DN，E02 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2020 年 3 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -4002,6 +4017,32 @@ export const siPhotodiodeProducts = [
         s13993SheetLead +
           "产品页暗电流只写最大 6000 pA，对得上手册最大 6 nA，没有写典型 2 nA。产品页测量条件把暗电流写成 VR=70 mV。手册写成 VR=70 V。产品页截止频率 40 MHz，对得上典型值。手册截止频率条件还写了 VR=70 V、RL=50 Ω、λ=780 nm 和 -3 dB，并注 Without Al coating on photosensitive area。产品页测量条件没有写截止频率。产品页终端电容只写典型 40 pF，没有写最大 60 pF，条件 VR=70 V, f=10 kHz，对得上。产品页反向电压 100 V、感光面积 10 × 10 mm，对得上。产品页没有写光谱范围和光灵敏度。手册也没有光谱范围和光灵敏度表值。正文写感光面涂 Al，紫外到近红外没有灵敏度。产品页封装写 Ceramic，封装类别写 Unsealed。手册封装写 Ceramic，窗材料写 None。产品页没有写耗尽层厚度、窗材料、工作温度和贮存温度。手册耗尽层厚度 0.3 mm。产品页特性写 Depletion layer: 0.3 mm。灵敏度图产品页资源名是 kpinb0437ea.svg，手册图号是 KPINB0437EA，资源名全部小写。外形图产品页资源名是 KPINA0125.svg，手册图号是 KPINA0125EB，资源名没有印 EB。" +
           placeS13993,
+      ]),
+    ],
+  },
+
+  {
+    id: "s14016-01dt",
+    date: "2020-03",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S14016-01DT：滨松紧凑塑料封装 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s14016-01dt_kpin1089e.pdf。末页写 The content of this document is current as of March 2020。最后一行写 Cat. No. KPIN1089E02 Mar. 2020 DN，记为约 2020 年 3 月。索引 newState 是 false，是第 162 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S14016-01DT", "2020-03", part("S14016-01DT"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 写成 Si PIN photodiode S14016-01DT，型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。原文把 type 和 plastic 写成 typeplastic，中间没有空格。package. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。各条特性之间也是连字符，连字符前后都没有空格。× 是 U+00D7。λ 是 U+03BB。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Compact photosensor in a plastic package。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S14016-01DT is a Si PIN photodiode for visible to near infrared range. It is provided in a compact surface mount type plastic package.。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符，后面是一个普通空格。四条写 Surface mount type, compact、Package size: 4 × 3 mm、Photosensitive area: 1.8 × 2.1 mm、High sensitivity: 0.7 A/W (λ=960 nm)。产品页没有写应用栏。下载标 400 KB/PDF。aria-label 写 Si PIN photodiode S14016-01DT。主图 src 写成 k_s14016-01dt_pp_xx.jpg.thumb.252.252.jpg。alt 写 S14016-01DT product photo。没有图注。锚点是 Specifications、Spectral response、Dimensional outline (unit: mm) 和 Related documents，没有 Notice。产品页没有相关产品。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。" +
+          "一级标题写 S14016-01DT。",
+        "规格表感光面积 1.8 × 2.1 mm，× 是 U+00D7，两边有空格。封装 Glass epoxy。封装类别 Surface mount type。冷却 Non-cooled。反向电压最大 10 V。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.7 A/W。暗电流最大 10000 pA。截止频率典型 10 MHz。终端电容典型 12 pF。没有上升时间，也没有噪声等效功率。" +
+          s14016Measure +
+          "光谱图是 svg，data-asset 写成 KPINB0414EA.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kpinb0414ea.svg，时间戳 1635494711434。光谱图没有 alt。外形图 data-asset 写成 KPICA0120EA.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpica0120ea.svg，时间戳 1635494552608。外形图没有 alt。" +
+          s14016Docs,
+        `${indexIntro}这一行是第 162 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Compact photosensor in a plastic package, package area: 4 x 3 mm，乘号是普通字母 x。产品页二级标题只写到 plastic package。thumbAlt 写 S14016-01DT product photo。缩略图文件名是 k_s14016-01dt_pp_xx.jpg。typeNameSort 写成 S14016-0001DT。类型的值和显示都写成 --。感光面积 1.8 × 2.1，× 是 U+00D7。光谱范围 320 to 1100。光灵敏度 0.7 A/W。暗电流 10000 pA。上升时间是 --。截止频率 10 MHz。终端电容 12 pF。噪声等效功率的值和显示都是 --。封装的值写成 Glass，显示写成 Glass epoxy。封装类别的值写成 Surface mount，显示写成 Surface mount type。冷却 Non-cooled。手册标 400 KB。索引地址 ${index}。联系地址末尾没有 .html。下一行是第 163 行，S14536-320。它用 s14536_series_etc_kpin1090e.pdf，是别的前缀。`,
+        s14016SheetLead +
+          "产品页光灵敏度 0.7 A/W，对得上典型值，没有写最小 0.6 A/W。产品页暗电流只写最大 10000 pA，对得上手册最大 10 nA，没有写典型 0.1 nA。产品页截止频率 10 MHz，对得上典型值，没有写最小 5 MHz。手册截止频率条件还写了 VR=5 V、RL=50 Ω 和 -3 dB。产品页测量条件的截止频率写成 RL=50 Ω,-3 dB，逗号后面没有空格。产品页终端电容只写典型 12 pF，没有写最大 24 pF，条件 VR=5 V, f=1 MHz，对得上。产品页峰值 960 nm、反向电压 10 V，对得上。产品页光谱范围写成 320 to 1100 nm。手册光谱范围典型 320 to 1100 nm，最小和最大是横线。产品页感光面积写成 1.8 × 2.1 mm。手册结构表写成 2.1 × 1.8 mm。手册特性写成 1.8 × 2.1 mm。产品页封装写 Glass epoxy，封装类别写 Surface mount type。手册封装写 Epoxy。产品页没有写窗材料、工作温度、贮存温度和焊接温度。光谱图产品页资源名是 KPINB0414EA.svg，对得上图号 KPINB0414EA。外形图产品页资源名是 KPICA0120EA.svg，手册图号是 KPINA0120EA，资源名把 N 写成了 C。" +
+          placeS14016,
       ]),
     ],
   },
