@@ -944,6 +944,27 @@ const s14016Docs =
 const s14016SheetLead =
   `手册 ${s14016Sheet}。文件名是 s14016-01dt_kpin1089e.pdf。目录号 KPIN1089E02。pdf 信息里的 Title 是 Si PIN photodiode S14016-01DT。封面写 Si PIN photodiode，再写 S14016-01DT。副题是一行：Compact photosensor in a plastic package。正文写 The S14016-01DT is a Si PIN photodiode for visible to near infrared range. It is provided in a compact surface mount type plastic package.。特性没有连字符：Surface mount type, compact、Package size: 4 × 3 mm、Photosensitive area: 1.8 × 2.1 mm、High sensitivity: 0.7 A/W (λ=960 nm)。应用写 Optical switches。产品页没有应用栏。结构表感光面积写成 2.1 × 1.8 mm，× 是 U+00D7。产品页、索引和手册特性写成 1.8 × 2.1 mm。封装 Epoxy。产品页和索引显示写成 Glass epoxy。索引封装的值写成 Glass。反向电压 10 V，符号写成 VR max，条件 Ta=25 °C，° 是 U+00B0。工作温度 -40 to +85 °C，贮存温度 -40 to +100 °C，条件写 No dew condensation*1。焊接温度符号写成 Tsol，值写成 240 (twice)，单位 °C。注 *1 写成 *1: W，下一行 hen 前面是 U+0007。注 *2 写 Reflow soldering, JEDEC J-STD-020 MSL 4, see P.5。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 320 to 1100 nm，最小和最大是横线。峰值 960 nm。光灵敏度条件 λ=λp，最小 0.6 A/W、典型 0.7 A/W。暗电流条件 VR=5 V，典型 0.1 nA、最大 10 nA。温度系数符号写成 TCID，条件 VR=5 V，典型 1.15 times/°C。截止频率符号写成 fc，条件分成两行：VR=5 V, RL=50 Ω，Ω 是 U+2126，下一行写 -3 dB，最小 5 MHz、典型 10 MHz。终端电容条件 VR=5 V, f=1 MHz，典型 12 pF、最大 24 pF。没有噪声等效功率。光谱图号 KPINB0414EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%。暗电流图号 KPINB0415EA，条件 (Typ. Ta=25 °C)。终端电容图号 KPINB0416EA，条件 (Typ. Ta=25 °C)。暗电流温度图号 KPINB0384EB，条件写成 (Typ. Ta=25 °C, VR=5 V)。短路电流图号 KPINB0419EA，条件写成 (Typ. Ta=25 °C, 2856 K, VR=0 V)。外形图题写 Dimensional outline (unit: mm)，outline 是单数。图号 KPINA0120EA。图上感光面写成 2.1 × 1.8。图上写 (4 ×) 0.45、(4 ×) 0.35、3.2 ± 0.2、(including burr)、Photosensitive area、Photosensitive surface、4.2 ± 0.2、0.335、2.54、4.0*、1.0 ± 0.4、3.0*、5.0 ± 0.3、0.45 ± 0.3、2.8、2.4、0.15、0.1、ϕ1.8 depth 0.15 max.、2.9、Cathode (common)、Anode。ϕ 是 U+03D5，± 是 U+00B1。公差写 Tolerance unless otherwise noted: ±0.1, 2°。并写 Shaded area indicates burr.。芯片位置写成 Chip position accuracy with respect to package dimensions marked *，下一行写 X, Y≤±0.2, θ≤±2°，≤ 是 U+2264，θ 是 U+03B8。推荐焊盘图号 KPINC0029EA，图上写 1.2、0.7、4.6、2.54。包装图号 KPINC0030EA。包装写 2000 pcs/reel。回流焊图号 KPINB0417EA。末页没有 Related information。末页写 The content of this document is current as of March 2020.，March 后面没有逗号。最后一行写 Cat. No. KPIN1089E02 Mar. 2020 DN，E02 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2020 年 3 月。`;
 
+const s14536Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s14536_series_etc_kpin1090e.pdf";
+
+const s14536Page =
+  "产品页没有写发布日期。导语写 Si PIN photodiode。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句。X-rays. 和 Features 接上，中间没有空格。Features 和连字符之间没有空格，连字符后面也没有空格。各条特性之间也是连字符，连字符前后都没有空格。Δ 是 U+0394。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Si detectors for high-energy particles。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S14536 series are large-area photodiodes specifically designed for the direct detection of high-energy charged particles and X-rays. These detectors are mounted on a PC board with an opening for the purpose of ΔE/E detection of charged particles and X-rays.。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符，后面是一个普通空格。三条写 Large area、Low dark current、High voltage tolerance。产品页没有写应用栏。下载标 284 KB/PDF。主图 src 写成 k_s14536_pp_xx.jpg.thumb.252.252.jpg。alt 写 S14536 product photo。没有图注。锚点是 Notice、Specifications、Dimensional outline (unit: mm) 和 Related documents。Notice 正文写 The chip of this product is not sealed and is exposed. 下一行写 Parts such as electrodes on the chip are not protected by an enclosure or window and so require especially strict care during handling compared to ordinary products. 再下一行写 Before using this product, always read “Precautions / Unsealed products” described below.。引号是弯引号，“ 是 U+201C，” 是 U+201D。这段后面多一个 </p>。产品页没有相关产品。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。";
+
+const s14536Spec =
+  "规格表没有测量条件，没有封装，没有封装类别，没有冷却，没有反向电压，没有光谱范围，没有光灵敏度，没有上升时间，也没有噪声等效功率。感光面积这一行写成 Active area，48.1 × 48.1 mm，× 是 U+00D7，两边有空格。芯片厚度写成 Chip thickness。死层厚度写成 Dead layer thickness (Front side) 1.5 μm，Dead layer thickness (Rear side) 20 μm，μ 是 U+03BC。全耗尽电压写成 Full depletion voltage max.。暗电流写成 Dark current max.，单位 nA。截止频率表头写成 Cuttoff frequency，Cutoff 多了一个 t。终端电容写成 Terminal capacitance。";
+
+const s14536Outline =
+  "产品页没有光谱图，也没有暗电流图和频率特性图。外形图是 svg，data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KPINA0121.svg，没有 EB。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0121.svg，时间戳 1787203489353。外形图没有 alt。两只产品页共用这一张外形图。";
+
+const s14536Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。未密封产品注意事项 Precautions / Unsealed products 标 373 KB/PDF，文件名是 kxx-a12014-eng.pdf。选型指南 Selection guide / Si photodiodes 标 6.1 MB/PDF，文件名是 si_pd_kspd0001e.pdf。技术笔记写成 Technical note / Si detectors for high energy particles，标 611 KB/PDF，文件名是 high_energy_kspd9002e.pdf。技术笔记标题里的 high energy 没有连字符。";
+
+const placeS14536 =
+  "手册应用写 Heavy ions energy detection、X-ray detection、ΔE/E detection。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF，也没有写飞行时间。手册没有光谱响应图。产品页也没有光谱响应图。频率特性是一条相对输出曲线，不是按波段成像，所以不放在技术下面。";
+
+const s14536SheetLead =
+  `手册 ${s14536Sheet}。文件名是 s14536_series_etc_kpin1090e.pdf。目录号 KPIN1090E03。pdf 信息里的 Title 是 Si PIN photodiodes S14536/S14537 series。封面写 Si PIN photodiodes，再写 S14536/S14537 series。副题是一行：Si detectors for high-energy particles。正文写 The S14536/S14537 series are large-area photodiodes specifically designed for the direct detection of high-energy charged particles and X-rays. These detectors are mounted on a PC board with an opening for the purpose of ΔE/E detection of charged particles and X-rays.。Δ 是 U+0394。特性没有连字符：Large area、Low dark current、High voltage tolerance。应用写 Heavy ions energy detection、X-ray detection、ΔE/E detection。产品页没有应用栏。结构表头写 Structure / Absolute maximum ratings。这一前缀两只有效面积都是 48.1 × 48.1 mm，× 是 U+00D7。表面取向写成 Surface orientation，值是 (100)，两只和 S14537 共用这一格。死层厚度正面 1.5 μm、背面 20 μm，μ 是 U+03BC，注 *1 写 Estimated value。功耗 Pd 100 mW，五只共用。工作温度 0 to +60 °C，贮存温度 0 to +80 °C，° 是 U+00B0，条件写 No dew condensation*2。注 *2 写成 *2: N，下一行 o dew 前面是 U+0007。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。温度系数符号写成 TCID，条件 *3，表里只写 1.12，没有写单位，五只共用这一格。注 *3 写 VR=VD。没有光谱范围，没有光灵敏度，没有上升时间，也没有噪声等效功率。手册没有光谱响应图。暗电流图号 KPINB0420EB，条件 (Typ. Ta=25 °C)。终端电容图号 KPINB0421EB，条件 (Typ. Ta=25 °C)。频率特性图号 KPINB0422EB，条件写成 (Typ. Ta=25 °C, λ=830 nm, VR=VD, RL=50 Ω)，λ 是 U+03BB，Ω 是 U+03A9。频率图上有一条曲线标成 S15437-150*4。注 *4 写 λ=405 nm。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。这一前缀图号 KPINA0121EB。图上写 Cathode、Anode、56、11、4、61、2、0.5 max.、3 max.、A、1.6、(4 ×) 2.75、(4 ×) 2.55、(4 ×) Hole ɸ2.3、(8 ×) Hole ɸ0.8、Active area、48.1 × 48.1、Si chip、Hole □45、PWB、Wire protection resin。ɸ 是 U+0278。□ 是 U+25A1。文本层把 □ 抽成 U+001F。公差写 Tolerance unless otherwise noted: ±0.2，± 是 U+00B1。推荐焊接写 Iron tip temperature: 350 ± 10 °C、Soldering time: 5 ± 1 s、Soldering iron output: 70 W、Number of times: 1。焊接注写成 Note:，冒号后面是 U+0007，再写 When。手册写 For other precautions, see “3. Soldering” in “Unsealed product/Precautions”。相关信息的项目符号是 ∙，∙ 是 U+2219。手册写 Precautions，下一行写 Disclaimer 和 Unsealed products。手册相关信息地址写成 www.hamamatsu.com/sp/ssd/doc_en.html。末页写 Information described in this material is current as of August 2026.，August 后面没有逗号。最后一行写 Cat. No. KPIN1090E03 Aug. 2026 DN，E03 和 Aug 之间有一个空格。末页印 HAMAMATSU PHOTONICS K.K.，没有写 Solid State Division，也没有写地址。S14537-150、S14537-320 和 S14537-500 是第 165 行到第 167 行，前缀不同，不放进这一页。记为约 2026 年 8 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -4043,6 +4064,44 @@ export const siPhotodiodeProducts = [
         s14016SheetLead +
           "产品页光灵敏度 0.7 A/W，对得上典型值，没有写最小 0.6 A/W。产品页暗电流只写最大 10000 pA，对得上手册最大 10 nA，没有写典型 0.1 nA。产品页截止频率 10 MHz，对得上典型值，没有写最小 5 MHz。手册截止频率条件还写了 VR=5 V、RL=50 Ω 和 -3 dB。产品页测量条件的截止频率写成 RL=50 Ω,-3 dB，逗号后面没有空格。产品页终端电容只写典型 12 pF，没有写最大 24 pF，条件 VR=5 V, f=1 MHz，对得上。产品页峰值 960 nm、反向电压 10 V，对得上。产品页光谱范围写成 320 to 1100 nm。手册光谱范围典型 320 to 1100 nm，最小和最大是横线。产品页感光面积写成 1.8 × 2.1 mm。手册结构表写成 2.1 × 1.8 mm。手册特性写成 1.8 × 2.1 mm。产品页封装写 Glass epoxy，封装类别写 Surface mount type。手册封装写 Epoxy。产品页没有写窗材料、工作温度、贮存温度和焊接温度。光谱图产品页资源名是 KPINB0414EA.svg，对得上图号 KPINB0414EA。外形图产品页资源名是 KPICA0120EA.svg，手册图号是 KPINA0120EA，资源名把 N 写成了 C。" +
           placeS14016,
+      ]),
+    ],
+  },
+
+  {
+    id: "s14536",
+    date: "2026-08",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S14536：滨松高能粒子探测 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s14536_series_etc_kpin1090e.pdf。末页写 Information described in this material is current as of August 2026。最后一行写 Cat. No. KPIN1090E03 Aug. 2026 DN，记为约 2026 年 8 月。索引 newState 都是 false，是第 163 行和第 164 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S14536-320", "2026-08", part("S14536-320"), [
+        s14536Page +
+          "页面标题和 og:title 写成 Si PIN photodiode S14536-320，型号和竖线之间有一个空格。aria-label 写 Si PIN photodiode S14536-320。一级标题写 S14536-320。",
+        s14536Spec +
+          "芯片厚度 320 ± 15 μm，± 是 U+00B1。全耗尽电压最大 100 V。暗电流最大 100 nA。截止频率 3 MHz。终端电容 860 pF。" +
+          s14536Outline +
+          s14536Docs,
+        `${indexIntro}这一行是第 163 行，newState 是 false。productName 写 Si PIN photodiode。productExp 与二级标题相同，写 Si detectors for high-energy particles。thumbAlt 写 S14536 product photo。缩略图文件名是 k_s14536_pp_xx.jpg。typeNameSort 写成 S14536-0320。类型的值写成 For high-energy，显示写成 For high-energy particles。method 里的类型值写成 For high-energy particles。感光面积 48.1 × 48.1，× 是 U+00D7。光谱范围的值和显示都是 --。光灵敏度的值和显示都是 --。暗电流 100000 pA。上升时间是 --。截止频率 3 MHz。终端电容的值和显示都是 --。噪声等效功率的值和显示都是 --。封装的值写成 Glass，显示写成 Glass epoxy。封装类别 Unsealed。冷却 Non-cooled。手册标 284 KB。索引地址 ${index}。联系地址末尾没有 .html。另一只 S14536-500 放在同一页。产品页规格表没有封装，也没有封装类别和冷却。产品页暗电流写成 100 nA。产品页终端电容写成 860 pF。`,
+        s14536SheetLead +
+          "结构表这一只芯片厚度 320 ± 15 μm。反向电压 120 V，符号写成 VR。全耗尽电压典型 60 V、最大 100 V。暗电流条件 VR=VD，典型 10 nA、最大 100 nA。截止频率 3 MHz。终端电容条件 f=10 kHz，860 pF。外形图表里这一只 A 是 1.9。产品页芯片厚度 320 ± 15 μm，对得上。产品页全耗尽电压只写最大 100 V，没有写典型 60 V。产品页暗电流只写最大 100 nA，没有写典型 10 nA。产品页截止频率 3 MHz，对得上。产品页终端电容 860 pF，对得上。产品页没有写反向电压、功耗、工作温度、贮存温度、表面取向和温度系数。索引暗电流写成 100000 pA，对得上最大 100 nA。索引终端电容写成 --。产品页规格表也没有写封装。索引封装的值写成 Glass，显示写成 Glass epoxy。手册正文写 mounted on a PC board。外形图产品页资源名是 KPINA0121.svg，手册图号是 KPINA0121EB，资源名没有印 EB。" +
+          placeS14536,
+      ]),
+      page("S14536-500", "2026-08", part("S14536-500"), [
+        s14536Page +
+          "页面标题和 og:title 写成 Si PIN photodiode S14536-500，型号和竖线之间有一个空格。aria-label 写 Si PIN photodiode S14536-500。一级标题写 S14536-500。正文仍写 The S14536 series。",
+        s14536Spec +
+          "芯片厚度 500 ± 15 μm，± 是 U+00B1。全耗尽电压最大 170 V。暗电流最大 200 nA。截止频率 5 MHz。终端电容 550 pF。" +
+          s14536Outline +
+          s14536Docs,
+        `${indexIntro}这一行是第 164 行，newState 是 false。productName 写 Si PIN photodiode。productExp 与二级标题相同，写 Si detectors for high-energy particles。thumbAlt 写 S14536 product photo。缩略图文件名是 k_s14536_pp_xx.jpg。typeNameSort 写成 S14536-0500。类型的值写成 For high-energy，显示写成 For high-energy particles。method 里的类型值写成 For high-energy particles。感光面积 48.1 × 48.1，× 是 U+00D7。光谱范围的值和显示都是 --。光灵敏度的值和显示都是 --。暗电流 200000 pA。上升时间是 --。截止频率 5 MHz。终端电容的值和显示都是 --。噪声等效功率的值和显示都是 --。封装的值写成 Glass，显示写成 Glass epoxy。封装类别 Unsealed。冷却 Non-cooled。手册标 284 KB。索引地址 ${index}。联系地址末尾没有 .html。下一行是第 165 行，S14537-150。它用同一本手册，前缀不同。产品页规格表没有封装，也没有封装类别和冷却。产品页暗电流写成 200 nA。产品页终端电容写成 550 pF。`,
+        s14536SheetLead +
+          "结构表这一只芯片厚度 500 ± 15 μm。反向电压 200 V，符号写成 VR。全耗尽电压典型 100 V、最大 170 V。暗电流条件 VR=VD，典型 20 nA、最大 200 nA。截止频率 5 MHz。终端电容条件 f=10 kHz，550 pF。外形图表里这一只 A 是 2.1。产品页芯片厚度 500 ± 15 μm，对得上。产品页全耗尽电压只写最大 170 V，没有写典型 100 V。产品页暗电流只写最大 200 nA，没有写典型 20 nA。产品页截止频率 5 MHz，对得上。产品页终端电容 550 pF，对得上。产品页没有写反向电压、功耗、工作温度、贮存温度、表面取向和温度系数。索引暗电流写成 200000 pA，对得上最大 200 nA。索引终端电容写成 --。产品页规格表也没有写封装。索引封装的值写成 Glass，显示写成 Glass epoxy。手册正文写 mounted on a PC board。外形图产品页资源名是 KPINA0121.svg，手册图号是 KPINA0121EB，资源名没有印 EB。" +
+          placeS14536,
       ]),
     ],
   },
