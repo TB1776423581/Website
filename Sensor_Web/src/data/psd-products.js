@@ -12,17 +12,11 @@ const one = (part) =>
 const two = (part) =>
   `https://www.hamamatsu.com/us/en/product/optical-sensors/distance-position-sensor/psd/two-dimensional-psd/${part}.html`;
 
-const pin = (part) =>
-  `https://www.hamamatsu.com/us/en/product/optical-sensors/distance-position-sensor/lidar-sensor/si-photodiode-for-lidar/${part}.html`;
-
 const oneIndex =
   "https://www.hamamatsu.com/us/en/product/optical-sensors/distance-position-sensor/psd/one-dimensional-psd.html";
 
 const twoIndex =
   "https://www.hamamatsu.com/us/en/product/optical-sensors/distance-position-sensor/psd/two-dimensional-psd.html";
-
-const pinIndex =
-  "https://www.hamamatsu.com/us/en/product/optical-sensors/distance-position-sensor/lidar-sensor/si-photodiode-for-lidar.html";
 
 const plasticSheet =
   "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s4583-04_etc_kpsd1009e.pdf";
@@ -50,9 +44,6 @@ const s2044Sheet =
 
 const s5990Sheet =
   "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s5990-01_etc_kpsd1010e.pdf";
-
-const pinSheet =
-  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s13773_s15193_kpin1088e.pdf";
 
 const plasticIntro =
   "meta description 写 Hamamatsu offers a variety of 1-D PSDs (position sensitive detectors)molded into plastic packages，detectors 和 molded 之间没有空格。特性里的 Excellent 印成 Ecellent。";
@@ -357,25 +348,6 @@ export const psdProducts = [
         "规格表感光面积 9 x 9 mm，封装 Ceramic，封装类别 Surface mount type。峰值 960 nm，光灵敏度 0.6 A/W。光谱范围 320 to 1100，没有 nm。暗电流最大 50 nA，上升时间典型 2 μs，终端电容典型 500 pF，极间电阻典型 7 kΩ。",
         `索引 ${twoIndex} 这一行 newState 是 false。productExp 写 Pin-Cushion, chip carrier package. For spot light detection, pointing device, position measurement。typeNameSort 写成 S05991-01。缩略图 alt 写 Two-dimensional PSD  S5991-01，PSD 和型号之间有两个空格。手册标 740 KB。`,
         `手册仍是 ${s5990Sheet}，记为约 2026 年 3 月。S5991-01 和 S5991-11 在同一列，感光面积 9×9 mm。位置检测误差典型 ±150 μm、最大 ±250 μm。暗电流典型 1 nA、最大 50 nA。终端电容典型 500 pF。位置分辨率典型 1.5 μm。S5991-11 不在索引上。C4674-01 在 PSD 电路索引上单独收录。`,
-      ]),
-    ],
-  },
-  {
-    id: "s15193",
-    date: "2019-11",
-    companyId: "hamamatsu",
-    category: "product",
-    title: "S15193：滨松 LiDAR 用 Si PIN 光电二极管",
-    summary:
-      "产品页没有写发布日期。与 S13773 共用 KPIN1088E05，页脚写 Nov. 2019 DN，并写 current as of November 2019，记为约 2019 年 11 月。索引 newState 是 false。手册电特性表在这一列标 NEW。",
-    applications: ["auto"],
-    technologies: [],
-    models: [
-      page("S15193", "2019-11", pin("S15193"), [
-        "产品页没有写发布日期。二级标题同样写 Surface mount type, high-speed Si photodiode。meta description 仍先写 S13773 的高速响应，再写 S15193 的近红外灵敏度。特性写 High sensitivity in the near IR region: 0.64 A/W (λ=920 nm)。",
-        "规格表感光面积 φ0.8 mm，元件数 1，封装 Glass epoxy，冷却 Non-cooled，反向电压最大 20 V。光谱范围 380 to 1000 nm。峰值 920 nm，光灵敏度典型 0.64 A/W，暗电流最大 500 pA，截止频率典型 100 MHz，终端电容典型 2 pF。噪声等效功率典型写成 9.2×10-15 W/Hz1/2。测量条件同样把终端电容的频率写成 f=10 MHz，并写 λ=830 nm。",
-        `索引 ${pinIndex} 这一行 newState 是 false。productExp 写 Surface mount type, high-speed Si photodiode。上升时间是 --。截止频率典型 100 MHz。手册标 1.1 MB。`,
-        `手册仍是 ${pinSheet}，记为约 2019 年 11 月。电特性表的列标题写成 NEW S15193。截止频率典型 100 MHz。终端电容条件 f=10 kHz，典型 2 pF、最大 3 pF。光灵敏度最小 0.6 A/W、典型 0.64 A/W。暗电流典型 10 pA、最大 500 pA。噪声等效功率典型 9.2 × 10-15 W/Hz1/2。引言写 improved near infrared sensitivity。`,
       ]),
     ],
   },
