@@ -1139,6 +1139,9 @@ const placeS16839 =
 const s16839SheetLead =
   `手册 ${s16839Sheet}。文件名是 s16839-01ms_kspd1093e.pdf。目录号 KSPD1093E01。pdf 信息里的 Title 是 Si photodiode S16839-01MS。封面写 Si photodiode，再写 S16839-01MS。副题分成两行：Photodiode with sensitivity close to spectral，下一行写 luminous efficiency。产品页二级标题和索引 productExp 把这两行合成一行。正文写 The S16839-01MS is a Si photodiode having a spectral response characteristic that is more similar to the human eye sensitivity (spectral luminous efficiency) than our visible-compensated sensors (S16838-01MS, etc.).。特性没有连字符。第一条文本层把 S 拆掉，印成 pectral response analogous to CIE spectral luminous efficiency。后面写 Spectral response range: 480 to 660 nm、Peak sensitivity wavelength: 550 nm、Premolded package for reliability、Photosensitive area: 2.4 × 2.8 mm、High-speed response: 0.5 µs (VR=0 V, RL=1 kΩ)。× 是 U+00D7。µ 是 U+00B5。Ω 是 U+2126。应用写 Illuminometer、Luminance meter。产品页没有应用栏。绝对最大额定表头写 Absolute maximum ratings (Ta=25 °C)，° 是 U+00B0。反向电压 10 V，符号写成 VR max。工作温度 -10 to +60 °C，贮存温度 -20 to +70 °C，条件写 No dew condensation*1。注 *1 写成 *1:，冒号后面是 U+0007，下一行写 When。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)，没有写 Typ.。光谱范围典型 480 to 660 nm。峰值典型 550 nm。光灵敏度写成 Photo sensitivity，中间有一个空格，条件 λ=λp，典型 0.38 A/W。短路电流条件 100 lx, 2856 K，最小 0.37 µA、典型 0.43 µA。暗电流条件 VR=1 V，典型 2 pA、最大 20 pA。上升时间条件 VR=0 V, RL=1 kΩ，典型 0.5 µs。终端电容条件 VR=0 V, f=10 kHz，典型 200 pF。没有截止频率，也没有噪声等效功率，也没有分流电阻。光谱图号 KSPDB0133EC，条件 (Typ. Ta=25 °C)，图上写 QE=100 %，百分号前面有一个空格。相对光谱图号 KSPDB0438EA，条件 (Typ. Ta=25 °C)，图上写 CIE luminous spectral efficiency。第 2 页文本层把 Typical 拆掉，留下 cal short circuit current ve illuminance。线性图号 KSPDB0341EA，条件写成 (Typ. Ta=25 °C, VR=0 V, 2856 K)。暗电流图号 KSPDB0144EA，条件 (Typ. Ta=25 °C)。终端电容图号 KSPDB0145EA，条件 (Typ. Ta=25 °C)。指向性图号 KSPDB0437EA，条件写成 (Typ. Ta=25 °C, light source: tungsten lamp)。外形图题写 Dimensional outline (unit: mm)，outline 是单数。图号 KSPDA0229EA。图上写 Photosensitive area、2.8 × 2.4、Filter、Photosensitive surface。公差写 Tolerance unless otherwise noted: ±0.15，± 是 U+00B1。并写 Values in parentheses indicate reference value. 和 * Tie-bar cut area (no plating)。焊接条件写 Solder temperature 260 °C max. (once, less than 5 s)，备注写 at least 1.5 mm away from lead roots。Note 写成 Note:，冒号后面是 U+0007，再写 When setting the soldering conditions。相关信息的项目符号是 ∙，∙ 是 U+2219。手册写 Precautions，下一行写 Disclaimer 和 Metal, ceramic, plastic package products。产品页写成 Precautions / Metal, Ceramic, Plastic products。手册写 Technical note，下一行写 Si photodiodes。产品页写 Selection guide 和 Technical note / Si photodiodes。手册相关信息地址写成 www.hamamatsu.com/sp/ssd/doc_en.html。S16838 是别的前缀，不放进这一页。末页写 Information described in this material is current as of March 2024.，March 后面没有逗号。最后一行写 Cat. No. KSPD1093E01 Mar. 2024 DN，E01 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2024 年 3 月。`;
 
+const s16840SheetLead =
+  `手册仍是 ${s16765Sheet}。文件名是 s16765-01ms_etc_kspd1092e.pdf。目录号 KSPD1092E02。pdf 信息里的 Title 是 Si photodiodes S16765/S16838/S16840 series。封面写 Si photodiodes，再写 S16765/S16838/S16840 series。副题是一行：Low dark current, premolded packages。正文和特性与 S16765-01MS 那一页相同。特性写 S16838/S16840-02MS: For visible to IR range。应用写 Exposure meters、Illuminometers、Copiers、Display light control、Optical switches。产品页没有应用栏。结构表头写成 Structure /Absolute maximum ratings，斜杠前面有一个空格。这一只感光面积 1.3 × 1.3 mm，× 是 U+00D7。封装 Plastic，印在四只中间。窗材料 Silicone resin，印在 S16838-02MS 和这一只中间。反向电压 10 V，符号写成 VR max，印在四只中间。工作温度 -10 to +60*1，贮存温度 -20 to +70*1，° 是 U+00B0，也印在四只中间。注 *1 写成 *1: N，下一行 o 前面是 U+0007。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。这一只光谱范围 320 to 1100 nm，峰值 960 nm。光灵敏度条件 λp，典型 0.58 A/W。GaP LED 560 nm 典型 0.33 A/W。He-Ne laser 633 nm 典型 0.38 A/W。红外灵敏度比写成横线。短路电流条件 100 lx，典型 1.3 µA，µ 是 U+00B5。短路电流温度系数典型 0.1 %/°C。暗电流条件 VR=1 V，最大 10 pA。温度系数符号写成 TCID，这一只是空白。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，典型 0.5 µs。终端电容条件 VR=0 V, f=10 kHz，典型 200 pF。分流电阻条件 VR=10 mV，典型 250 GΩ，最小是空白。没有截止频率，也没有噪声等效功率。光谱图号 KSPDB0427EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%，曲线标 S16838/S16840-02MS。上升时间图和暗电流图都标了 S16840-02MS。指向性图号 KSPDB0436EA 标 S16840-02MS，条件写成 (Typ. Ta=25 °C, light source: tungsten lamp)。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。产品页锚点写成 Dimensional outline，是单数。这一只外形图号 KSPDA0228EA。图上写 Photosensitive area、□1.3、Photosensitive surface。公差写 Tolerance unless otherwise noted: ±0.15，± 是 U+00B1。并写 Values in parentheses indicate reference value. 和 * Tie-bar cut area (no plating)。第 5 页文本层把 Dimensional 拆开，印成 imensional outline。焊接条件写 Solder temperature 260 °C max. (once, less than 5 s)，备注写 at least 2 mm away from lead roots。S16765、S16838 和 S16839 是别的前缀，不放进这一页。末页写 Information described in this material is current as of March 2024.，March 后面没有逗号。最后一行写 Cat. No. KSPD1092E02 Mar. 2024 DN，E02 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2024 年 3 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -4656,6 +4659,33 @@ export const siPhotodiodeProducts = [
         s16839SheetLead +
           "产品页光灵敏度只写典型 0.38 A/W，对得上手册 λ=λp 典型值。产品页暗电流只写最大 20 pA，没有写典型 2 pA。产品页上升时间 0.5 μs，对得上。手册上升时间条件还写了 VR=0 V 和 RL=1 kΩ。产品页测量条件没有写上升时间。产品页终端电容 200 pF，对得上。产品页峰值 550 nm，对得上。产品页光谱范围写成 480 to 660 nm。手册光谱范围典型 480 to 660 nm，最小和最大是横线。产品页规格表感光面积写成 2.8 × 2.4 mm。产品页特性写成 2.4 × 2.8 mm。手册特性也写成 2.4 × 2.8 mm。手册外形图写成 2.8 × 2.4。产品页封装写 Plastic，封装类别写 With filter。手册绝对最大额定表没有封装列，也没有窗材料列。外形图上写 Filter。产品页没有写反向电压、工作温度、贮存温度和短路电流。手册反向电压 10 V。手册短路电流最小 0.37 µA、典型 0.43 µA。光谱图产品页资源名是 KSPDB0133.svg，手册图号是 KSPDB0133EC，资源名没有印 EC。外形图产品页资源名是 KSPDA0229.svg，手册图号是 KSPDA0229EA，资源名没有印 EA。" +
           placeS16839,
+      ]),
+    ],
+  },
+
+  {
+    id: "s16840-02ms",
+    date: "2024-03",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S16840-02MS：滨松低暗电流预成型封装硅光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s16765-01ms_etc_kspd1092e.pdf。末页写 Information described in this material is current as of March 2024。最后一行写 Cat. No. KSPD1092E02 Mar. 2024 DN，记为约 2024 年 3 月。索引 newState 是 false，是第 182 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S16840-02MS", "2024-03", part("S16840-02MS"), [
+        s16838Page +
+          "页面标题和 og:title 写成 Si photodiode S16840-02MS，型号和竖线之间有一个空格。aria-label 写 Si photodiode S16840-02MS。主图 src 写成 k_s16840-02ms_pp_xx.jpg/_jcr_content/renditions/thumb-k_s16840-02ms_pp_xx.jpg，没有 .thumb.252.252。相关产品列出 Si photodiode S16765-01MS、Si photodiode S16838-01MS、Si photodiode S16838-02MS 和 Si photodiode S16839-01MS。相关产品图 src 写成 k_s16765-01ms_pp_xx.jpg、k_s16838-01ms_pp_xx.jpg、k_s16765-01ms_pp_xx.jpg 和 k_s16839-01ms_pp_xx.jpg，没有 alt。S16838-02MS 的图用了 S16765-01MS 的文件名。S16765、S16838 和 S16839 是别的前缀，不放进这一页。一级标题写 S16840-02MS。",
+        "规格表感光面积 1.3 × 1.3 mm，× 是 U+00D7，两边有空格。封装 Plastic。封装类别写成 --。冷却 Non-cooled。没有反向电压。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.58 A/W。暗电流最大 10 pA。上升时间典型 0.5 μs，μ 是 U+03BC。没有截止频率。终端电容典型 200 pF。没有噪声等效功率。" +
+          s16838Measure +
+          s16838Graph +
+          "coreimg 文件名写成小写 kspdb0427.svg，时间戳 1739490506479。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KSPDA0228.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0228.svg，时间戳 1739490506530。外形图没有 alt。" +
+          s16765Docs,
+        `${indexIntro}这一行是第 182 行，newState 是 false。productName 写 Si photodiode。productExp 写 Low dark current, premolded packages。产品页二级标题也是这一句。thumbAlt 是空的。缩略图文件名是 k_s16840-02ms_pp_xx.jpg。typeNameSort 写成 S16840-0002MS。类型的值和显示都写成 --。感光面积 1.3 × 1.3，× 是 U+00D7。光谱范围的值写成 320 to 1100，显示才补上 nm。光灵敏度 0.58 A/W。暗电流 10 pA。上升时间的值写成 0.5，显示写成 0.5 μs，μ 是 U+03BC。截止频率是 --。终端电容 200 pF。噪声等效功率是 --。封装 Plastic。封装类别的值和显示都写成 --。冷却 Non-cooled。手册标 348 KB。索引地址 ${index}。联系地址末尾没有 .html。下一行是第 183 行，S17348。它用 s17348_kpin1098e.pdf，是别的前缀。`,
+        s16840SheetLead +
+          "产品页光灵敏度只写典型 0.58 A/W，对得上手册 λp 典型值，没有写 560 nm 的 0.33 A/W 和 633 nm 的 0.38 A/W。产品页暗电流只写最大 10 pA。产品页上升时间 0.5 μs，对得上。手册上升时间条件还写了 VR=0 V 和 RL=1 kΩ。产品页测量条件没有写上升时间。产品页终端电容 200 pF，对得上。产品页峰值 960 nm、感光面积 1.3 × 1.3 mm，对得上。产品页光谱范围写成 320 to 1100 nm。产品页封装写 Plastic，封装类别写成 --。手册封装写 Plastic，窗材料写 Silicone resin。产品页没有写反向电压、窗材料、工作温度、贮存温度、短路电流和分流电阻。手册反向电压 10 V。手册短路电流典型 1.3 µA。手册分流电阻典型 250 GΩ。光谱图产品页资源名是 KSPDB0427.svg，手册图号是 KSPDB0427EA，资源名没有印 EA。外形图产品页资源名是 KSPDA0228.svg，手册图号是 KSPDA0228EA，资源名没有印 EA。" +
+          placeS16838,
       ]),
     ],
   },
