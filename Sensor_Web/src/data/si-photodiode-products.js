@@ -1112,6 +1112,21 @@ const s16765Docs =
 const s16765SheetLead =
   `手册 ${s16765Sheet}。文件名是 s16765-01ms_etc_kspd1092e.pdf。目录号 KSPD1092E02。pdf 信息里的 Title 是 Si photodiodes S16765/S16838/S16840 series。封面写 Si photodiodes，再写 S16765/S16838/S16840 series。副题是一行：Low dark current, premolded packages。正文写 These are photodiodes that offer low dark current to measure low to high illumination with high accuracy. The premolded package is designed to block stray light from the side and back of the package to reaching the photosensitive area.。特性没有连字符：S16838-01MS : For visible range、S16838/S16840-02MS: For visible to IR range、S16765-01MS : For visible to near IR range。S16838-01MS 后面的冒号前面有空格，S16765-01MS 后面的冒号前面也有空格。应用写 Exposure meters、Illuminometers、Copiers、Display light control、Optical switches。产品页没有应用栏。结构表头写成 Structure /Absolute maximum ratings，斜杠前面有一个空格。这一只感光面积 2.8 × 2.4 mm，× 是 U+00D7。封装 Plastic，印在四只中间。窗材料 Silicone resin。反向电压 10 V，符号写成 VR max，印在四只中间。工作温度 -10 to +60*1，贮存温度 -20 to +70*1，° 是 U+00B0，也印在四只中间。注 *1 写成 *1: N，下一行 o 前面是 U+0007。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。这一只光谱范围 320 to 1000 nm，峰值 720 nm。光灵敏度条件 λp，典型 0.4 A/W。GaP LED 560 nm 典型 0.33 A/W。He-Ne laser 633 nm 典型 0.37 A/W。红外灵敏度比写成横线。短路电流条件 100 lx，典型 3.1 µA，µ 是 U+00B5。短路电流温度系数典型 0.1 %/°C。暗电流条件 VR=1 V，最大 20 pA。温度系数符号写成 TCID，这一只是空白，1.12 印在 S16838-01MS 和 S16838-02MS 中间。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，典型 0.5 µs。终端电容条件 VR=0 V, f=10 kHz，典型 200 pF。分流电阻条件 VR=10 mV，典型 50 GΩ，最小是空白。没有截止频率，也没有噪声等效功率。光谱图号 KSPDB0427EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%，曲线标 S16838/S16840-02MS、S16765-01MS 和 S16838-01MS。温度特性图号 KSPDB0428EA，条件只写 (Typ.)。上升时间图号 KSPDB0429EA，条件写成 (Typ. Ta=25 °C, VR=0 V)。暗电流图号 KSPDB0430EA，条件 (Typ. Ta=25 °C)。分流电阻图号 KSPDB0431EA，条件写成 (Typ. VR=10 mV)。线性图号 KSPDB0432EB，条件写成 (Typ. Ta=25 °C, “A” light source fully illuminated)，“ 是 U+201C，” 是 U+201D。指向性图号 KSPDB0433EA 标 S16838-01MS，KSPDB0434EA 标 S16838-02MS, S16765-01MS，KSPDB0436EA 标 S16840-02MS，条件都写成 (Typ. Ta=25 °C, light source: tungsten lamp)。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。产品页锚点写成 Dimensional outline，是单数。这一只外形图号 KSPDA0226EA，和图上的 S16838-02MS 共用。图上写 Photosensitive area、2.8 × 2.4、(3)、8.0-0.25、+0、(0.6) (1)* (0.6)、0.45、6.0-0.3、+0.1、Photosensitive surface、A、2.5 ± 0.2、0.5、9.0 ± 1.0、0.7、5.0 ± 0.2。± 是 U+00B1。A 这一栏 S16838-02MS 写 0.7，S16765-01MS 写 0.6。公差写 Tolerance unless otherwise noted: ±0.15。并写 Values in parentheses indicate reference value. 和 * Tie-bar cut area (no plating)。第 4 页文本层把 Dimensional 拆开，印成 imensional outline。焊接条件写 Solder temperature 260 °C max. (once, less than 5 s)，备注写 at least 2 mm away from lead roots。Note 写成 Note: W，下一行 hen 前面是 U+0007。相关信息的项目符号是 ∙，∙ 是 U+2219。手册写 Precautions，下一行写 Disclaimer 和 Metal, ceramic, plastic package products。产品页写成 Precautions / Metal, Ceramic, Plastic products。手册写 Technical note，下一行写 Si photodiodes。产品页写 Selection guide 和 Technical note / Si photodiodes。手册相关信息地址写成 www.hamamatsu.com/sp/ssd/doc_en.html。S16838、S16839 和 S16840 是别的前缀，不放进这一页。末页写 Information described in this material is current as of March 2024.，March 后面没有逗号。最后一行写 Cat. No. KSPD1092E02 Mar. 2024 DN，E02 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2024 年 3 月。`;
 
+const s16838Page =
+  "产品页没有写发布日期。导语写 Si photodiode。keywords 写 Si photodiodes，末尾没有空格。name=\"description\" 和 og:description 是同一句，写 These are premolded package photodiodes that offer low dark current. There is little stray light incident from the side and back of the package to the photosensitive area, and they can measure from low to high illumination with high accuracy.。可见正文不是这一句。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Low dark current, premolded packages。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 These are photodiodes that offer low dark current to measure low to high illumination with high accuracy. The premolded package is designed to block stray light from the side and back of the package to reaching the photosensitive area.。正文段末尾没有 br。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符。第一条冒号后面是不换行空格 U+00A0，写成 S16838-01MS: 再写 For visible range。第二条连字符后面是不换行空格，写成 S16838/S16840-02MS: For visible to IR range。第三条连字符后面是不换行空格，冒号后面也是不换行空格，并把 visible 拆成 v isible，写成 S16765-01MS: For v isible to near IR range。产品页没有写应用栏。下载标 348 KB/PDF。主图没有 alt。没有图注。锚点是 Specifications、Spectral response、Dimensional outline (unit: mm) 和 Related documents，没有 Notice。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。";
+
+const s16838Measure =
+  "规格表没有类型，没有反向电压，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度后面，Photosensitivity: λ=λp，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
+
+const s16838Graph =
+  "光谱图是 svg，data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_15_new_Product_graph_svg/KSPDB0427.svg。目录名是 03_15_new_Product_graph_svg。光谱图没有 alt。";
+
+const placeS16838 =
+  "手册应用写 Exposure meters、Illuminometers、Copiers、Display light control、Optical switches。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF，也没有写飞行时间。产品页图题写 Spectral response，是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s16838SheetLead =
+  `手册仍是 ${s16765Sheet}。文件名是 s16765-01ms_etc_kspd1092e.pdf。目录号 KSPD1092E02。pdf 信息里的 Title 是 Si photodiodes S16765/S16838/S16840 series。封面写 Si photodiodes，再写 S16765/S16838/S16840 series。副题是一行：Low dark current, premolded packages。正文和特性与 S16765-01MS 那一页相同。特性写 S16838-01MS : For visible range，以及 S16838/S16840-02MS: For visible to IR range。应用写 Exposure meters、Illuminometers、Copiers、Display light control、Optical switches。产品页没有应用栏。结构表头写成 Structure /Absolute maximum ratings，斜杠前面有一个空格。这两只感光面积都是 2.8 × 2.4 mm，× 是 U+00D7。封装 Plastic，印在四只中间。S16838-01MS 窗材料写 Visual-compensation filter。S16838-02MS 窗材料写 Silicone resin。反向电压 10 V，符号写成 VR max，印在四只中间。工作温度 -10 to +60*1，贮存温度 -20 to +70*1，° 是 U+00B0，也印在四只中间。注 *1 写成 *1: N，下一行 o 前面是 U+0007。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。暗电流条件 VR=1 V，最大 10 pA，印在 S16838-01MS 和 S16838-02MS 中间。温度系数符号写成 TCID，典型 1.12 times/°C，也印在这两只中间。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，典型 2.5 µs，µ 是 U+00B5，也印在这两只中间。终端电容条件 VR=0 V, f=10 kHz，典型 700 pF，也印在这两只中间。分流电阻条件 VR=10 mV，最小 10 GΩ、典型 100 GΩ，也印在这两只中间。没有截止频率，也没有噪声等效功率。光谱图号 KSPDB0427EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%。指向性图号 KSPDB0433EA 标 S16838-01MS，KSPDB0434EA 标 S16838-02MS, S16765-01MS。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。产品页锚点写成 Dimensional outline，是单数。S16838-01MS 外形图号 KSPDA0225EA，图上写 Filter。S16838-02MS 外形图号 KSPDA0226EA，和 S16765-01MS 共用，A 这一栏写 0.7。公差写 Tolerance unless otherwise noted: ±0.15，± 是 U+00B1。S16765-01MS、S16839 和 S16840 是别的前缀，不放进这一页。末页写 Information described in this material is current as of March 2024.，March 后面没有逗号。最后一行写 Cat. No. KSPD1092E02 Mar. 2024 DN，E02 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2024 年 3 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -4563,6 +4578,46 @@ export const siPhotodiodeProducts = [
         s16765SheetLead +
           "产品页光灵敏度只写典型 0.4 A/W，对得上手册 λp 典型值，没有写 560 nm 的 0.33 A/W 和 633 nm 的 0.37 A/W。产品页暗电流只写最大 20 pA。产品页上升时间 0.5 μs，对得上。手册上升时间条件还写了 VR=0 V 和 RL=1 kΩ。产品页测量条件没有写上升时间。产品页终端电容 200 pF，对得上。产品页峰值 720 nm、感光面积 2.8 × 2.4 mm，对得上。产品页光谱范围写成 320 to 1000 nm。产品页封装写 Plastic，封装类别写成 --。手册封装写 Plastic，窗材料写 Silicone resin。产品页没有写反向电压、窗材料、工作温度、贮存温度、短路电流和分流电阻。手册反向电压 10 V。手册短路电流典型 3.1 µA。手册分流电阻典型 50 GΩ。光谱图产品页资源名是 KSPDB0427.svg，手册图号是 KSPDB0427EA，资源名没有印 EA。外形图产品页资源名是 KSPDA0226.svg，手册图号是 KSPDA0226EA，资源名没有印 EA。" +
           placeS16765,
+      ]),
+    ],
+  },
+
+  {
+    id: "s16838",
+    date: "2024-03",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S16838：滨松低暗电流预成型封装硅光电二极管",
+    summary:
+      "产品页没有写发布日期。两只共用这一页。手册文件名是 s16765-01ms_etc_kspd1092e.pdf。末页写 Information described in this material is current as of March 2024。最后一行写 Cat. No. KSPD1092E02 Mar. 2024 DN，记为约 2024 年 3 月。索引 newState 都是 false，是第 179 行和第 180 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S16838-01MS", "2024-03", part("S16838-01MS"), [
+        s16838Page +
+          "页面标题和 og:title 写成 Si photodiode S16838-01MS，型号和竖线之间有一个空格。aria-label 写 Si photodiode S16838-01MS。主图 src 写成 k_s16838-01ms_pp_xx.jpg/_jcr_content/renditions/thumb-k_s16838-01ms_pp_xx.jpg，没有 .thumb.252.252。相关产品列出 Si photodiode S16765-01MS、Si photodiode S16838-02MS、Si photodiode S16840-02MS 和 Si photodiode S16839-01MS。相关产品图 src 写成 k_s16765-01ms_pp_xx.jpg、k_s16765-01ms_pp_xx.jpg、k_s16840-02ms_pp_xx.jpg 和 k_s16839-01ms_pp_xx.jpg，没有 alt。S16838-02MS 的图用了 S16765-01MS 的文件名。S16765、S16839 和 S16840 是别的前缀，不放进这一页。S16838-02MS 放在同一页。一级标题写 S16838-01MS。",
+        "规格表感光面积 2.8 × 2.4 mm，× 是 U+00D7，两边有空格。封装 Plastic。封装类别 With filter。冷却 Non-cooled。没有反向电压。光谱范围 320 to 730 nm。峰值 560 nm。光灵敏度典型 0.3 A/W。暗电流最大 10 pA。上升时间典型 2.5 μs，μ 是 U+03BC。没有截止频率。终端电容典型 700 pF。没有噪声等效功率。" +
+          s16838Measure +
+          s16838Graph +
+          "coreimg 文件名写成小写 kspdb0427.svg，时间戳 1739423789896。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KSPDA0225.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0225.svg，时间戳 1739423789947。外形图没有 alt。" +
+          s16765Docs,
+        `${indexIntro}这一行是第 179 行，newState 是 false。productName 写 Si photodiode。productExp 写 Low dark current, premolded packages。产品页二级标题也是这一句。thumbAlt 是空的。缩略图文件名是 k_s16838-01ms_pp_xx.jpg。typeNameSort 写成 S16838-0001MS。类型的值和显示都写成 --。感光面积 2.8 × 2.4，× 是 U+00D7。光谱范围的值写成 320 to 730，显示才补上 nm。光灵敏度 0.3 A/W。暗电流 10 pA。上升时间的值写成 2.5，显示写成 2.5 μs，μ 是 U+03BC。截止频率是 --。终端电容 700 pF。噪声等效功率是 --。封装 Plastic。封装类别的值写成 With，显示写成 With filter。冷却 Non-cooled。手册标 348 KB。索引地址 ${index}。联系地址末尾没有 .html。另外一只 S16838-02MS 放在同一页。`,
+        s16838SheetLead +
+          "结构表这一只光谱范围 320 to 730 nm，峰值 560 nm。光灵敏度条件 λp，典型 0.3 A/W。GaP LED 560 nm 典型 0.3 A/W。He-Ne laser 633 nm 典型 0.19 A/W。红外灵敏度比典型 10%。短路电流条件 100 lx，典型 0.6 µA。短路电流温度系数典型 -0.01 %/°C。产品页光灵敏度只写典型 0.3 A/W，对得上手册 λp 典型值。产品页暗电流只写最大 10 pA。产品页上升时间 2.5 μs，对得上。产品页终端电容 700 pF，对得上。产品页峰值 560 nm、感光面积 2.8 × 2.4 mm，对得上。产品页光谱范围写成 320 to 730 nm。产品页封装写 Plastic，封装类别写 With filter。手册封装写 Plastic，窗材料写 Visual-compensation filter。产品页没有写反向电压、窗材料、工作温度、贮存温度、短路电流和分流电阻。手册反向电压 10 V。手册分流电阻最小 10 GΩ、典型 100 GΩ。光谱图产品页资源名是 KSPDB0427.svg，手册图号是 KSPDB0427EA，资源名没有印 EA。外形图产品页资源名是 KSPDA0225.svg，手册图号是 KSPDA0225EA，资源名没有印 EA。" +
+          placeS16838,
+      ]),
+      page("S16838-02MS", "2024-03", part("S16838-02MS"), [
+        s16838Page +
+          "页面标题和 og:title 写成 Si photodiode S16838-02MS，型号和竖线之间有一个空格。aria-label 写 Si photodiode S16838-02MS。主图 src 写成 k_s16765-01ms_pp_xx.jpg/_jcr_content/renditions/thumb-k_s16765-01ms_pp_xx.jpg，没有 .thumb.252.252，用的是 S16765-01MS 的图。相关产品列出 Si photodiode S16765-01MS、Si photodiode S16838-01MS、Si photodiode S16840-02MS 和 Si photodiode S16839-01MS。相关产品图 src 写成 k_s16765-01ms_pp_xx.jpg、k_s16838-01ms_pp_xx.jpg、k_s16840-02ms_pp_xx.jpg 和 k_s16839-01ms_pp_xx.jpg，没有 alt。S16765、S16839 和 S16840 是别的前缀，不放进这一页。S16838-01MS 放在同一页。一级标题写 S16838-02MS。",
+        "规格表感光面积 2.8 × 2.4 mm，× 是 U+00D7，两边有空格。封装 Plastic。封装类别写成 --。冷却 Non-cooled。没有反向电压。光谱范围 320 to 1100 nm。峰值 960 nm。光灵敏度典型 0.58 A/W。暗电流最大 10 pA。上升时间典型 2.5 μs，μ 是 U+03BC。没有截止频率。终端电容典型 700 pF。没有噪声等效功率。" +
+          s16838Measure +
+          s16838Graph +
+          "coreimg 文件名写成小写 kspdb0427.svg，时间戳 1739423813159。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KSPDA0226.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kspda0226.svg，时间戳 1739423813210。外形图没有 alt。" +
+          s16765Docs,
+        `${indexIntro}这一行是第 180 行，newState 是 false。productName 写 Si photodiode。productExp 写 Low dark current, premolded packages。产品页二级标题也是这一句。thumbAlt 是空的。缩略图文件名是 k_s16765-01ms_pp_xx.jpg，用的是 S16765-01MS 的图。typeNameSort 写成 S16838-0002MS。类型的值和显示都写成 --。感光面积 2.8 × 2.4，× 是 U+00D7。光谱范围的值写成 320 to 1100，显示才补上 nm。光灵敏度 0.58 A/W。暗电流 10 pA。上升时间的值写成 2.5，显示写成 2.5 μs，μ 是 U+03BC。截止频率是 --。终端电容 700 pF。噪声等效功率是 --。封装 Plastic。封装类别的值和显示都写成 --。冷却 Non-cooled。手册标 348 KB。索引地址 ${index}。联系地址末尾没有 .html。下一行是第 181 行，S16839-01MS。它用 s16839-01ms_kspd1093e.pdf，是别的前缀。`,
+        s16838SheetLead +
+          "结构表这一只光谱范围 320 to 1100 nm，峰值 960 nm。光灵敏度条件 λp，典型 0.58 A/W。GaP LED 560 nm 典型 0.33 A/W。He-Ne laser 633 nm 典型 0.38 A/W。红外灵敏度比写成横线。短路电流条件 100 lx，典型 5.6 µA。短路电流温度系数典型 0.1 %/°C。产品页光灵敏度只写典型 0.58 A/W，对得上手册 λp 典型值。产品页暗电流只写最大 10 pA。产品页上升时间 2.5 μs，对得上。产品页终端电容 700 pF，对得上。产品页峰值 960 nm、感光面积 2.8 × 2.4 mm，对得上。产品页光谱范围写成 320 to 1100 nm。产品页封装写 Plastic，封装类别写成 --。手册封装写 Plastic，窗材料写 Silicone resin。产品页没有写反向电压、窗材料、工作温度、贮存温度、短路电流和分流电阻。手册反向电压 10 V。手册分流电阻最小 10 GΩ、典型 100 GΩ。光谱图产品页资源名是 KSPDB0427.svg，手册图号是 KSPDB0427EA，资源名没有印 EA。外形图产品页资源名是 KSPDA0226.svg，手册图号是 KSPDA0226EA，资源名没有印 EA。" +
+          placeS16838,
       ]),
     ],
   },
