@@ -1142,6 +1142,18 @@ const s16839SheetLead =
 const s16840SheetLead =
   `手册仍是 ${s16765Sheet}。文件名是 s16765-01ms_etc_kspd1092e.pdf。目录号 KSPD1092E02。pdf 信息里的 Title 是 Si photodiodes S16765/S16838/S16840 series。封面写 Si photodiodes，再写 S16765/S16838/S16840 series。副题是一行：Low dark current, premolded packages。正文和特性与 S16765-01MS 那一页相同。特性写 S16838/S16840-02MS: For visible to IR range。应用写 Exposure meters、Illuminometers、Copiers、Display light control、Optical switches。产品页没有应用栏。结构表头写成 Structure /Absolute maximum ratings，斜杠前面有一个空格。这一只感光面积 1.3 × 1.3 mm，× 是 U+00D7。封装 Plastic，印在四只中间。窗材料 Silicone resin，印在 S16838-02MS 和这一只中间。反向电压 10 V，符号写成 VR max，印在四只中间。工作温度 -10 to +60*1，贮存温度 -20 to +70*1，° 是 U+00B0，也印在四只中间。注 *1 写成 *1: N，下一行 o 前面是 U+0007。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Typ. Ta=25 °C, unless otherwise noted)。这一只光谱范围 320 to 1100 nm，峰值 960 nm。光灵敏度条件 λp，典型 0.58 A/W。GaP LED 560 nm 典型 0.33 A/W。He-Ne laser 633 nm 典型 0.38 A/W。红外灵敏度比写成横线。短路电流条件 100 lx，典型 1.3 µA，µ 是 U+00B5。短路电流温度系数典型 0.1 %/°C。暗电流条件 VR=1 V，最大 10 pA。温度系数符号写成 TCID，这一只是空白。上升时间条件 VR=0 V, RL=1 kΩ，Ω 是 U+2126，典型 0.5 µs。终端电容条件 VR=0 V, f=10 kHz，典型 200 pF。分流电阻条件 VR=10 mV，典型 250 GΩ，最小是空白。没有截止频率，也没有噪声等效功率。光谱图号 KSPDB0427EA，条件 (Typ. Ta=25 °C)，图上写 QE=100%，曲线标 S16838/S16840-02MS。上升时间图和暗电流图都标了 S16840-02MS。指向性图号 KSPDB0436EA 标 S16840-02MS，条件写成 (Typ. Ta=25 °C, light source: tungsten lamp)。外形图题写 Dimensional outlines (unit: mm)，outlines 是复数。产品页锚点写成 Dimensional outline，是单数。这一只外形图号 KSPDA0228EA。图上写 Photosensitive area、□1.3、Photosensitive surface。公差写 Tolerance unless otherwise noted: ±0.15，± 是 U+00B1。并写 Values in parentheses indicate reference value. 和 * Tie-bar cut area (no plating)。第 5 页文本层把 Dimensional 拆开，印成 imensional outline。焊接条件写 Solder temperature 260 °C max. (once, less than 5 s)，备注写 at least 2 mm away from lead roots。S16765、S16838 和 S16839 是别的前缀，不放进这一页。末页写 Information described in this material is current as of March 2024.，March 后面没有逗号。最后一行写 Cat. No. KSPD1092E02 Mar. 2024 DN，E02 和 Mar 之间有一个空格。末页印 Solid State Division，地址写 Chuo-ku。记为约 2024 年 3 月。`;
 
+const s17348Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s17348_kpin1098e.pdf";
+
+const s17348Measure =
+  "规格表没有类型，没有上升时间，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Ta=25 ℃，℃ 是 U+2103，Typ. 写在温度后面，Photosensitivity: λ=1060 nm，λ 是 U+03BB，冒号后面有一个空格，Dark current: V<sub>R</sub>=100 V，Cutoff frequency: V<sub>R</sub>=100 V, R<sub>L</sub>=50 Ω，Ω 是 U+03A9，λ=1060 nm，Terminal capacitance: V<sub>R</sub>=100 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
+
+const placeS17348 =
+  "手册应用写 Fiber laser detection、YAG laser detection、Analytical instrument, etc.。这些句子对不上本站的应用标签，所以不放在应用下面。没有写 TOF，也没有写飞行时间。产品页图题写 Spectral response，是一条灵敏度曲线，不是按波段成像，所以不放在技术下面。";
+
+const s17348SheetLead =
+  `手册 ${s17348Sheet}。文件名是 s17348_kpin1098e.pdf。目录号 KPIN1098E01。pdf 信息里的 Title 是 Si PIN photodiode S17348。封面写 Si PIN photodiode，再写 S17348。副题分成两行：Si PIN photodiode for visible to infrared，下一行写 photometry。产品页二级标题和索引 productExp 把这两行合成一行。正文写 The S17348 is a Si PIN photodiode developed for YAG lasers (1060 nm). High photosensitivity of 0.37 A/W at 1060 nm and high-speed response of 120 MHz are realized.。特性没有连字符：High sensitivity in infrared region: 0.37 A/W (λ=1060 nm)、High-speed response: fc=120 MHz (VR=100 V)、Low capacitance: Ct=6.5 pF (VR=100 V)、Large photosensitive area: ϕ3 mm、High reliability: TO-5 metal package。λ 是 U+03BB。ϕ 是 U+03D5。产品页把 ϕ 写成 φ，φ 是 U+03C6。应用写 Fiber laser detection、YAG laser detection、Analytical instrument, etc.。产品页没有应用栏。结构表感光面积 ϕ3 mm。封装 TO-5。窗材料 Borosilicate glass。产品页封装写 Metal，封装类别写 TO-5。反向电压 150 V，符号写成 VR，没有写 max。工作温度 -40 to +100 °C，贮存温度 -55 to +125 °C，° 是 U+00B0，条件写 No dew condensation*1。注 *1 写成 *1:，冒号后面是 U+0007，下一行写 When。Note 写成 Note:，冒号后面是 U+0007，再写 Exceeding。电特性表头写 Electrical and optical characteristics (Ta=25 °C)。光谱范围典型 360 to 1120 nm。峰值典型 940 nm。光灵敏度条件 λ=1060 nm，最小 0.32 A/W、典型 0.37 A/W。短路电流条件 2856 K, 100 lx，最小 6.9 µA、典型 7.6 µA，µ 是 U+00B5。暗电流条件 VR=100 V，典型 0.3 nA、最大 10 nA。截止频率条件分成两行：VR=100 V, RL=50 Ω，Ω 是 U+2126，下一行写 λ=1060 nm，典型 120 MHz。终端电容条件 VR=100 V, f=10 kHz，典型 6.5 pF。没有上升时间，也没有噪声等效功率。光谱图号 KPINB0471EA，条件 (Typ. Ta=25 °C)。温度特性图号 KPINB0472EA，条件只写 (Typ.)。暗电流图号 KPINB0473EA，条件 (Typ. Ta=25 °C)。终端电容图号 KPINB0474EA，条件 (Typ. Ta=25 °C)。频率特性图号 KPINB0475EA，条件写成 (Typ. Ta=25 °C, λ=1060 nm, RL=50 Ω, VR=100 V)，这里的 Ω 是 U+03A9。外形图题写 Dimensional outline (unit: mm)，outline 是单数。图号 KPINA0131EA。图上写 ɸ9.15 ± 0.2、ɸ8.1 ± 0.1、ɸ5.9 ± 0.1、Photosensitive area、ɸ3.0、Photosensitive surface、Glass、4.2 ± 0.2、2.5、0.4 max.、(20)、ɸ0.45 Lead、ɸ5.08 ± 0.25、ɸ1.5 max.、Case。ɸ 是 U+0278。± 是 U+00B1。感光面中心对管帽中心写成 -0.3≤X≤+0.3 和 -0.3≤Y≤+0.3，≤ 是 U+2264。窗玻璃那句写 The glass window may extend a maximum of 0.15 mm above the upper surface of the cap。焊接标题写 Recommended soldering condition，condition 是单数。项目符号是 ∙，∙ 是 U+2219。写 Solder temperature: 260 °C max. (10 s or less, once)。焊接注写成 Note: When，这里没有 U+0007。相关信息的项目符号也是 ∙。手册写 Precautions，下一行写 Notice 和 Precautions / Metal, ceramic, plastic package products。产品页写成 Precautions / Metal, Ceramic, Plastic products。手册写 Catalogs，下一行写 Technical note / Si photodiodes。产品页写 Selection guide 和 Technical note / Si photodiodes。手册相关信息地址写成 www.hamamatsu.com/sp/ssd/doc_en.html。末页写 Information described in this material is current as of June 2026.，June 后面没有逗号。目录号和日期分成两行，写 Cat. No. KPIN1098E01 和 Jun. 2026 DN。末页写 Created in Japan。末页没有印 Solid State Division，也没有印地址。记为约 2026 年 6 月。`;
+
 const s6931Measure =
   "规格表没有类型，没有截止频率，没有窗材料，也没有噪声等效功率。表头 Package category 的 c 是小写。测量条件写成一行：Typ. Ta=25 ℃，℃ 是 U+2103，Photosensitivity:λ=λp，λ 是 U+03BB，冒号后面没有空格，Dark current: V<sub>R</sub>=1 V，Terminal capacitance: V<sub>R</sub>=0 V, f=10 kHz，unless otherwise noted。测量条件没有写上升时间。";
 
@@ -4686,6 +4698,32 @@ export const siPhotodiodeProducts = [
         s16840SheetLead +
           "产品页光灵敏度只写典型 0.58 A/W，对得上手册 λp 典型值，没有写 560 nm 的 0.33 A/W 和 633 nm 的 0.38 A/W。产品页暗电流只写最大 10 pA。产品页上升时间 0.5 μs，对得上。手册上升时间条件还写了 VR=0 V 和 RL=1 kΩ。产品页测量条件没有写上升时间。产品页终端电容 200 pF，对得上。产品页峰值 960 nm、感光面积 1.3 × 1.3 mm，对得上。产品页光谱范围写成 320 to 1100 nm。产品页封装写 Plastic，封装类别写成 --。手册封装写 Plastic，窗材料写 Silicone resin。产品页没有写反向电压、窗材料、工作温度、贮存温度、短路电流和分流电阻。手册反向电压 10 V。手册短路电流典型 1.3 µA。手册分流电阻典型 250 GΩ。光谱图产品页资源名是 KSPDB0427.svg，手册图号是 KSPDB0427EA，资源名没有印 EA。外形图产品页资源名是 KSPDA0228.svg，手册图号是 KSPDA0228EA，资源名没有印 EA。" +
           placeS16838,
+      ]),
+    ],
+  },
+
+  {
+    id: "s17348",
+    date: "2026-06",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S17348：滨松可见到红外光度测量 TO-5 Si PIN 光电二极管",
+    summary:
+      "产品页没有写发布日期。手册文件名是 s17348_kpin1098e.pdf。末页写 Information described in this material is current as of June 2026。目录号和日期分成两行，写 Cat. No. KPIN1098E01 和 Jun. 2026 DN，记为约 2026 年 6 月。索引 newState 是 false，是第 183 行。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("S17348", "2026-06", part("S17348"), [
+        "产品页没有写发布日期。导语写 Si PIN photodiode。页面标题和 og:title 写成 Si PIN photodiode S17348，型号和竖线之间有一个空格。keywords 写 Si photodiodes，末尾没有空格。这一页没有 name=\"description\"。og:description 是空标签，没有 content。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Si PIN photodiode for visible to infrared photometry。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文段。正文写 The S17348 is a Si PIN photodiode developed for YAG lasers (1060 nm). High photosensitivity of 0.37 A/W at 1060 nm and high-speed response of 120 MHz are realized.。正文段末尾没有 br。特性段前面是 br。Features 是粗体，后面是 br。可见特性行首是连字符，后面是一个普通空格。五条写 High sensitivity in infrared region: 0.37 A/W (λ=1060 nm)、High-speed response: fc=120 MHz (VR=100 V)、Low capacitance: Ct=6.5 pF (VR=100 V)、Large photosensitive area: φ3 mm、High reliability: TO-5 metal package。第二条冒号后面是不换行空格 U+00A0。λ 是 U+03BB。φ 是 U+03C6。截止频率和电容这两条的 R 写成下标。产品页没有写应用栏。下载标 312 KB/PDF。aria-label 写 Si PIN photodiode S17348。主图 src 写成 k_s17348_pp_xx.jpg/_jcr_content/renditions/thumb-k_s17348_pp_xx.jpg，没有 .thumb.252.252。主图没有 alt。没有图注。锚点是 Specifications、Spectral response、Dimensional outline (unit: mm) 和 Related documents，没有 Notice。产品页没有相关产品。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。" +
+          "一级标题写 S17348。",
+        "规格表感光面积 φ3.0 mm，φ 是 U+03C6。封装 Metal。封装类别 TO-5。冷却 Non-cooled。反向电压最大 150 V。光谱范围 360 to 1120 nm。峰值 940 nm。光灵敏度典型 0.37 A/W。暗电流最大 10000 pA。没有上升时间。截止频率典型 120 MHz。终端电容典型 6.5 pF。没有噪声等效功率。" +
+          s17348Measure +
+          "光谱图是 svg，data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_15_new_Product_graph_svg/KPINB0471.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kpinb0471.svg，时间戳 1747276220350。光谱图没有 alt。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KPINA0131.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kpina0131.svg，时间戳 1747276220391。外形图没有 alt。" +
+          s15137Docs,
+        `${indexIntro}这一行是第 183 行，newState 是 false。productName 写 Si PIN photodiode。productExp 写 Si PIN photodiode for visible to infrared photometry。产品页二级标题也是这一句。thumbAlt 是空的。缩略图文件名是 k_s17348_pp_xx.jpg。typeNameSort 写成 S17348。类型的值写成 For YAG laser，显示写成 For YAG laser detection。method 里的类型值写成 For YAG laser detection。感光面积的值写成 φ3.0，φ 是 U+03C6，显示写成 φ3.0 mm。光谱范围的值写成 360 to 1120，显示才补上 nm。光灵敏度 0.37 A/W。暗电流 10000 pA。上升时间是 --。截止频率 120 MHz。终端电容 6.5 pF。噪声等效功率是 --。封装 Metal。封装类别 TO-5。冷却 Non-cooled。手册标 312 KB。索引地址 ${index}。联系地址末尾没有 .html。这一行是索引最后一行。`,
+        s17348SheetLead +
+          "产品页光灵敏度只写典型 0.37 A/W，没有写最小 0.32 A/W。产品页测量条件把光灵敏度写成 λ=1060 nm，对得上手册。产品页暗电流只写最大 10000 pA，对得上手册最大 10 nA，没有写典型 0.3 nA。产品页截止频率 120 MHz，对得上。手册截止频率条件还写了 RL=50 Ω 和 λ=1060 nm。产品页测量条件的截止频率写成 VR=100 V, RL=50 Ω, λ=1060 nm。产品页终端电容 6.5 pF，对得上。产品页峰值 940 nm、反向电压 150 V，对得上。产品页光谱范围写成 360 to 1120 nm。手册光谱范围典型 360 to 1120 nm，最小和最大是横线。产品页感光面积写成 φ3.0 mm。手册结构表写成 ϕ3 mm。手册外形图写成 ɸ3.0。产品页封装写 Metal，封装类别写 TO-5。手册结构表封装写 TO-5，窗材料写 Borosilicate glass。产品页没有写窗材料、工作温度、贮存温度和短路电流。手册短路电流最小 6.9 µA、典型 7.6 µA。光谱图产品页资源名是 KPINB0471.svg，手册图号是 KPINB0471EA，资源名没有印 EA。外形图产品页资源名是 KPINA0131.svg，手册图号是 KPINA0131EA，资源名没有印 EA。" +
+          placeS17348,
       ]),
     ],
   },
