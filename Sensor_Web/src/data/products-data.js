@@ -2,6 +2,7 @@ import { depthProducts } from "./depth-products.js";
 import { fairchildProducts } from "./fairchild-products.js";
 import { intensifierProducts } from "./intensifier-products.js";
 import { thzProducts } from "./thz-products.js";
+import { inasProducts } from "./inas-products.js";
 import { profileProducts } from "./profile-products.js";
 import { frontendProducts } from "./frontend-products.js";
 import { laserSyncProducts } from "./laser-sync-products.js";
@@ -4503,6 +4504,7 @@ export const products = [
   ...fairchildProducts,
   ...intensifierProducts,
   ...thzProducts,
+  ...inasProducts,
   ...profileProducts,
   ...psdProducts,
   ...psdModuleProducts,
