@@ -974,6 +974,25 @@ export const spectralProducts = [
     ],
   },
   {
+    id: "s16101s-20",
+    date: "",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "S16101S-20：滨松背照式紫外 CMOS 面阵",
+    summary:
+      "产品页没有写发布日期，也没有给出手册。索引没有手册地址。产品页写背照式 APS，紫外高灵敏度，格式 SXGA。光谱响应 160 到 1100 nm。窗口写成 Sapphire。卷帘快门与全局快门可选。索引 newState 是 true，是第 1 行。",
+    applications: [],
+    technologies: ["spectral", "global"],
+    models: [
+      page("S16101S-20", "", "https://www.hamamatsu.com/us/en/product/optical-sensors/image-sensor/ccd-cmos-nmos-image-sensor/area-sensor/for-camera/S16101S-20.html", [
+        "产品页没有写发布日期。导语写 CMOS area image sensor。页面标题和 og:title 写成 CMOS area image sensor S16101S-20，型号和竖线之间有一个空格。keywords 写 For camera。这一页没有 name=\"description\"。og:description 是空标签，没有 content。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，中间有 br，写成 High UV sensitivity，下一行写 back-illuminated APS (active pixel sensor) type。索引 productExp 把这两行合成一行，逗号后面有两个空格。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文。第一段写 The S16101S-20 is a back-illuminated APS type CMOS area image sensor that has high sensitivity in the UV region. The pixel format is SXGA (1280 pixels × 1024 pixels), and imaging is possible at a maximum rate of 146 frames/s.。× 是 U+00D7。第二段写 It is an all-digital I/O type with built-in timing generator, bias generator, amplifiers, and A/D converters. Rolling shutter readout or global shutter readout can be selected. Since the number of readout pixels in the vertical direction can be changed as you like, high-speed partial readout is possible according to the number of pixels.。特性分成两个 p。第一个 p 先是 br，Features 是粗体，后面是 br，再写 - High UV sensitivy and stable characteristics in UV light irradiation。sensitivy 少了一个 i。第二个 p 四条：Pixel size: 7.4 μm × 7.4 μm、Number of pixels: 1280 × 1024 (SXGA)、SPI communication function，下一行前面是不换行空格 U+00A0，再写 (partial readout, gain switching, frame start mode selection, etc.)，以及 Rolling/global shutter readout。μ 是 U+03BC。特性后面又是一个只含不换行空格的 p。再下一行是粗体加下划线：Please contact us for more details.。产品页没有 Datasheet 按钮。产品页没有写应用栏。aria-label 写 CMOS area image sensor S16101-20，没有 S。主图 src 写成 k_s16101s-20_pp_xx.jpg/_jcr_content/renditions/thumb-k_s16101s-20_pp_xx.jpg，没有 .thumb.252.252。主图没有 alt。没有图注。锚点是 Specifications、Spectral response、Dimensional outline (unit: mm) 和 Related documents。相关产品列出 CMOS area image sensor S13499 和 CMOS area image sensor S14250。相关产品图 alt 分别写 S13499 和 S14250。S13499 和 S14250 是别的前缀，不放进这一页。型号区下面的 JS__Load--ContentsRelated1 仍是 State--Hide。一级标题写 S16101S-20。",
+        "规格表类型 SXGA (1280×1024 pixels)，× 是 U+00D7，两边没有空格。图像尺寸 9.472 x 7.578 mm，乘号是小写 x，两边有空格。有效像素 1280 x 1024 pixels。像元 7.4 x 7.4 μm，μ 是 U+03BC。光谱范围 160 to 1100 nm。最高帧频 146 frames/s。冷却 Non-cooled。窗材料 Sapphire。封装 Ceramic。规格表没有测量条件。光谱图是 svg，data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_15_new_Product_graph_svg/KMPDB0754.svg。目录名是 03_15_new_Product_graph_svg。coreimg 文件名写成小写 kmpdb0754.svg，时间戳 1796947561710。光谱图没有 alt。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KMPDA0651.svg。目录名是 03_14_new_Product_Dimensional outline_svg。coreimg 文件名写成小写 kmpda0651.svg，时间戳 1796596910506。外形图没有 alt。相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。表面贴装注意事项 Precautions / Surface mount type products 标 407 KB/PDF，文件名是 kxx-a12029-eng.pdf。图像传感器注意事项 Precautions / Image sensors 标 576 KB/PDF，文件名是 kxx-a12018-eng.pdf。选型指南 Selection guide / CCD/CMOS image sensors 标 4.7 MB/PDF，文件名是 image_sensor_kmpd0002e.pdf。",
+        "索引一级标题写 For camera。页面标题写 For camera | Hamamatsu Photonics。说明写 2D sensors for camera.。这一行是第 1 行，newState 是 true。productName 写 CMOS area image sensor。productExp 写 High UV sensitivity,  back-illuminated APS (active pixel sensor) type，逗号后面有两个空格。thumbAlt 是空的。缩略图文件名是 k_s16101s-20_pp_xx.jpg。typeNameSort 写成 S16101S-20。类型的值写成 SXGA (1280×1024，没有收尾括号，× 是 U+00D7，显示写成 SXGA (1280×1024 pixels)。有效像素的值写成 1280 x 1024，乘号是小写 x，显示才补上 pixels。像元的值写成 7.4 x 7.4，显示才补上 μm。图像尺寸的值写成 9.472 x 7.578，显示才补上 mm。光谱范围的值写成 160 to 1100，显示才补上 nm。最高帧频 146 frames/s。冷却 Non-cooled。封装 Ceramic。索引没有手册地址。索引地址 https://www.hamamatsu.com/us/en/product/optical-sensors/image-sensor/ccd-cmos-nmos-image-sensor/area-sensor/for-camera.html。联系地址末尾没有 .html。",
+        "产品页没有给出手册，索引也没有手册地址。选型指南 https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/image_sensor_kmpd0002e.pdf。目录号 KMPD0002E35。末页写 Information described in this material is current as of June 2026，并写 Cat. No. KMPD0002E35 Jun. 2026 DN。这份指南的 CMOS 面阵表列出 S16101、S14501 和 S13499，没有列出 S16101S-20。S16101 那一行光谱范围写成 245 to 1100，类型写成 Back-illuminated type，帧频 146。产品页光谱范围写成 160 to 1100 nm，窗材料写成 Sapphire。产品页没有写应用栏。没有写 TOF，也没有写飞行时间。这一只是紫外到近红外的面阵，按波段成像，所以放在光谱探测下面。产品页写可以选全局快门，所以也放在全局快门下面。产品页和索引都没有写出对得上本站应用标签的用途，所以应用留空。",
+      ], "uv"),
+    ],
+  },
+  {
     id: "s17122",
     date: "",
     companyId: "hamamatsu",
