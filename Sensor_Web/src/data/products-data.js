@@ -7,6 +7,7 @@ import { insbProducts } from "./insb-products.js";
 import { inassbProducts } from "./inassb-products.js";
 import { inassbArrayProducts } from "./inassb-array-products.js";
 import { t2slProducts } from "./t2sl-products.js";
+import { thermopileProducts } from "./thermopile-products.js";
 import { profileProducts } from "./profile-products.js";
 import { frontendProducts } from "./frontend-products.js";
 import { laserSyncProducts } from "./laser-sync-products.js";
@@ -4513,6 +4514,7 @@ export const products = [
   ...inassbProducts,
   ...inassbArrayProducts,
   ...t2slProducts,
+  ...thermopileProducts,
   ...profileProducts,
   ...psdProducts,
   ...psdModuleProducts,
