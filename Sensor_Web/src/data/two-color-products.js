@@ -1,0 +1,86 @@
+const page = (name, date, url, points, linkLabel = "打开产品页") => ({
+  name,
+  date,
+  url,
+  linkLabel,
+  points,
+});
+
+const part = (name) =>
+  `https://www.hamamatsu.com/us/en/product/optical-sensors/infrared-detector/two-color-detector/${name}.html`;
+
+const sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/k1713-05_etc_kird1040e.pdf";
+
+const index =
+  "https://www.hamamatsu.com/us/en/product/optical-sensors/infrared-detector/two-color-detector.html";
+
+const docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。安全注意事项 Safety consideration / Opto-semiconductors 标 34 KB/PDF，文件名是 notice_safe_e.pdf。化合物注意事项 Precautions / Compound opto-semiconductors (photosensors, light emitters) 标 390 KB/PDF，文件名是 kxx-a12047-eng.pdf。选型指南 Selection guide / Infrared detectors 标 2.2 MB/PDF，文件名是 infrared_kird0001e.pdf。技术笔记 Technical note / Compound opto-semiconductor photosensors 标 3.1 MB/PDF，文件名是 compound_kird9004e.pdf。这一页没有表面贴装注意事项，也没有二氧化碳应用笔记。";
+
+const body = (name) =>
+  `产品页没有写发布日期。导语写 Two-color detector，color 前面有连字符。页面标题和 og:title 写成 Two-color detector ${name}，型号和竖线之间有一个空格。keywords 写 Two color detectors，没有连字符，只写一次。这一页有 name="description"，内容和 og:description 相同。说明在 axis. 后面直接接 Features，Features 后面直接接连字符，连字符后面也没有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class="Txt__Limit" 里，是一行：Wide spectral response range from UV to IR。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文。正文写 ${name} incorporates an infrared-transmitting Si photodiode mounted over an InGaAs PIN photodiode, along the same optical axis.，句首没有 The。正文后面直接是特性。特性这个 p 以 br 开头，Features 是粗体，后面是 br。三条都另起一行，行首是连字符，后面是一个空格：Wide spectral response range、Allows same optical path design、4-pin TO-5 package。下载标 Datasheet 720 KB/PDF。面包屑 aria-label 写 Two-color detector ${name}。主图 src 写成 k_k1713_series_pp_xx.jpg.thumb.252.252.jpg。主图没有 alt。没有图注。锚点是 Specifications、Dimensional outline (unit: mm) 和 Related documents。unit 的 u 是小写。这一页没有 Spectral response 锚点，也没有光谱图。JS__Load--ContentsRelated1 这一块是空的，class 含 State--Hide。一级标题写 ${name}。这一页没有 State--New。`;
+
+const specsCommon =
+  "规格表封装 Metal。冷却 Non-cooled。探测器 (1) 写 Si。感光面 (1) 写成 2.4 mm × 2.4 mm，× 是 U+00D7。峰值波长 (1) 典型 0.94 μm。光灵敏度 (1) 典型 0.45 A/W。探测器 (2) 写 InGaAs。测量条件写 Typ., Ta=25 ℃，℃ 是 U+2103，unless otherwise noted。规格表没有暗电流、分流电阻、探测率、上升时间和端子电容。外形图题写 Dimensional outline (unit: mm)。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KIRDA0147EB.svg。coreimg 文件名写成小写 kirda0147eb.svg，时间戳 1635494603429。外形图没有 alt。";
+
+const indexCommon =
+  "索引一级标题写 Two color detectors，没有连字符。页面标题写 Two color detectors | Hamamatsu Photonics。说明写 Detectors with one sensor is mounted over a second sensor along the same optical axis, in order to provide a broad spectral response range.，sensor 后面用 is。productType 写成 Non-cooled。productName 写 Two-color detector。productExp 写 Wide spectral response range from UV to IR。thumbAlt 是 null。缩略图文件名是 k_k1713_series_pp_xx.jpg，和产品页主图相同。封装的值写成 Metal。冷却的值写成 Non-cooled。手册标 720 KB。索引地址 " +
+  index +
+  "。联系地址末尾没有 .html。这一索引一共 10 行。";
+
+const sheetLead =
+  "手册 " +
+  sheet +
+  "。文件名是 k1713-05_etc_kird1040e.pdf。pdf 信息 Title 写 Two-color detectors K1713-05/-08/-09。Author 没有写。封面写 Two-color detectors，再写 K1713-05/-08/-09。副题是一行：Wide spectral response range from UV to IR。正文写 The K1713 series incorporates an infrared-transmitting Si photodiode mounted over an InGaAs PIN photodiode, along the same optical axis.。特性写 Wide spectral response range、Allows same optical path design、4-pin TO-5 package。应用写 Spectrophotometers 和 Laser monitors。结构表封装 TO-5。冷却写成 No-cooled。产品页和索引写成 Non-cooled。硅感光面 2.4 × 2.4，乘号是 U+00D7。工作温度 -40 to +70 °C，贮存温度 -55 to +85 °C，° 是 U+00B0。注 *1 写 No dew condensation。电特性表头写 Typ. Ta=25 °C, unless otherwise noted。硅光谱范围和峰值单位写成 µm，µ 是 U+00B5。硅光灵敏度 0.45 A/W。硅暗电流典型 30 (pA)、最大 100 (pA)，条件 VR=10 mV。硅分流电阻 300 MΩ，Ω 是 U+2126。硅探测率 1.4 × 10^13，单位写成 cm · Hz1/2/W，中间的点是 U+00B7。硅上升时间 200 ns，注 *4 写 λ=655 nm。硅端子电容 60 pF，注 *6 写 VR=0 V, f=10 kHz。光谱响应图号 KIRDB0199EA 和 KIRDB0211EA。暗电流图号 KIRDB0200EA 和 KIRDB0201EA。端子电容图号 KIRDB0202EA 和 KIRDB0203EA。分流电阻图号 KIRDB0204EA 和 KIRDB0205EA。产品页没有这些图。外形图题写 Dimensional outline (unit: mm)。图上写 Window、Si、InGaAs、Si (cathode)、Si (anode)、InGaAs (cathode)、InGaAs (anode)，并写 ɸ9.1 ± 0.3、ɸ8.3 ± 0.2、ɸ6.3 ± 0.1、6.5 ± 0.3、3.2 ± 0.3、4.3 ± 0.3、30 min.、ɸ0.43 lead、ɸ5.1 ± 0.2。ɸ 是 U+0278，± 是 U+00B1。图号 KIRDA0147EB。产品页资源名也是 KIRDA0147EB.svg。手册注意事项列出 Disclaimer、Safety consideration 和 Compound opto-semiconductors (photosensors, light emitters)。手册技术笔记写 Compound semiconductor photosensors。产品页写成 Technical note / Compound opto-semiconductor photosensors。末页写 Information described in this material is current as of February, 2023，February 后面有逗号。目录号写 Cat. No. KIRD1040E05 Feb. 2023 DN。并列出 Hamamatsu Photonics K.K. 和各地联系方式。记为约 2023 年 2 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。";
+
+export const twoColorProducts = [
+  {
+    id: "k1713",
+    date: "2023-02",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "K1713：滨松硅和铟镓砷双色探测器",
+    summary:
+      "三只产品页都没有写发布日期。手册文件名是 k1713-05_etc_kird1040e.pdf。末页写 Cat. No. KIRD1040E05 和 Feb. 2023 DN，并写 Information described in this material is current as of February, 2023，记为约 2023 年 2 月。索引 newState 都是 false，分别是第 1 行、第 2 行和第 3 行。三只都不制冷，上层都是硅，感光面 2.4 mm × 2.4 mm，峰值 0.94 μm。K1713-05 下层 InGaAs 感光面 φ0.5 mm，光谱范围 0.32 μm to 1.7 μm，封装类别 TO-5。K1713-08 下层 InGaAs 感光面 φ1 mm，光谱范围 0.32 μm to 2.6 μm，峰值 2.3 μm，封装类别 TO-5。K1713-09 下层 InGaAs 感光面 φ1 mm，光谱范围 0.32 μm to 1.7 μm，产品页封装类别写成 TO-8，特性仍写 4-pin TO-5 package。",
+    applications: ["scientific"],
+    technologies: [],
+    models: [
+      page("K1713-05", "2023-02", part("K1713-05"), [
+        body("K1713-05") +
+          "相关产品列出 Two-color detector K1713-08 和 Two-color detector K1713-09，同一前缀，放在这一页。",
+        specsCommon +
+          "封装类别 TO-5。光谱响应范围 0.32 μm to 1.7 μm。感光面 (2) 写成 φ0.5 mm，φ 是 U+03C6。峰值波长 (2) 典型 1.55 μm。光灵敏度 (2) 典型 0.55 A/W。" +
+          docs,
+        indexCommon +
+          "这一行是第 1 行，newState 是 false。typeNameSort 写成 K01713-0005。光谱响应的值写成 0.32 μm to 1.7，显示写成 0.32 μm to 1.7 μm。下层感光面的值写成 φ0.5，显示写成 φ0.5 mm。下层峰值的值写成 1.55，显示写成 1.55 μm。封装类别 TO-5。K1713-08 和 K1713-09 是同一前缀，放在这一页。",
+        sheetLead +
+          "这一只下层 InGaAs 感光面 ϕ0.5，ϕ 是 U+03D5。产品页写成 φ0.5 mm。反向电压硅 5 V，InGaAs 20 V。光谱范围 0.32 to 1.7。InGaAs 峰值 1.55 µm，光灵敏度 0.55 A/W。InGaAs 暗电流典型 0.5、最大 2.5 nA，注 *2 写 VR=5 V。InGaAs 分流电阻 300 MΩ。InGaAs 探测率 3.5 × 10^12。InGaAs 上升时间 1.5 ns，注 *5 写 VR=5 V, RL=50 Ω。InGaAs 端子电容 12 pF。",
+      ]),
+      page("K1713-08", "2023-02", part("K1713-08"), [
+        body("K1713-08") +
+          "相关产品列出 Two-color detector K1713-05 和 Two-color detector K1713-09，同一前缀，放在这一页。",
+        specsCommon +
+          "封装类别 TO-5。光谱响应范围 0.32 μm to 2.6 μm。感光面 (2) 写成 φ1 mm，φ 是 U+03C6。峰值波长 (2) 典型 2.3 μm。光灵敏度 (2) 典型 0.6 A/W。手册峰值写成 2.30，光灵敏度写成 0.60。" +
+          docs,
+        indexCommon +
+          "这一行是第 2 行，newState 是 false。typeNameSort 写成 K01713-0008。光谱响应的值写成 0.32 μm to 2.6，显示写成 0.32 μm to 2.6 μm。下层感光面的值写成 φ1，显示写成 φ1 mm。下层峰值的值写成 2.3，显示写成 2.3 μm。封装类别 TO-5。K1713-05 和 K1713-09 是同一前缀，放在这一页。",
+        "手册仍是 " +
+          sheet +
+          "。这一只下层 InGaAs 感光面 ϕ1，ϕ 是 U+03D5。产品页写成 φ1 mm。反向电压硅 5 V，InGaAs 2 V。光谱范围 0.32 to 2.6。InGaAs 峰值 2.30 µm，产品页写成 2.3 μm。InGaAs 光灵敏度 0.60 A/W，产品页写成 0.6 A/W。InGaAs 暗电流典型 15 (µA)、最大 75 (µA)，注 *3 写 VR=1 V。InGaAs 分流电阻 3 (kΩ)。InGaAs 探测率 2.3 × 10^10。InGaAs 上升时间 23 ns，注 *7 写 VR=1 V, RL=50 Ω。InGaAs 端子电容 200 pF，注 *3。K1713-05 已经写在这一页。末页仍写 current as of February, 2023，Cat. No. KIRD1040E05 Feb. 2023 DN。记为约 2023 年 2 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。",
+      ]),
+      page("K1713-09", "2023-02", part("K1713-09"), [
+        body("K1713-09") +
+          "特性仍写 4-pin TO-5 package。规格表封装类别写成 TO-8。相关产品列出 Two-color detector K1713-05 和 Two-color detector K1713-08，同一前缀，放在这一页。",
+        specsCommon +
+          "封装类别写成 TO-8。特性仍写 4-pin TO-5 package。手册结构表封装写成 TO-5。光谱响应范围 0.32 μm to 1.7 μm。感光面 (2) 写成 φ1 mm，φ 是 U+03C6。峰值波长 (2) 典型 1.55 μm。光灵敏度 (2) 典型 0.55 A/W。" +
+          docs,
+        indexCommon +
+          "这一行是第 3 行，newState 是 false。typeNameSort 写成 K01713-0009。光谱响应的值写成 0.32 μm to 1.7，显示写成 0.32 μm to 1.7 μm。下层感光面的值写成 φ1，显示写成 φ1 mm。下层峰值的值写成 1.55，显示写成 1.55 μm。封装类别写成 TO-8。K1713-05 和 K1713-08 是同一前缀，放在这一页。下一行是第 4 行 K3413-05。",
+        "手册仍是 " +
+          sheet +
+          "。这一只下层 InGaAs 感光面 ϕ1，ϕ 是 U+03D5。产品页写成 φ1 mm。反向电压硅 5 V，InGaAs 10 V。光谱范围 0.32 to 1.7。InGaAs 峰值 1.55 µm，光灵敏度 0.55 A/W。InGaAs 暗电流典型 1、最大 5 nA，注 *2 写 VR=5 V。InGaAs 分流电阻 100 MΩ。InGaAs 探测率 3.5 × 10^12。InGaAs 上升时间 7 ns，注 *5。InGaAs 端子电容 90 pF。手册结构表封装写成 TO-5，产品页封装类别写成 TO-8。K1713-05 和 K1713-08 已经写在这一页。末页仍写 current as of February, 2023，Cat. No. KIRD1040E05 Feb. 2023 DN。记为约 2023 年 2 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。",
+      ]),
+    ],
+  },
+];
