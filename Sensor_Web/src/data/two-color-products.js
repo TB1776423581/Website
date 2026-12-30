@@ -12,6 +12,9 @@ const part = (name) =>
 const sheet =
   "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/k1713-05_etc_kird1040e.pdf";
 
+const k3413Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/k3413-05_etc_kird1041e.pdf";
+
 const index =
   "https://www.hamamatsu.com/us/en/product/optical-sensors/infrared-detector/two-color-detector.html";
 
@@ -28,6 +31,25 @@ const indexCommon =
   "索引一级标题写 Two color detectors，没有连字符。页面标题写 Two color detectors | Hamamatsu Photonics。说明写 Detectors with one sensor is mounted over a second sensor along the same optical axis, in order to provide a broad spectral response range.，sensor 后面用 is。productType 写成 Non-cooled。productName 写 Two-color detector。productExp 写 Wide spectral response range from UV to IR。thumbAlt 是 null。缩略图文件名是 k_k1713_series_pp_xx.jpg，和产品页主图相同。封装的值写成 Metal。冷却的值写成 Non-cooled。手册标 720 KB。索引地址 " +
   index +
   "。联系地址末尾没有 .html。这一索引一共 10 行。";
+
+const k3413Docs =
+  "相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。安全注意事项 Safety consideration / Opto-semiconductors 标 34 KB/PDF，文件名是 notice_safe_e.pdf。化合物注意事项 Precautions / Compound opto-semiconductors (photosensors, light emitters) 标 390 KB/PDF，文件名是 kxx-a12047-eng.pdf。选型指南 Selection guide / Infrared detectors 标 2.2 MB/PDF，文件名是 infrared_kird0001e.pdf。技术笔记 Technical note / Compound opto-semiconductor photosensors 标 3.1 MB/PDF，文件名是 compound_kird9004e.pdf。手册注意事项写的是 Metal, ceramic, plastic products，产品页没有列出这一份。";
+
+const k3413Body = (name, gap) =>
+  `产品页没有写发布日期。导语写 Two-color detector，color 前面有连字符。页面标题和 og:title 写成 Two-color detector ${name}，型号和竖线之间有一个空格。keywords 写 Two color detectors，没有连字符，只写一次。这一页有 name="description"，内容和 og:description 相同。说明在 ratio. 后面直接接 Features，Features 后面直接接连字符，连字符后面也没有空格。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class="Txt__Limit" 里，是一行：Wide spectral response range from UV to IR。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文。正文第一句写 The ${name} is a hybrid detector containing an infrared-transmitting Si photodiode mounted over an InGaAs PIN photodiode, along the same optical axis.，句首有 The。这一句后面是 br。第二句写 This structure delivers a wide spectral response range from 0.25 μm to nearly 1.7 μm. The built-in thermoelectric cooler maintains a constant temperature during operation, allowing precision measurement with an improved S/N ratio.。三只产品页都写成 0.25 μm to nearly 1.7 μm。规格表和手册没有写 0.25。${gap}特性写在同一个 p 里。Features 是粗体，后面是 br。三条都另起一行，行首是连字符，后面是一个空格：Wide spectral response range、Si photodiode and InGaAs PIN photodiode are arranged along the same optical axis、One-stage thermoelectrically cooled type。下载标 Datasheet 778 KB/PDF。面包屑 aria-label 写 Two-color detector ${name}。主图 src 写成 k_k3413_series_pp_xx.jpg.thumb.252.252.jpg。主图没有 alt。没有图注。锚点是 Specifications、Dimensional outline (unit: mm) 和 Related documents。unit 的 u 是小写。这一页没有 Spectral response 锚点，也没有光谱图。JS__Load--ContentsRelated1 这一块是空的，class 含 State--Hide。一级标题写 ${name}。这一页没有 State--New。`;
+
+const k3413SpecsCommon =
+  "规格表封装 Metal。封装类别 TO-8。冷却 One-stage TE-cooled。探测器 (1) 写 Si。感光面 (1) 写成 2.4 mm × 2.4 mm，× 是 U+00D7。峰值波长 (1) 典型 0.94 μm。光灵敏度 (1) 典型 0.45 A/W。探测器 (2) 写 InGaAs。测量条件写 Typ., Ta=25 ℃，℃ 是 U+2103，unless otherwise noted。手册里 InGaAs 的元件温度写成 -10 °C，产品页测量条件仍写 Ta=25 ℃。规格表没有暗电流、分流电阻、探测率、上升时间、端子电容和热敏电阻。外形图题写 Dimensional outline (unit: mm)。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KIRDA0156EE.svg。coreimg 文件名写成小写 kirda0156ee.svg，时间戳 1635494603685。外形图没有 alt。";
+
+const k3413IndexCommon =
+  "索引一级标题写 Two color detectors，没有连字符。页面标题写 Two color detectors | Hamamatsu Photonics。说明写 Detectors with one sensor is mounted over a second sensor along the same optical axis, in order to provide a broad spectral response range.，sensor 后面用 is。productType 写成 One-stage TE-cooled。productName 写 Two-color detector。productExp 写 Wide spectral response range from UV to IR。thumbAlt 是 null。缩略图文件名是 k_k3413_series_pp_xx.jpg，和产品页主图相同。封装的值写成 Metal。封装类别 TO-8。冷却的值写成 One-stage，显示写成 One-stage TE-cooled。手册标 778 KB。索引地址 " +
+  index +
+  "。联系地址末尾没有 .html。这一索引一共 10 行。";
+
+const k3413SheetLead =
+  "手册 " +
+  k3413Sheet +
+  "。文件名是 k3413-05_etc_kird1041e.pdf。pdf 信息 Title 写 Two-color detector K3413-05/-08/-09，detector 是单数。Author 没有写。封面写 Two-color detectors，detectors 是复数，再写 K3413-05/-08/-09。副题分成两行：Sensors with a wide spectral response range，下一行 from UV to IR。产品页二级标题写成 Wide spectral response range from UV to IR。正文写 The K3413-05/-08/-09 are hybrid detectors containing an infrared-transmitting Si photodiode mounted over an InGaAs PIN photodiode, along the same optical axis. This structure delivers a wide spectral response range from 0.32 μm to nearly 2.6 μm. The built-in thermoelectric cooler maintains a constant temperature during operation, allowing precision measurement with an improved S/N.，手册写 S/N，没有写 ratio，也没有写 0.25。产品页写成 0.25 μm to nearly 1.7 μm，并写成 S/N ratio。特性写 Wide spectral response range、Si photodiode and InGaAs PIN photodiode are ar-ranged along the same optical axis.、One-stage thermoelectrically cooled type。ar-ranged 在行末拆开。应用写 Spectrophotometers、Laser monitors、Flame monitors 和 Radiation thermometers。结构表封装 TO-8。冷却写成 One-stage TE-cooled。硅感光面 2.4 × 2.4，乘号是 U+00D7。热敏电阻允许功耗 0.2 mW。热电制冷允许电流 1.5 A。工作温度 -40 to +70 °C，贮存温度 -55 to +85 °C，° 是 U+00B0。电特性表头写 Typ. Ta=25 °C, unless otherwise noted。硅元件温度 25 °C。InGaAs 元件温度 -10 °C。硅光谱范围写成 0.32 to，下一行才写截止。硅峰值 0.94 μm，光灵敏度 0.45 A/W。硅暗电流典型 50、最大 100 pA，条件 VR=10 mV。硅分流电阻 200 MΩ，Ω 是 U+03A9。硅探测率 1.4 × 10^13，单位写成 cm · Hz1/2/W，中间的点是 U+00B7。硅上升时间 200 ns，注 *3 写 λ=655 nm。硅端子电容 60 pF，注 *5 写 VR=0 V, f=10 kHz。光谱响应图号 KIRDB0199EA 和 KIRDB0212EA。InGaAs 光谱图条件写成 Typ. T=-10 °C。暗电流图号 KIRDB0200EA 和 KIRDB0213EA。端子电容图号 KIRDB0202EA 和 KIRDB0214EA。分流电阻图号 KIRDB0204EA 和 KIRDB0215EA。产品页没有这些图。外形图题写 Dimensional outline (unit: mm)。图上写 Window、Si、InGaAs、InGaAs (Anode)、InGaAs (Cathode)、TE-Cooler (-)、TE-Cooler (+)、Thermistor、Si (Cathode)、Si (Anode)，并写 15.3 ± 0.2、14 ± 0.2、10 ± 0.2、10.0 ± 0.2、6.0 ± 0.2、4.4 ± 0.2、12 Min.、0.45 Lead、10.2 ± 0.2、5.1 ± 0.2。± 是 U+00B1。图号 KIRDA0156EE。产品页资源名也是 KIRDA0156EE.svg。手册注意事项列出 Disclaimer 和 Metal, ceramic, plastic products。手册技术信息写 Infrared detectors。末页写 Information described in this material is current as of November, 2015，November 后面有逗号。目录号写 Cat. No. KIRD1041E05 Nov. 2015 DN。并列出 Hamamatsu Photonics K.K. 和各地联系方式。记为约 2015 年 11 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。Flame monitors 和 Radiation thermometers 对不上另外的应用标签。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。";
 
 const sheetLead =
   "手册 " +
@@ -80,6 +102,63 @@ export const twoColorProducts = [
         "手册仍是 " +
           sheet +
           "。这一只下层 InGaAs 感光面 ϕ1，ϕ 是 U+03D5。产品页写成 φ1 mm。反向电压硅 5 V，InGaAs 10 V。光谱范围 0.32 to 1.7。InGaAs 峰值 1.55 µm，光灵敏度 0.55 A/W。InGaAs 暗电流典型 1、最大 5 nA，注 *2 写 VR=5 V。InGaAs 分流电阻 100 MΩ。InGaAs 探测率 3.5 × 10^12。InGaAs 上升时间 7 ns，注 *5。InGaAs 端子电容 90 pF。手册结构表封装写成 TO-5，产品页封装类别写成 TO-8。K1713-05 和 K1713-08 已经写在这一页。末页仍写 current as of February, 2023，Cat. No. KIRD1040E05 Feb. 2023 DN。记为约 2023 年 2 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。",
+      ]),
+    ],
+  },
+  {
+    id: "k3413",
+    date: "2015-11",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "K3413：滨松一级热电制冷双色探测器",
+    summary:
+      "三只产品页都没有写发布日期。手册文件名是 k3413-05_etc_kird1041e.pdf。末页写 Cat. No. KIRD1041E05 和 Nov. 2015 DN，并写 Information described in this material is current as of November, 2015，记为约 2015 年 11 月。索引 newState 都是 false，分别是第 4 行、第 5 行和第 6 行。三只都是一级热电制冷，封装类别 TO-8，上层都是硅，感光面 2.4 mm × 2.4 mm，峰值 0.94 μm。K3413-05 下层 InGaAs 感光面 φ0.5 mm，光谱范围 0.32 μm to 1.67 μm。K3413-08 下层 InGaAs 感光面 φ1 mm，光谱范围 0.32 μm to 2.57 μm，峰值 2.3 μm。K3413-09 下层 InGaAs 感光面 φ1 mm，光谱范围写成 0.32 μm to1.67 μm，to 后面没有空格。三只产品页正文都写成 0.25 μm to nearly 1.7 μm。",
+    applications: ["scientific"],
+    technologies: [],
+    models: [
+      page("K3413-05", "2015-11", part("K3413-05"), [
+        k3413Body(
+          "K3413-05",
+          "正文后面又是一个只含不换行空格的 p，然后才是特性。特性这个 p 不以 br 开头。",
+        ) +
+          "相关产品列出 Two-color detector K3413-08、Two-color detector K3413-09 和 Heatsink for TE-cooled detector A3179-03。A3179-03 是散热器，不是传感器，不放进这一页。K3413-08 和 K3413-09 是同一前缀，放在这一页。",
+        k3413SpecsCommon +
+          "光谱响应范围 0.32 μm to 1.67 μm。感光面 (2) 写成 φ0.5 mm，φ 是 U+03C6。峰值波长 (2) 典型 1.55 μm。光灵敏度 (2) 典型 0.55 A/W。" +
+          k3413Docs,
+        k3413IndexCommon +
+          "这一行是第 4 行，newState 是 false。typeNameSort 写成 K03413-0005。光谱响应的值写成 0.32 μm to 1.67，显示写成 0.32 μm to 1.67 μm。下层感光面的值写成 φ0.5，显示写成 φ0.5 mm。下层峰值的值写成 1.55，显示写成 1.55 μm。K3413-08 和 K3413-09 是同一前缀，放在这一页。K1713 是别的前缀，不放进这一页。",
+        k3413SheetLead +
+          "这一只下层 InGaAs 感光面 φ0.5，φ 是 U+03C6，和产品页相同。反向电压硅 5 V，InGaAs 20 V。光谱范围 0.32 to 1.67。InGaAs 峰值 1.55 μm，光灵敏度 0.55 A/W。InGaAs 暗电流典型 50、最大 250 pA，注 *1 写 VR=5 V。InGaAs 分流电阻 3000 MΩ。InGaAs 探测率 1.2 × 10^13。InGaAs 上升时间 1.5 ns，注 *4 写 VR=5 V, RL=50 Ω。InGaAs 端子电容 12 pF。",
+      ]),
+      page("K3413-08", "2015-11", part("K3413-08"), [
+        k3413Body(
+          "K3413-08",
+          "正文后面直接是特性。特性这个 p 以 br 开头。正文仍写 0.25 μm to nearly 1.7 μm，规格表写成 0.32 μm to 2.57 μm。",
+        ) +
+          "相关产品列出 Two-color detector K3413-05、Two-color detector K3413-09 和 Heatsink for TE-cooled detector A3179-03。A3179-03 是散热器，不是传感器，不放进这一页。K3413-05 和 K3413-09 是同一前缀，放在这一页。",
+        k3413SpecsCommon +
+          "光谱响应范围 0.32 μm to 2.57 μm。感光面 (2) 写成 φ1 mm，φ 是 U+03C6。峰值波长 (2) 典型 2.3 μm。光灵敏度 (2) 典型 0.6 A/W。手册峰值写成 2.30，光灵敏度写成 0.60。" +
+          k3413Docs,
+        k3413IndexCommon +
+          "这一行是第 5 行，newState 是 false。typeNameSort 写成 K03413-0008。光谱响应的值写成 0.32 μm to 2.57，显示写成 0.32 μm to 2.57 μm。下层感光面的值写成 φ1，显示写成 φ1 mm。下层峰值的值写成 2.3，显示写成 2.3 μm。K3413-05 和 K3413-09 是同一前缀，放在这一页。",
+        "手册仍是 " +
+          k3413Sheet +
+          "。这一只下层 InGaAs 感光面 φ1，φ 是 U+03C6。反向电压硅 5 V，InGaAs 2 V。光谱范围 0.32 to 2.57。InGaAs 峰值 2.30 μm，产品页写成 2.3 μm。InGaAs 光灵敏度 0.60 A/W，产品页写成 0.6 A/W。InGaAs 暗电流典型 1.5 (μA)、最大 7.5 (μA)，注 *2 写 VR=1 V。InGaAs 分流电阻 0.03 MΩ。InGaAs 探测率 7.4 × 10^10。InGaAs 上升时间 23 ns，注 *4。InGaAs 端子电容 200 pF，注 *2。K3413-05 已经写在这一页。末页仍写 current as of November, 2015，Cat. No. KIRD1041E05 Nov. 2015 DN。记为约 2015 年 11 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。",
+      ]),
+      page("K3413-09", "2015-11", part("K3413-09"), [
+        k3413Body(
+          "K3413-09",
+          "正文后面直接是特性。特性这个 p 以 br 开头。",
+        ) +
+          "相关产品列出 Two-color detector K3413-05、Two-color detector K3413-08 和 Heatsink for TE-cooled detector A3179-03。A3179-03 是散热器，不是传感器，不放进这一页。K3413-05 和 K3413-08 是同一前缀，放在这一页。",
+        k3413SpecsCommon +
+          "光谱响应范围写成 0.32 μm to1.67 μm，to 后面没有空格。感光面 (2) 写成 φ1 mm，φ 是 U+03C6。峰值波长 (2) 典型 1.55 μm。光灵敏度 (2) 典型 0.55 A/W。" +
+          k3413Docs,
+        k3413IndexCommon +
+          "这一行是第 6 行，newState 是 false。typeNameSort 写成 K03413-0009。光谱响应的值写成 0.32 μm to1.67，显示写成 0.32 μm to1.67 μm，to 后面没有空格。下层感光面的值写成 φ1，显示写成 φ1 mm。下层峰值的值写成 1.55，显示写成 1.55 μm。K3413-05 和 K3413-08 是同一前缀，放在这一页。下一行是第 7 行 K11908-010K。",
+        "手册仍是 " +
+          k3413Sheet +
+          "。这一只下层 InGaAs 感光面 φ1，φ 是 U+03C6。反向电压硅 5 V，InGaAs 10 V。光谱范围 0.32 to 1.67。产品页和索引写成 0.32 μm to1.67 μm。InGaAs 峰值 1.55 μm，光灵敏度 0.55 A/W。InGaAs 暗电流典型 70、最大 350 pA，注 *2 写 VR=1 V。InGaAs 分流电阻 1500 MΩ。InGaAs 探测率 1.2 × 10^13。InGaAs 上升时间 7 ns，注 *4。InGaAs 端子电容 90 pF。K3413-05 和 K3413-08 已经写在这一页。末页仍写 current as of November, 2015，Cat. No. KIRD1041E05 Nov. 2015 DN。记为约 2015 年 11 月。手册应用写 Spectrophotometers，按分光光度用途放在医疗与科学。没有写 TOF，也没有写飞行时间。这三只是上下叠放的双色探测器，产品页没有光谱图，也不是按波段成像，所以不放在光谱探测下面。",
       ]),
     ],
   },
