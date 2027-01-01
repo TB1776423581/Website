@@ -10,6 +10,7 @@ import { t2slProducts } from "./t2sl-products.js";
 import { thermopileProducts } from "./thermopile-products.js";
 import { twoColorProducts } from "./two-color-products.js";
 import { preampModuleProducts } from "./preamp-module-products.js";
+import { irPdModuleProducts } from "./ir-pd-module-products.js";
 import { profileProducts } from "./profile-products.js";
 import { frontendProducts } from "./frontend-products.js";
 import { laserSyncProducts } from "./laser-sync-products.js";
@@ -4519,6 +4520,7 @@ export const products = [
   ...thermopileProducts,
   ...twoColorProducts,
   ...preampModuleProducts,
+  ...irPdModuleProducts,
   ...profileProducts,
   ...psdProducts,
   ...psdModuleProducts,
