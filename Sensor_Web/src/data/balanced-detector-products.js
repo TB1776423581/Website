@@ -12,6 +12,9 @@ const part = (name) =>
 const sheet =
   "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/c12668_series_kacc1219e.pdf";
 
+const c13888Sheet =
+  "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/c13888-01_kacc1310e.pdf";
+
 const index =
   "https://www.hamamatsu.com/us/en/product/optical-sensors/photodiodes/balanced-detectors.html";
 
@@ -90,6 +93,29 @@ export const balancedDetectorProducts = [
           docs,
         "索引这一行是第 6 行，newState 是 false。productExp 写 800 MHz frequency band balanced detectors<br>(Optimal wavelength band: 1.3 μm)。thumbAlt 写 C12668-06 product photo。缩略图文件名是 k_c12668-06_pp_xx.jpg。typeNameSort 写成 C12668-06。截止频率显示 800 MHz。最佳波长显示 1.3 µm。共模抑制比显示 30 dB。外形尺寸显示 18 × 63 × 70 mm。手册标 513 KB。联系地址末尾没有 .html。下一行是第 7 行 C13888-01。C13888-01 前缀不同，不放进这一页。",
         "手册结构表这一只外形 18 × 63 × 70，重量 115 g，和 C12668-05 共用。绝对最大供电 ±13.5 V。入射光 4.5 mW。推荐供电和电流消耗与 C12668-05 共用。最佳波长 1.3 μm。光灵敏度 0.95 A/W。截止频率、共模抑制比、转换阻抗和输出噪声与 C12668-05 共用。频率特性图仍标 C12668-05/-06，图号 KACCB0767EA。外形图仍题写 C12668-05/-06，图号 KACCA0475EB。手册应用和日期与 C12668-01 相同。没有写 TOF。这一只也是平衡探测器，不放在光谱探测下面。",
+      ]),
+    ],
+  },
+  {
+    id: "c13888",
+    date: "2022-10",
+    companyId: "hamamatsu",
+    category: "product",
+    title: "C13888：滨松宽温度范围平衡探测器",
+    summary:
+      "产品页没有写发布日期。手册文件名是 c13888-01_kacc1310e.pdf。末页写 Cat. No. KACC1310E02 和 Oct. 2022 DN，并写 The content of this document is current as of October 2022，记为约 2022 年 10 月。索引 newState 是 false，这一行是第 7 行。内置 InGaAs PIN photodiode。最佳波长 1.55 μm，截止频率 200 MHz，共模抑制比 30 dB。产品页写可用于测量风速和风向的 Doppler LiDAR。手册应用写 Doppler LiDAR 和 Various measurements，对不上现有应用标签，所以应用留空。",
+    applications: [],
+    technologies: [],
+    models: [
+      page("C13888-01", "2022-10", part("C13888-01"), [
+        "产品页没有写发布日期。导语写 Balanced detector。页面标题和 og:title 写成 Balanced detector C13888-01，型号和竖线之间有一个空格。keywords 写 Balanced detectors。这一页没有 name=\"description\"，也没有 og:description。型号区 class 含 Type--Migration。二级标题写在 h2 的 span class=\"Txt__Limit\" 里，是一行：Balanced detector supporting a wide temperature range。二级标题下面是一个只含不换行空格的 p，U+00A0，然后是正文。正文写 This is a differential amplification type photoelectric conversion module containing two Hamamatsu photodiodes with balanced characteristics. The photodiodes are connected in a direction that cancels out the photocurrent of each photodiode. This configuration cancels out the common mode noise of the two incident light rays. The minute difference in light levels is treated as a displacement signal, converted into an electrical signal, and output. This product supports wide operating and storage temperature ranges. It can be applied to Doppler LiDAR, which measures wind speed and direction.。正文后面是特性。特性前面是 br，Features 是粗体，后面是 br。特性行首是连字符，后面没有空格：Cutoff frequency: 200 MHz、Common-mode rejection ratio (CMRR): 30 dB typ.。下一行写成 Input section: FC receptacle (APC polished) A-single mode fiber with an FC connector can be connected.，polished) 和 A-single 之间有一个空格，A 和 single 之间是连字符，手册写成 A single-mode fiber。后面是 Output section: SMA receptacle、Compact。最后一行写成 Wide temperature range Operating temperature: 0 to +60 deg. C, Storage temperature: -40 to +70 deg. C，手册温度写成 °C。特性后面又是一个只含不换行空格的 p。下载标 Datasheet 366 KB/PDF。面包屑 aria-label 写 Balanced detector C13888-01。主图 src 写成 k_c13888-01_pp_xx.jpg.thumb.252.252.jpg。主图 alt 写 c13888-01 product photo，c 是小写。没有图注。这一页没有 Specifications，也没有 Spectral response，也没有 Application example。锚点是 Dimensional outline (unit: mm) 和 Related documents。unit 的 u 是小写。JS__Load--ContentsRelated1 这一块是空的，class 含 State--Hide。这一页没有 Related products。一级标题写 C13888-01。这一页没有 State--New。",
+        "外形图题写 Dimensional outline (unit: mm)。外形图 data-asset 写成 /content/dam/hamamatsu-photonics/sites/images/03_SSD/03_14_new_Product_Dimensional outline_svg/KACCA0481EA.svg。coreimg 文件名写成小写 kacca0481ea.svg，时间戳 1654148186441。外形图 alt 写 Dimensional outline。相关文档里免责声明 Disclaimer / Opto-semiconductors 标 37 KB/PDF，文件名是 disclaimer_en.pdf。技术笔记 Technical note / Balanced detectors 标 309 KB/PDF，文件名是 balance_kacc9016e.pdf。这一页没有列出安全注意事项，也没有列出选型指南。",
+        "索引一级标题写 Balanced detectors。页面标题写 Balanced detectors | Hamamatsu Photonics。说明写 These are differential ampliﬁcation type photoelectric conversion modules containing two Hamamatsu photodiodes with balanced characteristics. Used in applications such as opthalmologic diagnosis.，ampliﬁcation 里的 fi 是 U+FB01，opthalmologic 少了 h。这一行是第 7 行，newState 是 false。productType 是空数组。productName 写 Balanced detector。productExp 写 Balanced detector supporting a wide temperature range, Cutoff frequency: 200 MHz。thumbAlt 写 c13888-01 product photo，c 是小写。缩略图文件名是 k_c13888-01_pp_xx.jpg。typeNameSort 写成 C13888-01。截止频率的值写成 200，显示写成 200 MHz。最佳波长的值写成 1.55，显示写成 1.55 µm，µ 是 U+00B5。共模抑制比的值写成 30，显示写成 30 dB。外形尺寸的值写成 24 × 54.5 × 65，× 是 U+00D7，显示写成 24 × 54.5 × 65 mm。索引把外形尺寸这一列的字段名写成 Photosensitivity，表头显示 Dimensions。手册标 366 KB。索引 documentName 写成 Datasheet。索引地址 " +
+          index +
+          "。联系地址末尾没有 .html。这一索引一共 7 行。这一行是最后一行。C12668-01 到 C12668-06 前缀不同，已经单独成页。",
+        "手册 " +
+          c13888Sheet +
+          "。文件名是 c13888-01_kacc1310e.pdf。pdf 信息 Title 写 Balanced detector C13888-01。Author 没有写。封面写 Balanced detector，再写 C13888-01，再写 Balanced detector supporting a wide temperature range。正文和产品页正文相同。特性写 Cutoff frequency: 200 MHz、Common-mode rejection ratio (CMRR): 30 dB typ.、Input section: FC receptacle (APC polished)、A single-mode fiber with an FC connector can be connected.、Output section: SMA receptacle、Compact、Wide temperature range、Operating temperature: 0 to +60 °C、Storage temperature: -40 to +70 °C。产品页把光纤那一句接在 polished) 后面，并写成 A-single。应用写 Doppler LiDAR、Various measurements。结构表内置元件 InGaAs PIN photodiode。外形 24 × 54.5 × 65 mm。重量 168 g。输入 FC receptacle (APC polished)，输出 SMA receptacle。绝对最大供电 ±17 V。入射光 λ=1.55 µm 时 10 mW，µ 是 U+00B5。工作温度 0 to +60 °C，贮存温度 -40 to +70 °C，注 *1 写 No dew condensation。注 *1 后一句写 When there is a temperature difference between a product and the surrounding area in high humidity environments, dew condensation may occur on the product surface. Dew condensation on the product may cause deterioration in characteristics and reliability.，environments 是复数。推荐供电最小 ±11、典型 ±12、最大 ±13 V，注 *2 写 Use a power supply with 200 mA or higher output.。电流消耗最小 ±35、典型 ±40、最大 ±45 mA，条件 Vs=±12 V。输出阻抗 OUT 端 50 Ω，Monitor 端 220 Ω，手册写成 Ω，Ω 是 U+2126。光电特性表头写 Typ. Ta=25 °C, Vs=±12 V, unless otherwise noted。最佳波长 1.55 µm，注 *3 写 Wavelength at which multiple reflections can be reduced the most。光灵敏度 1.0 A/W，条件 λ=λop。频率带宽 OUT 端 0.1 to 200 MHz，Monitor 端 DC to 1 MHz。产品页特性只写 Cutoff frequency: 200 MHz。共模抑制比 30 dB，注 *4 写 Output difference when an approximately 70 µW light is applied to only the INPUT- terminal and when applied to INPUT+/- terminals。转换阻抗 OUT 端 3 × 10^4 V/A，Monitor 端 1 × 10^3 V/A。输出噪声典型 25、最大 40 mVp-p，注 *5 写 Dark state, 50 Ω termination。频率特性图号 KACCB0684EA，条件写 Ta=25 °C。框图图号 KACCC0761EB。外形图题写 Dimensional outline (unit: mm)，图上写 BALANCED DETECTOR、C13888-01、<1.5 μm>，并写 Tolerance unless otherwise noted: ±0.3。图号 KACCA0481EA。产品页资源名是 KACCA0481EA.svg。配件写 Cable for power supply (no connector on one end)，型号 SAIL-M8BG-3-2.0U。电缆不是传感器，不放进这一页。应用例题写 Doppler LiDAR，图上写 Suspended particles、Light reflected from suspended particles、Reference light (laser light)、50/50 coupler。图号 KACCC1096EA。手册注意事项只列 Disclaimer。末页写 The content of this document is current as of October 2022.，October 后面没有逗号。目录号写 Cat. No. KACC1310E02 Oct. 2022 DN。记为约 2022 年 10 月。手册应用写 Doppler LiDAR 和 Various measurements，对不上现有应用标签。没有写 TOF，也没有写飞行时间。这一只是平衡探测器，频率特性图不是按波段成像，所以不放在光谱探测下面。",
       ]),
     ],
   },
