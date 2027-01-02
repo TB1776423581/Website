@@ -12,6 +12,7 @@ import { twoColorProducts } from "./two-color-products.js";
 import { preampModuleProducts } from "./preamp-module-products.js";
 import { irPdModuleProducts } from "./ir-pd-module-products.js";
 import { balancedDetectorProducts } from "./balanced-detector-products.js";
+import { apdModuleProducts } from "./apd-module-products.js";
 import { profileProducts } from "./profile-products.js";
 import { frontendProducts } from "./frontend-products.js";
 import { laserSyncProducts } from "./laser-sync-products.js";
@@ -4523,6 +4524,7 @@ export const products = [
   ...preampModuleProducts,
   ...irPdModuleProducts,
   ...balancedDetectorProducts,
+  ...apdModuleProducts,
   ...profileProducts,
   ...psdProducts,
   ...psdModuleProducts,
